@@ -1,39 +1,50 @@
 # Działka budowlana pod Bydgoszczą: gdzie szukać?
 
 *Stan na grudzień 2026. Analiza 118 wsi i miasteczek w 11 gminach wokół Bydgoszczy (oraz 4 dzielnic
-miasta dla porównania). Kryteria: cena, hałas (drogi, kolej, samoloty), woda i teren (powódź, skarpy),
-dojazd do centrum i na lotnisko oraz rzeczy, o których łatwo nie wiedzieć przed zakupem.*
+miasta dla porównania). Kryteria: cena przy budżecie ok. 100 zł/m², hałas (drogi, kolej, samoloty),
+woda i teren (powódź, skarpy), dojazd do centrum i na lotnisko oraz rzeczy, o których łatwo nie wiedzieć
+przed zakupem.*
 
 ## W skrócie
 
-1. **Najlepszy kompromis: południowo-wschodnia strona miasta, gmina Nowa Wieś Wielka.**
-   Wsie Olimpin, Prądocin, Januszkowo, Dobromierz i Dziemionna zajmują 5 z 6 pierwszych miejsc
-   w rankingu. Działki kosztują tam ok. 100–150 zł/m² (w Brzozie ok. 190 zł/m²), do centrum jedzie się
-   20–27 min, na lotnisko 12–18 min, wsie leżą z dala od rzek, a lotnisko jest z boku, nie na osi
-   pasa. Gmina **ma już uchwalony plan ogólny** (28.05.2026), więc nowe warunki zabudowy są tam
-   jeszcze możliwe (w wyznaczonych obszarach). Uwaga na pas DK25 z liniami kolejowymi (dużo pociągów towarowych),
-   budowę S10 z obwodnicą Brzozy, kopalnie kruszywa koło Kobylarni i Prądocina oraz chlewnie na
-   południe od Olimpina. Wybieraj działki z dala od tych miejsc.
-2. **Smerzyn jest lepszy od Strzelec Górnych**, jeśli liczy się cisza, natura i cena: 13. miejsce na 111
-   (Strzelce Górne: 51.). Kosztuje ok. 105 zł/m² wobec ok. 175 zł/m², jest cicho (najbliższa droga
-   ekspresowa 9 km, kolej 10 km, brak linii WN), ma jezioro 300 m od wsi i 59 % lasu w promieniu 1 km.
-   Słabe strony: dojazd 36 min do centrum (poza szczytem), brak kolei w pobliżu,
-   sklep i szkoła ok. 3–4 km dalej (w Łabiszynie).
-   **Strzelce Górne** wygrywają dojazdem (28 min, autobus 95 do tramwaju w Fordonie) i usługami na miejscu,
-   ale są drogie jak na swoje położenie, mają przy zabudowie linie wysokiego napięcia
+1. **Przy budżecie ok. 100 zł/m² najlepiej wypadają Dziemionna, Dobromierz i Januszkowo**
+   w gminie Nowa Wieś Wielka, na południowy wschód od miasta. Działki kosztują tam ok. 95–100 zł/m²,
+   do centrum jedzie się 26–27 min, a na lotnisko 18 min (poza szczytem). Wsie leżą z dala od rzek
+   i poza korytarzem lotniska, przystanki kolejowe są ok. 1–3 km od zabudowy, a gmina **ma już
+   uchwalony plan ogólny** (28.05.2026), więc nowe warunki zabudowy są tam jeszcze możliwe
+   (w wyznaczonych obszarach). Haczyk: DK25 i tory z dużym ruchem pociągów towarowych. Wybieraj działki
+   co najmniej kilkaset metrów od nich. Jeszcze taniej (ok. 65–90 zł/m²) i ciszej, ale dalej od miasta
+   (33–34 min), jest w Dąbrowie Wielkiej i Leszycach w tej samej gminie.
+2. **Na granicy budżetu jest Olimpin, najlepsza miejscowość całego rankingu:** 20 min do centrum
+   i 12 min na lotnisko. Typowa cena to ok. 130 zł/m², ale zdarzają się oferty od ok. 87 zł/m².
+   Uwaga na chlewnie 1,2–1,5 km na południe od wsi i budowę S10 ok. 3 km na północ.
+3. **Smerzyn mieści się w budżecie, Strzelce Górne nie.** Smerzyn kosztuje ok. 105 zł/m²
+   (8. miejsce wśród 30 miejscowości w budżecie, 14. w całym rankingu na 111). Jest tam cicho
+   (najbliższa droga ekspresowa 9 km, kolej 10 km, brak linii WN), jezioro jest 300 m od wsi, a las
+   zajmuje 59 % terenu w promieniu 1 km. Słabe strony: dojazd 36 min do centrum (poza szczytem), brak
+   kolei w pobliżu, sklep i szkoła ok. 3–4 km dalej (w Łabiszynie). Działki przy samym jeziorze
+   (220–480 zł/m²) są ponad budżet.
+   **Strzelce Górne** (51. miejsce) kosztują ok. 175 zł/m², czyli ok. 75 % więcej niż budżet, a nawet
+   najtańsze oferty (ok. 138 zł/m²) przekraczają go o ok. 40 %. Wygrywają dojazdem (28 min, autobus 95
+   do tramwaju w Fordonie) i usługami na miejscu, ale mają przy zabudowie linie wysokiego napięcia
    (15 % adresów bliżej niż 100 m), ruchliwą drogę wojewódzką przez wieś i skarpę doliny Wisły
    na wschodnim skraju.
-3. **Najważniejsza rzecz „o której możesz nie wiedzieć”: reforma planowania.** Od 1 września 2026 r.
+4. **Najważniejsza rzecz „o której możesz nie wiedzieć”: reforma planowania.** Od 1 września 2026 r.
    gmina bez planu ogólnego **nie może wydać nowych warunków zabudowy (WZ)**. Ani Dobrcz (Strzelce Górne),
-   ani Łabiszyn (Smerzyn) takiego planu jeszcze nie mają. Tam kupuj **wyłącznie** działkę objętą
-   miejscowym planem (MPZP) albo z ważną, przenaszalną decyzją WZ lub pozwoleniem na budowę.
-   Dla Strzelec Górnych istnieją MPZP z 2016 r. Dla Smerzyna MPZP nie znalazłem, więc liczą się tylko
-   działki z już wydanymi WZ.
-4. **Czego unikać:** okolic osi pasa lotniska (Białe Błota, Trzciniec, Murowaniec, Lipniki, częściowo
+   ani Łabiszyn (Smerzyn i najtańsze wsie w okolicy) takiego planu jeszcze nie mają. Tam kupuj
+   **wyłącznie** działkę objętą miejscowym planem (MPZP) albo z ważną, przenaszalną decyzją WZ lub
+   pozwoleniem na budowę. Strzelce Górne mają MPZP z 2016 r. Dla Smerzyna MPZP nie znalazłem, więc
+   liczą się tylko działki z już wydanymi WZ.
+5. **Licz pełny koszt, nie tylko cenę za m².** Do ceny dochodzi 2 % podatku PCC (albo 23 % VAT, gdy
+   sprzedaje firma), notariusz, przyłącza oraz szambo lub przydomowa oczyszczalnia, jeśli w drodze nie
+   ma kanalizacji. Tania działka bez mediów może w sumie kosztować tyle co droższa z mediami
+   (szczegóły w punkcie 5.9).
+6. **Czego unikać:** okolic osi pasa lotniska (Białe Błota, Trzciniec, Murowaniec, Lipniki, częściowo
    Kruszyn Krajeński), wsi tuż przy S5 (Aleksandrowo, Kołaczkowo, Lisi Ogon, Trzeciewiec, Lipniki),
    nisko położonych wsi w dolinie Noteci (Obórznia, Małe Rudy, Władysławowo, Zamość, Rynarzewo,
    Nowe Smolno) oraz studni w zasięgu skażenia po Zachemie (Łęgnowo, Otorowo, Plątnowo).
-   Osielsko i Niemcz są świetne pod każdym względem poza ceną: płaci się tam 2–3 razy więcej.
+   Osielsko i Niemcz są świetne pod każdym względem poza ceną: ok. 280–320 zł/m², czyli ok. 3 razy
+   więcej niż budżet.
 
 ## Jak to policzyłem
 
@@ -50,79 +61,125 @@ dojazd do centrum i na lotnisko oraz rzeczy, o których łatwo nie wiedzieć prz
 * **Woda i teren:** wysokość domów nad poziomem najbliższej dużej rzeki (Wisła, Brda, Noteć) oraz
   bliskość krawędzi doliny (spadek ≥ 25 m w promieniu ok. 400 m, czyli skarpy i ryzyko osuwisk).
 * **Ceny:** oferty (adresowo.pl, otodom.pl, domiporta.pl) i średnie transakcyjne z Rejestru Cen
-  Nieruchomości (przez dzialkopedia.pl). Gdzie nie było danych dla wsi, użyłem typowej ceny gminy.
+  Nieruchomości (przez dzialkopedia.pl). Dla 30 miejscowości mam ceny zebrane dla samej miejscowości
+  (w grudniu 2026 r. doszły tańsze wsie w gminach Nowa Wieś Wielka, Łabiszyn i Dąbrowa Chełmińska).
+  Gdzie nie było danych dla wsi, użyłem typowej ceny gminy.
+* **Budżet:** miejscowość „mieści się w budżecie”, gdy jej typowa cena nie przekracza 110 zł/m²
+  (budżet ok. 100 zł/m² plus 10 %), a jest „na granicy” przy 111–130 zł/m² (tam trzeba szukać tańszych
+  ofert). Budżet nie zmienia oceny łącznej. Miejscowości w budżecie mają osobny ranking.
 * **Ocena:** każde kryterium 0–100 pkt, łącznie średnia ważona: cena 25 %, hałas 25 %, dojazd 25 %,
   woda/teren 15 %, inne uciążliwości 10 % (linie WN, wiatraki, fermy, kopalnie, wysypiska, wojsko,
   przemysł, brak szkoły/sklepu). Ranking obejmuje 111 miejscowości z co najmniej 30 adresami.
   Szczegóły i progi są w [`skrypty/03_ocena.py`](skrypty/03_ocena.py), wszystkie liczby w
   [`dane/`](dane/README.md).
 
-## Ranking: czołówka i Twoi faworyci
+## Co kupisz za ok. 100 zł/m²
+
+W budżecie mieści się 30 ze 111 miejscowości: 16 w gminie Łabiszyn, 7 w Nowej Wsi Wielkiej i 7
+w Dąbrowie Chełmińskiej. Najlepsze z nich (ocena łączna jak w rankingu ogólnym niżej; „Dojazd C / L”
+to minuty do centrum i na lotnisko poza szczytem):
+
+| # w budżecie | # ogólnie | Miejscowość (gmina) | Cena [zł/m²] | Dojazd C / L [min] | Ocena | Plan ogólny | Na co uważać |
+|---:|---:|---|---:|---|---:|---|---|
+| 1 | 2 | Dziemionna (Nowa Wieś Wielka) | 100 | 27 / 18 | 87 | uchwalony | tory i DK25 przy części wsi; przystanek kolejowy 0,9 km, sklep we wsi |
+| 2 | 3 | Dobromierz (Nowa Wieś Wielka) | 100 | 27 / 18 | 87 | uchwalony | tory przy części wsi (29 % adresów do 300 m); 65 % lasu w promieniu 1 km |
+| 3 | 4 | Dąbrowa Wielka (Nowa Wieś Wielka) | 65 | 33 / 25 | 86 | uchwalony | mała wieś (60 adresów), linia WN przy części zabudowy (15 % adresów do 100 m); nowe osiedle działek pod lasem |
+| 4 | 5 | Januszkowo (Nowa Wieś Wielka) | 95 | 26 / 18 | 85 | uchwalony | najgłośniej w tej grupie: 37 % adresów do 300 m od torów, 19 % do 150 m od DK25 |
+| 5 | 8 | Oporówek (Łabiszyn) | 75 | 35 / 27 | 83 | brak | mała wieś (35 adresów), linia WN (14 % adresów do 100 m) |
+| 6 | 9 | Leszyce (Nowa Wieś Wielka) | 90 | 34 / 26 | 83 | uchwalony | mała wieś (45 adresów), 73 % lasu, obszar chronionego krajobrazu; cena z jednej oferty |
+| 7 | 12 | Ojrzanowo (Łabiszyn) | 70 | 35 / 27 | 82 | brak | dwie chlewnie do 1,5 km, mało lasu |
+| **8** | **14** | **Smerzyn (Łabiszyn)** | **105** | **36 / 28** | **81** | brak | jezioro 0,3 km, 59 % lasu; brak MPZP, więc tylko działki z ważną WZ |
+| 9 | 15 | Nowe Smolno (Nowa Wieś Wielka) | 110 | 23 / 15 | 81 | uchwalony | zabudowa nisko nad Notecią: sprawdź mapy powodziowe i wodę gruntową |
+| 10 | 20 | Klotyldowo (Łabiszyn) | 55 | 39 / 31 | 80 | brak | mała wieś (34 adresy), najdalej do miasta; cena z dwóch ofert |
+| 11 | 21 | Nowy Dwór (Dąbrowa Chełmińska) | 100 | 32 / 33 | 80 | uchwalony | Nadwiślański Park Krajobrazowy (ograniczenia zabudowy); przystanek kolejowy 1,8 km |
+| 12 | 25 | Pszczółczyn (Łabiszyn) | 85 | 33 / 28 | 79 | brak | spór o fermę drobiu w okolicy; cena to średnia gminy |
+
+**Na granicy budżetu** (typowa cena 111–130 zł/m², ale tańsze oferty się zdarzają):
+
+| # ogólnie | Miejscowość (gmina) | Cena typowa [zł/m²] | Dojazd C / L [min] | Ocena | Na co uważać |
+|---:|---|---|---|---:|---|
+| 1 | Olimpin (Nowa Wieś Wielka) | 130 (oferty od ok. 87) | 20 / 12 | 87 | chlewnie 1,2–1,5 km na południe, kopalnia kruszywa ok. 2 km |
+| 17 | Kobylarnia (Nowa Wieś Wielka) | 130 (oferty od ok. 86) | 22 / 13 | 81 | kopalnie kruszywa ok. 1 km, część domów nisko nad Notecią |
+| 23 | Gorzeń (Nakło nad Notecią) | ok. 130 (średnia gminy) | 34 / 28 | 79 | brak informacji o planie ogólnym gminy |
+| 28 | Nowa Wieś Wielka (Nowa Wieś Wielka) | 115 | 25 / 17 | 79 | tory i DK25 przez wieś (70 % adresów do 300 m od torów) |
+
+Pozostałe miejscowości na granicy (Ślesin, Potulice i Występ w gminie Nakło nad Notecią oraz
+Rynarzewo) wypadają słabiej. **W gminach Osielsko, Białe Błota, Dobrcz (np. Strzelce Górne), Sicienko,
+Koronowo i Solec Kujawski żadna miejscowość nie mieści się w budżecie:** typowe ceny to tam
+140–320 zł/m².
+
+Pełna lista: kolumny `budzet`, `cena_vs_budzet_proc` i `miejsce_w_budzecie` w
+[`dane/ranking.csv`](dane/ranking.csv). Na mapie [`dane/miejscowosci.geojson`](dane/miejscowosci.geojson)
+miejscowości w budżecie mają w znaczniku kropkę, a te na granicy pusty okrąg.
+
+## Ranking ogólny: czołówka i Twoi faworyci
 
 Oceny 0–100, więcej znaczy lepiej. „Dojazd C / L” to minuty do centrum i na lotnisko poza szczytem.
-„Otoczenie” (las, jezioro) jest pokazane, ale nie wlicza się do oceny.
+„W budżecie?” porównuje typową cenę z budżetem ok. 100 zł/m². „Otoczenie” (las, jezioro) jest pokazane,
+ale nie wlicza się do oceny.
 
-| # | Miejscowość (gmina) | Ocena | Cena [zł/m²] | Dojazd C / L [min] | Cena | Hałas | Woda/teren | Dojazd | Inne | Otoczenie | Plan ogólny |
-|---:|---|---:|---:|---|---:|---:|---:|---:|---:|---:|---|
-| 1 | Olimpin (Nowa Wieś Wielka) | 87 | 130 | 20 / 12 | 80 | 96 | 98 | 87 | 68 | 47 | uchwalony |
-| 2 | Dziemionna (Nowa Wieś Wielka) | 87 | 100 | 27 / 18 | 92 | 92 | 100 | 65 | 95 | 27 | uchwalony |
-| 3 | Dobromierz (Nowa Wieś Wielka) | 87 | 100 | 27 / 18 | 92 | 91 | 100 | 65 | 95 | 76 | uchwalony |
-| 4 | Mochle (Sicienko) | 84 | 140 | 26 / 27 | 76 | 100 | 100 | 60 | 100 | 23 | brak |
-| 5 | Januszkowo (Nowa Wieś Wielka) | 84 | 110 | 26 / 18 | 88 | 81 | 100 | 67 | 95 | 59 | uchwalony |
-| 6 | Prądocin (Nowa Wieś Wielka) | 84 | 150 | 24 / 16 | 72 | 97 | 100 | 74 | 80 | 82 | uchwalony |
-| 7 | Przyłęki (Białe Błota) | 83 | 200 | 20 / 11 | 52 | 100 | 100 | 87 | 84 | 32 | brak |
-| 8 | Oporówek (Łabiszyn) | 83 | 85 | 35 / 27 | 98 | 98 | 99 | 39 | 93 | 29 | brak |
-| 9 | Kobylarnia (Nowa Wieś Wielka) | 83 | 110 | 22 / 13 | 88 | 98 | 70 | 81 | 55 | 42 | uchwalony |
-| 10 | Kruszyn (Sicienko) | 83 | 150 | 23 / 20 | 72 | 92 | 90 | 73 | 96 | 30 | brak |
-| 11 | Dąbrowa Wielka (Nowa Wieś Wielka) | 83 | 110 | 33 / 25 | 88 | 100 | 100 | 45 | 92 | 33 | uchwalony |
-| 12 | Dąbrówka Nowa (Sicienko) | 81 | 150 | 29 / 26 | 72 | 100 | 100 | 54 | 100 | 60 | brak |
-| **13** | **Smerzyn (Łabiszyn)** | **81** | **105** | **36 / 28** | 90 | 100 | 100 | 36 | 100 | 91 | brak |
-| 14 | Leszyce (Nowa Wieś Wielka) | 81 | 110 | 34 / 26 | 88 | 100 | 100 | 42 | 88 | 60 | uchwalony |
-| 15 | Ojrzanowo (Łabiszyn) | 81 | 85 | 35 / 27 | 98 | 99 | 96 | 39 | 80 | 7 | brak |
-| 16 | Nowe Smolno (Nowa Wieś Wielka) | 81 | 110 | 23 / 15 | 88 | 98 | 39 | 77 | 95 | 33 | uchwalony |
-| 17 | Szubin (Szubin) | 81 | 142 | 28 / 23 | 75 | 91 | 100 | 59 | 100 | 17 | brak |
-| 18 | Smogorzewo (Łabiszyn) | 81 | 85 | 33 / 25 | 98 | 91 | 80 | 45 | 100 | 35 | brak |
-| 19 | Drzewce (Białe Błota) | 81 | 200 | 23 / 20 | 52 | 100 | 100 | 73 | 94 | 60 | brak |
-| 20 | Szczutki (Sicienko) | 81 | 150 | 23 / 24 | 72 | 81 | 100 | 69 | 100 | 27 | brak |
-| **51** | **Strzelce Górne (Dobrcz)** | **76** | **175** | **28 / 30** | 62 | 96 | 97 | 53 | 92 | 17 | brak |
+| # | Miejscowość (gmina) | Ocena | Cena [zł/m²] | W budżecie? | Dojazd C / L [min] | Cena | Hałas | Woda/teren | Dojazd | Inne | Otoczenie | Plan ogólny |
+|---:|---|---:|---:|---|---|---:|---:|---:|---:|---:|---:|---|
+| 1 | Olimpin (Nowa Wieś Wielka) | 87 | 130 | na granicy | 20 / 12 | 80 | 96 | 98 | 87 | 68 | 47 | uchwalony |
+| 2 | Dziemionna (Nowa Wieś Wielka) | 87 | 100 | tak | 27 / 18 | 92 | 92 | 100 | 65 | 95 | 27 | uchwalony |
+| 3 | Dobromierz (Nowa Wieś Wielka) | 87 | 100 | tak | 27 / 18 | 92 | 91 | 100 | 65 | 95 | 76 | uchwalony |
+| 4 | Dąbrowa Wielka (Nowa Wieś Wielka) | 86 | 65 | tak | 33 / 25 | 100 | 100 | 100 | 45 | 92 | 33 | uchwalony |
+| 5 | Januszkowo (Nowa Wieś Wielka) | 85 | 95 | tak | 26 / 18 | 94 | 81 | 100 | 67 | 95 | 59 | uchwalony |
+| 6 | Mochle (Sicienko) | 84 | 140 | nie (+40 %) | 26 / 27 | 76 | 100 | 100 | 60 | 100 | 23 | brak |
+| 7 | Prądocin (Nowa Wieś Wielka) | 84 | 150 | nie (+50 %) | 24 / 16 | 72 | 97 | 100 | 74 | 80 | 82 | uchwalony |
+| 8 | Oporówek (Łabiszyn) | 83 | 75 | tak | 35 / 27 | 100 | 98 | 99 | 39 | 93 | 29 | brak |
+| 9 | Leszyce (Nowa Wieś Wielka) | 83 | 90 | tak | 34 / 26 | 96 | 100 | 100 | 42 | 88 | 60 | uchwalony |
+| 10 | Przyłęki (Białe Błota) | 83 | 200 | nie (+100 %) | 20 / 11 | 52 | 100 | 100 | 87 | 84 | 32 | brak |
+| 11 | Kruszyn (Sicienko) | 83 | 150 | nie (+50 %) | 23 / 20 | 72 | 92 | 90 | 73 | 96 | 30 | brak |
+| 12 | Ojrzanowo (Łabiszyn) | 82 | 70 | tak | 35 / 27 | 100 | 99 | 96 | 39 | 80 | 7 | brak |
+| 13 | Dąbrówka Nowa (Sicienko) | 81 | 150 | nie (+50 %) | 29 / 26 | 72 | 100 | 100 | 54 | 100 | 60 | brak |
+| **14** | **Smerzyn (Łabiszyn)** | **81** | **105** | **tak** | **36 / 28** | 90 | 100 | 100 | 36 | 100 | 91 | brak |
+| 15 | Nowe Smolno (Nowa Wieś Wielka) | 81 | 110 | tak | 23 / 15 | 88 | 98 | 39 | 77 | 95 | 33 | uchwalony |
+| 16 | Szubin (Szubin) | 81 | 142 | nie (+42 %) | 28 / 23 | 75 | 91 | 100 | 59 | 100 | 17 | brak |
+| 17 | Kobylarnia (Nowa Wieś Wielka) | 81 | 130 | na granicy | 22 / 13 | 80 | 98 | 70 | 81 | 55 | 42 | uchwalony |
+| 18 | Drzewce (Białe Błota) | 81 | 200 | nie (+100 %) | 23 / 20 | 52 | 100 | 100 | 73 | 94 | 60 | brak |
+| 19 | Szczutki (Sicienko) | 81 | 150 | nie (+50 %) | 23 / 24 | 72 | 81 | 100 | 69 | 100 | 27 | brak |
+| 20 | Klotyldowo (Łabiszyn) | 80 | 55 | tak | 39 / 31 | 100 | 100 | 100 | 26 | 90 | 72 | brak |
+| **51** | **Strzelce Górne (Dobrcz)** | **76** | **175** | **nie (+75 %)** | **28 / 30** | 62 | 96 | 97 | 53 | 92 | 17 | brak |
 
 Pełna tabela: [`dane/ranking.csv`](dane/ranking.csv). Mapy, które GitHub wyświetla interaktywnie:
 [`dane/miejscowosci.geojson`](dane/miejscowosci.geojson) (punkty w kolorach oceny, gwiazdki to Twoi
-faworyci; po kliknięciu widać szczegóły) i [`dane/warstwy.geojson`](dane/warstwy.geojson)
-(drogi ekspresowe, S10 w budowie, linie WN, wiatraki, korytarze lotniska).
+faworyci, kropka lub pusty okrąg to cena w budżecie lub na granicy; po kliknięciu widać szczegóły)
+i [`dane/warstwy.geojson`](dane/warstwy.geojson) (drogi ekspresowe, S10 w budowie, linie WN, wiatraki,
+korytarze lotniska).
 
 Kilka miejsc z czołówki ma haczyk, którego ocena łączna nie pokazuje w pełni:
 **Kobylarnia** (kopalnie kruszywa ok. 1 km, część domów nisko nad Notecią), **Nowe Smolno**
 (nisko nad Notecią), **Kruszyn** (planowany węzeł „Kruszyn” na przyszłej S10 w stronę Nakła),
-**Oporówek** (mała wieś, 14 % adresów przy linii WN), **Przyłęki i Drzewce** (drogo, gmina bez planu
-ogólnego).
+**Oporówek i Dąbrowa Wielka** (małe wsie, 14–15 % adresów przy linii WN), **Ojrzanowo** (chlewnie
+do 1,5 km), **Przyłęki i Drzewce** (drogo, gmina bez planu ogólnego).
 
 ### Gminy w pigułce
 
-| Gmina | Wsi w rankingu | Mediana oceny | Najlepsza wieś | Cena typowa [zł/m²] | Do centrum [min] | Na lotnisko [min] | Hałas | Woda/teren | Plan ogólny |
-|---|---:|---:|---|---:|---:|---:|---:|---:|---|
-| Nowa Wieś Wielka | 12 | 83 | Olimpin | 110 | 24,5 | 16,5 | 94 | 100 | uchwalony 28.05.2026 |
-| Łabiszyn | 17 | 79 | Oporówek | 85 | 34 | 27 | 100 | 76 | brak (w przygotowaniu) |
-| Sicienko | 11 | 78 | Mochle | 150 | 26 | 24 | 81 | 100 | brak (w opracowaniu) |
-| Nakło nad Notecią | 5 | 76 | Gorzeń | 130 | 38 | 32 | 100 | 98 | brak danych |
-| Koronowo | 5 | 74 | Wtelno | 170 | 29 | 28 | 89 | 90 | uchwalony (źródła niespójne) |
-| Dąbrowa Chełmińska | 8 | 74 | Nowy Dwór | 100 | 37 | 38 | 94 | 96 | uchwalony |
-| Solec Kujawski | 6 | 73 | Otorowo | 160 | 27,5 | 24 | 81 | 100 | uchwalony 24.06.2026 |
-| Szubin | 6 | 73 | Szubin | 135 | 26,5 | 22 | 84 | 42 | brak (w opracowaniu) |
-| Dobrcz | 17 | 72 | Augustowo | 170 | 31 | 32 | 88 | 100 | brak (w opracowaniu) |
-| Białe Błota | 13 | 71 | Przyłęki | 200 | 22 | 17 | 72 | 100 | brak (w opracowaniu) |
-| Osielsko | 11 | 70 | Myślęcinek | 280 | 24 | 26 | 99 | 100 | brak (w opracowaniu) |
+| Gmina | Wsi w rankingu | Mediana oceny | Najlepsza wieś | Wsi w budżecie | Cena typowa [zł/m²] | Do centrum [min] | Na lotnisko [min] | Hałas | Woda/teren | Plan ogólny |
+|---|---:|---:|---|---:|---:|---:|---:|---:|---:|---|
+| Nowa Wieś Wielka | 12 | 83,5 | Olimpin | 7 | 110 | 24,5 | 16,5 | 94 | 100 | uchwalony 28.05.2026 |
+| Sicienko | 11 | 78 | Mochle | 0 | 150 | 26 | 24 | 81 | 100 | brak (w opracowaniu) |
+| Łabiszyn | 17 | 78 | Oporówek | 16 | 85 | 34 | 27 | 100 | 76 | brak (w przygotowaniu) |
+| Nakło nad Notecią | 5 | 76 | Gorzeń | 0 | 130 | 38 | 32 | 100 | 98 | brak danych |
+| Dąbrowa Chełmińska | 8 | 74 | Nowy Dwór | 7 | 100 | 37 | 38 | 94 | 96 | uchwalony |
+| Koronowo | 5 | 74 | Wtelno | 0 | 170 | 29 | 28 | 89 | 90 | uchwalony (źródła niespójne) |
+| Solec Kujawski | 6 | 73 | Otorowo | 0 | 160 | 27,5 | 24 | 81 | 100 | uchwalony 24.06.2026 |
+| Szubin | 6 | 73 | Szubin | 0 | 135 | 26,5 | 22 | 84 | 41,5 | brak (w opracowaniu) |
+| Dobrcz | 17 | 72 | Augustowo | 0 | 170 | 31 | 32 | 88 | 100 | brak (w opracowaniu) |
+| Białe Błota | 13 | 71 | Przyłęki | 0 | 200 | 22 | 17 | 72 | 100 | brak (w opracowaniu) |
+| Osielsko | 11 | 70 | Myślęcinek | 0 | 280 | 24 | 26 | 99 | 100 | brak (w opracowaniu) |
 
 ### Czy wynik zależy od wag?
 
 Sprawdziłem dwa inne zestawy wag:
 
 * **„Dojazd ważniejszy”** (dojazd 40 %, cena 20 %, hałas 20 %, woda 10 %, inne 10 %):
-  1. Olimpin, 2. Przyłęki, 3. Dziemionna, 4. Dobromierz, 5. Kobylarnia, 6. Brzoza, 7. Nowe Smolno,
-  8. Prądocin, 9. Kruszyn, 10. Januszkowo. Smerzyn spada na 48. miejsce, Strzelce Górne na 55.
+  1. Olimpin, 2. Przyłęki, 3. Dziemionna, 4. Dobromierz, 5. Brzoza, 6. Januszkowo, 7. Nowe Smolno,
+  8. Prądocin, 9. Kruszyn, 10. Kobylarnia. Smerzyn spada na 48. miejsce, Strzelce Górne na 55.
 * **„Cisza i cena”** (cena 30 %, hałas 35 %, woda 15 %, dojazd 10 %, inne 10 %):
-  1. Oporówek, 2. Klotyldowo, 3. Dziemionna, 4. Dobromierz, **5. Smerzyn**, 6. Ojrzanowo,
-  7. Dąbrowa Wielka, 8. Leszyce, 9. Oporowo, 10. Mochle. Strzelce Górne: 52. miejsce.
+  1. Dąbrowa Wielka, 2. Oporówek, 3. Leszyce, 4. Klotyldowo, 5. Dziemionna, 6. Ojrzanowo,
+  7. Dobromierz, **8. Smerzyn**, 9. Oporowo, 10. Mochle. Strzelce Górne: 52. miejsce.
 
 Gmina Nowa Wieś Wielka jest w czołówce przy każdych wagach. Smerzyn jest wysoko, jeśli dojazd nie jest
 najważniejszy. Strzelce Górne wypadają przeciętnie przy każdym z trzech zestawów wag.
@@ -140,9 +197,15 @@ najważniejszy. Strzelce Górne wypadają przeciętnie przy każdym z trzech zes
 | Sicienko | 130–180 (Mochle ok. 140) | |
 | Szubin | 120–190 | |
 | Nakło nad Notecią | 120–150 | |
-| Nowa Wieś Wielka | 90–150 (Brzoza ok. 190, Prądocin 150, Olimpin 130) | transakcje ok. 88–96 zł/m² (cała gmina, z odległymi wsiami) |
-| Dąbrowa Chełmińska | 90–230 (Ostromecko ok. 160) | |
-| Łabiszyn | 70–110 (Smerzyn ok. 105, przy jeziorze 220–480) | transakcje ok. 70 zł/m² |
+| Nowa Wieś Wielka | 90–150 (Brzoza ok. 190, Prądocin 150, Olimpin i Kobylarnia 130, Januszkowo 95, Dąbrowa Wielka 65) | transakcje ok. 88–96 zł/m² (cała gmina, z odległymi wsiami) |
+| Dąbrowa Chełmińska | 90–230 (Ostromecko ok. 160, Nowy Dwór ok. 100) | |
+| Łabiszyn | 70–110 (Smerzyn ok. 105, przy jeziorze 220–480; Ojrzanowo i Oporówek 70–75, Klotyldowo ok. 55) | transakcje ok. 70 zł/m² |
+
+**Budżet ok. 100 zł/m²** mieści się w typowych cenach tylko w trzech gminach: Łabiszyn (poza samym
+Łabiszynem), Nowa Wieś Wielka (poza Brzozą, Prądocinem, Olimpinem, Kobylarnią i wsią Nowa Wieś Wielka)
+i Dąbrowa Chełmińska (poza Ostromeckiem). W pozostałych typowe ceny są wyższe: o 20–45 % w gminach
+Szubin i Nakło nad Notecią, o 40–80 % w Sicienku, Solcu Kujawskim, Koronowie (wsie) i Dobrczu,
+a w Białych Błotach i Osielsku 2–3 razy.
 
 * Oferty są zwykle o kilkanaście procent wyższe od cen transakcyjnych, a średnie z kilku ogłoszeń
   potrafią się mocno różnić. Traktuj te liczby jako orientacyjne. Przed negocjacją sprawdź transakcje
@@ -153,13 +216,16 @@ najważniejszy. Strzelce Górne wypadają przeciętnie przy każdym z trzech zes
   | | Dziennie (tam i z powrotem) | Rocznie | Działka 1000 m² |
   |---|---|---|---:|
   | Olimpin | 27 km, 40 min | ok. 5900 km, 147 h, ok. 5,9 tys. zł | ok. 130 tys. zł |
+  | Dziemionna | 42 km, 54 min | ok. 9300 km, 198 h, ok. 9,3 tys. zł | ok. 100 tys. zł |
   | Strzelce Górne | 37 km, 56 min | ok. 8200 km, 205 h, ok. 8,2 tys. zł | ok. 175 tys. zł |
   | Smerzyn | 57 km, 72 min | ok. 12 600 km, 264 h, ok. 12,6 tys. zł | ok. 105 tys. zł |
 
-  Smerzyn jest o ok. 70 tys. zł tańszy od Strzelec Górnych, a dojazd kosztuje tam o ok. 4,4 tys. zł
-  i 59 godzin rocznie więcej, więc różnica w cenie zwraca się dopiero po kilkunastu latach.
-  W porównaniu z Olimpinem oszczędność na działce (ok. 25 tys. zł) zjadają dojazdy w ok. 4 lata.
-  Jeśli pracujesz zdalnie albo nie w centrum, ten rachunek wygląda inaczej.
+  Działka w Smerzynie jest o ok. 70 tys. zł tańsza niż w miejscowości Strzelce Górne, a dojazd kosztuje
+  tam o ok. 4,4 tys. zł i 59 godzin rocznie więcej, więc różnica w cenie zwraca się dopiero po
+  kilkunastu latach. Dziemionna kosztuje mniej więcej tyle co Smerzyn, a dojazd do centrum jest z niej
+  o ok. 3,3 tys. zł i 66 godzin rocznie tańszy. W porównaniu z Olimpinem oszczędność na działce
+  w Smerzynie (ok. 25 tys. zł) zjadają dojazdy w ok. 4 lata. Jeśli pracujesz zdalnie albo nie
+  w centrum, ten rachunek wygląda inaczej.
 
 ## 2. Hałas: drogi, kolej, samoloty
 
@@ -167,14 +233,15 @@ najważniejszy. Strzelce Górne wypadają przeciętnie przy każdym z trzech zes
 Białe Błota i Zielonkę, dalej przez gminę Sicienko (Pawłówek, Osówiec, Szczutki), Żołędowo i na północ
 przez Augustowo, Aleksandrowo, Kusowo, Trzeciewiec i Włóki. Najbardziej obciążone wsie (odsetek
 adresów do 600 m od S5): Aleksandrowo 81 %, Kołaczkowo 78 %, Lisi Ogon 69 %, Trzeciewiec 67 %,
-Lipniki 67 %, Ciele i Zielonka po 49 %. W Strzelcach Górnych S5 przebiega ok. 1,5 km na północny zachód
-od zabudowy (1 % adresów do 600 m), więc to nie jest problem, w przeciwieństwie do drogi wojewódzkiej
-w samej wsi (15 % adresów do 100 m). Smerzyn ma najbliższą drogę ekspresową 9 km dalej, a wojewódzką ok. 2 km dalej.
+Lipniki 67 %, Ciele i Zielonka po 49 %. Od zabudowy wsi Strzelce Górne S5 jest ok. 1,5 km na północny
+zachód (1 % adresów do 600 m), więc to nie jest problem, w przeciwieństwie do drogi wojewódzkiej przez
+wieś (15 % adresów do 100 m). Smerzyn ma najbliższą drogę ekspresową 9 km dalej, a wojewódzką ok. 2 km dalej.
 
 **Kolej.** Najgłośniej przy torach jest w Kruszyńcu (91 % adresów do 300 m), Chmielnikach (82 %),
 Nowej Wsi Wielkiej (70 %), Zamościu (66 %), Wudzynie i Zielonczynie (po 57 %) oraz Kotomierzu (50 %).
 Przez gminę Nowa Wieś Wielka (węzeł magistrali węglowej) jeździ dużo pociągów towarowych, również
-nocą. Wybieraj tam działki co najmniej kilkaset metrów od torów i od DK25.
+nocą. W tańszych wsiach tej gminy do 300 m od torów jest 37 % adresów w Januszkowie, 29 % w Dobromierzu
+i 14 % w Dziemionnie. Wybieraj tam działki co najmniej kilkaset metrów od torów i od DK25.
 
 **Samoloty.** Lotnisko Bydgoszcz (BZG) ma pas o długości 2,5 km i kursie 83°/263°, czyli samoloty
 podchodzą i odlatują wzdłuż osi zachód–wschód. W 2025 r. obsłużyło rekordowe ok. 433–440 tys.
@@ -293,11 +360,15 @@ sprawdź w bazie osuwisk SOPO (PIG-PIB).
 | Osielsko, Białe Błota, Sicienko, Szubin | brak, w opracowaniu | jw. |
 | Nakło nad Notecią | nie znalazłem informacji | sprawdź w BIP |
 
-* W **Strzelcach Górnych** obowiązują dwa MPZP z 30.06.2016 r. (uchwały XIII/163/2016 i XIII/164/2016).
-  Sprawdź wypisem i wyrysem, czy konkretna działka jest w ich granicach i na jaki cel jest przeznaczona.
+* W miejscowości **Strzelce Górne** obowiązują dwa MPZP z 30.06.2016 r. (uchwały XIII/163/2016
+  i XIII/164/2016). Sprawdź wypisem i wyrysem, czy konkretna działka jest w ich granicach i na jaki cel
+  jest przeznaczona.
 * W **Smerzynie** nie znalazłem MPZP. Część ofert to działki z wydanymi WZ (np. osiedle 22 działek
   ok. 400 m od jeziora). Kupując taką działkę, sprawdź datę i treść decyzji WZ oraz to, czy można ją
   przenieść na Ciebie. Nowej WZ do czasu uchwalenia planu ogólnego nie dostaniesz.
+* To samo dotyczy najtańszych wsi w gminie Łabiszyn (Oporówek, Ojrzanowo, Klotyldowo i inne): kupuj
+  tam tylko działkę w MPZP albo z ważną decyzją WZ. W gminach Nowa Wieś Wielka i Dąbrowa Chełmińska
+  nowe WZ są możliwe, ale tylko w obszarze uzupełnienia zabudowy wyznaczonym w planie ogólnym.
 * Zdarza się, że po uchwaleniu planu ogólnego działka trafia do strefy, w której nie można budować domu.
   Dlatego „działka budowlana” w ogłoszeniu to za mało: liczy się MPZP albo ważna decyzja.
 
@@ -309,7 +380,8 @@ Na działce może też być ustanowiona służebność przesyłu. **Strzelce Gó
 dwie linie 110 kV oraz linia najwyższego napięcia (w danych OSM opisana jako 220 kV
 Jasiniec–Pelplin; PSE zastępowała stare linie 220 kV ze stacji Jasiniec nowymi liniami 400 kV,
 m.in. w stronę Jarużyna). Linie WN wyraźnie widać też w Kusowie
-(47 % adresów do 100 m), Pawłówku (27 %), Wypaleniskach (25 %), Obórzni (24 %) i Gądeczu (23 %).
+(47 % adresów do 100 m), Pawłówku (27 %), Wypaleniskach (25 %), Obórzni (24 %) i Gądeczu (23 %),
+a wśród wsi w budżecie w Dąbrowie Wielkiej (15 %) i Oporówku (14 %).
 Przebiegi linii PSE pokazuje Geoportal (warstwa „Polskie Sieci Elektroenergetyczne S.A.”).
 
 ### 5.3. Nowe drogi
@@ -319,7 +391,7 @@ Przebiegi linii PSE pokazuje Geoportal (warstwa „Polskie Sieci Elektroenergety
 * **S10 Bydgoszcz–Wyrzysk** (planowana, wariant 7, ok. 40 km) ma mieć węzły Sadki, Nakło, **Ślesin**
   i **Kruszyn**. Kupując w zachodniej części gmin Sicienko i Nakło, poproś o mapę przebiegu
   z decyzji środowiskowej.
-* Droga wojewódzka ze Strzelec Górnych do węzła S5 Bydgoszcz Północ jest mocno używana przez
+* Droga wojewódzka przez Strzelce Górne do węzła S5 Bydgoszcz Północ jest mocno używana przez
   mieszkańców Fordonu.
 
 ### 5.4. Skażenie po Zachemie
@@ -340,8 +412,10 @@ tylko z wodociągu i nie planuj własnej studni.
   środowiskowe.
 * W danych mapowych są duże chlewnie ok. 1,2–1,5 km na południe i południowy wschód od Olimpina oraz
   zespół obór ok. 2,7 km na zachód. Odwiedź okolicę przy wietrze z południa.
-* Przy Smerzynie najbliższe duże budynki inwentarskie są ok. 4 km od wsi, przy Strzelcach Górnych
-  duże budynki gospodarcze są ok. 1 km na wschód.
+* Przy Smerzynie najbliższe duże budynki inwentarskie są ok. 4 km od wsi, a w miejscowości
+  Strzelce Górne duże budynki gospodarcze są ok. 1 km na wschód od zabudowy.
+* Wśród tanich wsi w gminie Łabiszyn chlewnie są w danych mapowych do 1,5 km od Ojrzanowa (dwie)
+  i Lubostronia (pięć). Odwiedź te miejsca przy różnym wietrze.
 
 ### 5.6. Woda w kranie i susza
 
@@ -362,13 +436,43 @@ i czy są warunki przyłączenia.
 
 * **Kopalnie kruszywa:** ok. 1 km od Kobylarni i Prądocina, ok. 2 km od Olimpina. Oznaczają ruch
   ciężarówek i pył, a wyrobiska z czasem się rozszerzają.
-* **Teren wojskowy:** ok. 3 km od Strzelec Górnych jest ośrodek szkolenia wojskowego koło Borówna
+* **Teren wojskowy:** ok. 3 km od wsi Strzelce Górne jest ośrodek szkolenia wojskowego koło Borówna
   (ok. 9 ha), a ok. 3 km od Mochla wojskowy ośrodek radiolokacyjny. To raczej nie problem.
-* **Ochrona przyrody:** Strzelce Dolne i Ostromecko leżą w Nadwiślańskim Parku Krajobrazowym.
-  To piękne miejsca, ale z ograniczeniami zabudowy.
+* **Ochrona przyrody:** Strzelce Dolne, Ostromecko i Nowy Dwór leżą w Nadwiślańskim Parku
+  Krajobrazowym, a Leszyce w Obszarze Chronionego Krajobrazu Wydm Kotliny Toruńsko-Bydgoskiej.
+  To piękne miejsca, ale z ograniczeniami zabudowy. Sprawdź je w uchwale o parku lub obszarze.
 * **Wiatraki:** w promieniu 2 km od czołówki rankingu i od Twoich faworytów nie ma turbin wiatrowych
   ani potwierdzonych projektów farm wiatrowych w Dobrczu i Łabiszynie. W Dobrczu są oferty dzierżawy
   gruntów pod fotowoltaikę i wiatraki. Plan ogólny i MPZP pokażą, gdzie takie inwestycje będą możliwe.
+
+### 5.9. Pełny koszt działki
+
+Przy ograniczonym budżecie łatwo przeoczyć koszty, które dochodzą do ceny z ogłoszenia:
+
+* **Podatek.** Kupując od osoby prywatnej, płacisz 2 % podatku od czynności cywilnoprawnych (PCC);
+  pobiera go notariusz. Gdy sprzedaje firma będąca czynnym podatnikiem VAT, sprzedaż działki budowlanej
+  jest opodatkowana 23 % VAT, a PCC się wtedy nie płaci. Upewnij się, że cena w ogłoszeniu jest brutto.
+* **Notariusz i księga wieczysta.** Maksymalna taksa notarialna przy cenie 100 tys. zł to 1170 zł netto
+  (1010 zł plus 0,4 % nadwyżki ponad 60 tys. zł), do tego VAT i wypisy aktu. Wniosek o wpis własności
+  do księgi wieczystej kosztuje 200 zł.
+* **Kanalizacja.** Jeśli w drodze nie ma sieci, potrzebne jest szambo albo przydomowa oczyszczalnia.
+  Szambo 10 m³ z montażem kosztuje ok. 5–10 tys. zł, ale potem trzeba je opróżniać (ok. 250–400 zł
+  za wywóz, przy czterech osobach nawet ok. 5 tys. zł rocznie). Przydomowa oczyszczalnia to ok.
+  12–25 tys. zł, o ile pozwala na nią grunt.
+* **Inne przyłącza.** Koszt przyłączy wody, prądu i gazu zależy od odległości od sieci. Przed zakupem
+  poproś o warunki przyłączenia.
+* **Grunt rolny.** Jeśli działka jest w ewidencji gruntem rolnym klasy I–III albo leży na glebach
+  organicznych, przed budową trzeba ją wyłączyć z produkcji rolnej. Pod dom jednorodzinny wyłączenie
+  do 0,05 ha (500 m²) jest zwolnione z opłat (art. 12a ustawy o ochronie gruntów rolnych i leśnych).
+  Powyżej tego limitu mogą obowiązywać opłaty.
+* **Geodeta i badanie gruntu.** Mapa do celów projektowych, wznowienie granic i badanie geotechniczne
+  to razem zwykle kilka tysięcy złotych.
+
+Przykład: działka 1000 m² za 100 tys. zł od osoby prywatnej, bez kanalizacji w drodze. Dochodzi
+2 tys. zł PCC, ok. 2 tys. zł za notariusza i sąd, 5–25 tys. zł za szambo lub oczyszczalnię i kilka
+tysięcy złotych za geodetę i badanie gruntu. Razem ok. 110–135 tys. zł, czyli ok. 110–135 zł/m².
+Działka za 110 zł/m² z kanalizacją w drodze może więc w sumie kosztować tyle samo co „goła” działka
+za 90 zł/m² albo mniej, zwłaszcza że szambo trzeba potem regularnie opróżniać.
 
 ## Strzelce Górne kontra Smerzyn
 
@@ -379,6 +483,7 @@ i czy są warunki przyłączenia.
 | Wielkość (punkty adresowe) | 383, wieś podmiejska | 74, mała wieś |
 | Cena typowa | ok. 175 zł/m² (transakcje w obrębie: 172 zł/m²) | ok. 105 zł/m² (przy jeziorze 220–480 zł/m²) |
 | Działka 1000 m² | ok. 175 tys. zł | ok. 105 tys. zł |
+| Cena a budżet ok. 100 zł/m² | ok. 75 % ponad budżet (najtańsze oferty ok. 138 zł/m², ok. 40 % ponad) | mieści się (ok. +5 %); działki przy jeziorze ponad budżet |
 | Do centrum / na lotnisko (poza szczytem) | 28 min / 30 min | 36 min / 28 min |
 | Komunikacja publiczna | autobus 95 do tramwaju w Fordonie | słaba, stacja kolejowa ok. 14 km |
 | Droga ekspresowa | S5 ok. 1,5 km na północny zachód | 9 km |
@@ -393,36 +498,57 @@ i czy są warunki przyłączenia.
 | Szkoła / sklep | 1,1 km / 0,8 km | ok. 4 km / ok. 3 km (Łabiszyn) |
 | Plan ogólny | brak (nowe WZ niemożliwe) | brak (nowe WZ niemożliwe) |
 | MPZP | są (2016) | nie znalazłem; oferty z WZ |
-| Ocena łączna, miejsce | 76 pkt, 51. z 111 | 81 pkt, 13. z 111 |
+| Ocena łączna, miejsce | 76 pkt, 51. z 111 (poza budżetem) | 81 pkt, 14. z 111 (8. z 30 w budżecie) |
 
-**Werdykt.** Jeśli codziennie dojeżdżasz do centrum albo do Fordonu i ważne są usługi na miejscu,
-Strzelce Górne mają sens. Wybierz wtedy działkę w MPZP, z dala od linii WN, drogi wojewódzkiej
-i krawędzi skarpy. Jeśli pracujesz zdalnie lub rzadziej jeździsz do miasta, a chcesz ciszy, lasu
-i jeziora, Smerzyn jest wyraźnie lepszy i tańszy. Kupuj tam tylko działkę z ważną decyzją WZ
-i sprawdzoną kanalizacją oraz wodą gruntową. Jeśli chcesz pogodzić jedno z drugim, obejrzyj
-Olimpin, Prądocin i Januszkowo/Dobromierz.
+**Werdykt.** Przy budżecie ok. 100 zł/m² realną opcją jest Smerzyn. Działka w miejscowości
+Strzelce Górne kosztowałaby ok. 75 % więcej (przy 1000 m² ok. 175 tys. zł zamiast ok. 100 tys. zł),
+a nawet najtańsze oferty przekraczają budżet o ok. 40 %. Strzelce Górne mają sens tylko wtedy, gdy
+możesz podnieść budżet, codziennie dojeżdżasz do centrum albo do Fordonu i zależy Ci na usługach na
+miejscu. Wybierz wtedy działkę w MPZP, z dala od linii WN, drogi wojewódzkiej i krawędzi skarpy.
+Smerzyn jest dobrym wyborem, jeśli pracujesz zdalnie lub rzadziej jeździsz do miasta, a chcesz ciszy,
+lasu i jeziora. Kupuj tam tylko działkę z ważną decyzją WZ i sprawdzoną kanalizacją oraz wodą gruntową.
+Jeśli chcesz zmieścić się w budżecie i mieć krótszy dojazd, obejrzyj Dziemionnę, Dobromierz
+i Januszkowo (26–27 min do centrum, ok. 95–100 zł/m²) oraz tańsze oferty w Olimpinie.
 
 ## Alternatywy warte obejrzenia
 
-* **Olimpin, Prądocin** (Nowa Wieś Wielka): najbliżej miasta i lotniska w czołówce, las, w Prądocinie
-  jezioro (Jezuickie), plan ogólny uchwalony. Ok. 130–150 zł/m².
-* **Januszkowo, Dobromierz, Dziemionna** (Nowa Wieś Wielka): taniej (ok. 100–110 zł/m²), stacje
-  kolejowe blisko. Unikaj działek przy torach i DK25.
-* **Mochle, Dąbrówka Nowa, Szczutki** (Sicienko): cicha strona zachodnia, ok. 140–150 zł/m², 23–29 min.
-  Gmina bez planu ogólnego, a planowana S10 w stronę Nakła wymaga sprawdzenia.
-* **Ostromecko** (Dąbrowa Chełmińska): park krajobrazowy, las, dolina Wisły, plan ogólny uchwalony.
+**W budżecie (ok. 100 zł/m² lub mniej)**
+
+* **Dziemionna, Dobromierz, Januszkowo** (Nowa Wieś Wielka): ok. 95–100 zł/m², 26–27 min do centrum,
+  przystanki kolejowe 1–3 km od wsi, plan ogólny uchwalony. Unikaj działek przy torach i DK25.
+* **Dąbrowa Wielka, Leszyce** (Nowa Wieś Wielka): ok. 65–90 zł/m², bardzo cicho, dużo lasu,
+  33–34 min do centrum. W Dąbrowie Wielkiej sprzedawane jest osiedle działek pod lasem. Sprawdź
+  odległość od linii WN.
+* **Oporówek, Ojrzanowo, Klotyldowo** (Łabiszyn, okolice Smerzyna): ok. 55–75 zł/m², cicho, ale
+  35–39 min do centrum, bez jeziora tuż obok i z mniejszym wyborem działek. Gmina nie ma planu
+  ogólnego, a przy Ojrzanowie są chlewnie.
+* **Nowy Dwór** (Dąbrowa Chełmińska): ok. 100 zł/m², 32 min do centrum, przystanek kolejowy
+  w Ostromecku, ale w parku krajobrazowym.
+
+**Na granicy budżetu (ok. 115–130 zł/m², tańsze oferty się zdarzają)**
+
+* **Olimpin** (Nowa Wieś Wielka): najszybszy dojazd w czołówce (20 min do centrum, 12 min na lotnisko),
+  las, oferty od ok. 87 zł/m². Chlewnie na południe od wsi.
+* **Kobylarnia** (Nowa Wieś Wielka): 22 / 13 min, oferty od ok. 86 zł/m². Kopalnie kruszywa i część
+  działek nisko nad Notecią.
+
+**Ponad budżet (dla porównania)**
+
+* **Prądocin** (Nowa Wieś Wielka, ok. 150 zł/m²): las i Jezioro Jezuickie, plan ogólny uchwalony.
+* **Mochle, Dąbrówka Nowa, Szczutki** (Sicienko, ok. 140–150 zł/m²): cicha strona zachodnia,
+  23–29 min. Gmina bez planu ogólnego, a planowana S10 w stronę Nakła wymaga sprawdzenia.
+* **Ostromecko** (Dąbrowa Chełmińska, ok. 160 zł/m²): park krajobrazowy, las, dolina Wisły.
   Ograniczenia zabudowy i skarpy (24 % adresów przy krawędzi doliny).
-* **Niemcz, Osielsko, Jagodowo** (Osielsko): najlepsza infrastruktura i dojazd (20–22 min), cicho,
-  bez ryzyka powodzi, ale 280–320 zł/m².
-* **Oporówek, Ojrzanowo, Klotyldowo** (Łabiszyn, okolice Smerzyna): podobnie cicho i jeszcze taniej
-  niż w Smerzynie (ok. 85 zł/m²), ale bez jeziora tuż obok i z mniejszym wyborem działek.
+* **Niemcz, Osielsko, Jagodowo** (Osielsko, 280–320 zł/m²): najlepsza infrastruktura i dojazd
+  (20–22 min), cicho, bez ryzyka powodzi.
 
 ## Lista kontrolna dla konkretnej działki
 
 1. **Planowanie:** wypis i wyrys z MPZP albo ważna decyzja WZ (data, treść, możliwość przeniesienia)
    lub pozwolenie na budowę. W gminie z planem ogólnym sprawdź też strefę i obszar uzupełnienia
    zabudowy. Przejrzyj w BIP projekty planów i decyzje środowiskowe dla okolicy (fermy, kopalnie,
-   farmy PV i wiatrowe, przemysł).
+   farmy PV i wiatrowe, przemysł). W wypisie z ewidencji gruntów sprawdź klasę gruntu (czy trzeba
+   go wyłączyć z produkcji rolnej).
 2. **Księga wieczysta:** właściciel, hipoteki, służebności (zwłaszcza przesyłu), roszczenia.
    **Dostęp do drogi publicznej**: bezpośredni albo przez służebność lub udział w drodze wewnętrznej.
 3. **Woda:** mapy zagrożenia powodziowego ([Hydroportal](https://wody.isok.gov.pl/imap_kzgw/?gpmap=gpMZP)),
@@ -434,14 +560,17 @@ Olimpin, Prądocin i Januszkowo/Dobromierz.
 6. **Linie WN i maszty:** Geoportal (warstwa PSE), pas technologiczny, odległość od budynku.
 7. **Dojazd:** testowy przejazd w szczycie, rozkład autobusu lub pociągu, szkoła i przedszkole
    (rejonizacja, wolne miejsca).
-8. **Cena:** transakcje z Rejestru Cen Nieruchomości zamiast średnich z ogłoszeń, a w umowie
-   przedwstępnej warunki (np. pozytywne badanie gruntu, ważność WZ).
+8. **Cena i budżet:** transakcje z Rejestru Cen Nieruchomości zamiast średnich z ogłoszeń. Pełny
+   koszt (PCC lub VAT, notariusz, przyłącza, szambo lub oczyszczalnia) porównaj z budżetem. W umowie
+   przedwstępnej zapisz warunki (np. pozytywne badanie gruntu, ważność WZ).
 9. **Sąsiedztwo rolne:** opryski, obornik, maszyny na drodze, dzierżawy pod fotowoltaikę.
 
 ## Ograniczenia analizy
 
 * **Ceny** to głównie oferty z kilku ostatnich miesięcy, a dla wielu wsi użyłem średniej gminy.
-  Wsie bliżej miasta są zwykle droższe niż średnia ich gminy.
+  Wsie bliżej miasta są zwykle droższe niż średnia ich gminy. Ceny części tanich wsi (Leszyce,
+  Smogorzewo, Klotyldowo, Dąbrowa Wielka) opierają się na 1–3 ofertach, więc granica między „w budżecie”
+  a „ponad budżet” jest tam przybliżona.
 * **Hałas** liczyłem z odległości, nie akustycznie. Model nie zna natężenia ruchu, ekranów ani
   ukształtowania terenu. Korytarz lotniska to uproszczona geometria, a nie rzeczywiste trasy
   podejść, loty wojskowe czy aeroklubowe.
@@ -462,7 +591,8 @@ Olimpin, Prądocin i Januszkowo/Dobromierz.
 * [`skrypty/02_analiza.py`](skrypty/02_analiza.py): liczy wskaźniki dla każdej miejscowości (potrzebny
   też Copernicus DEM GLO-30, kafle N52/N53 × E017/E018).
 * [`skrypty/03_ocena.py`](skrypty/03_ocena.py): łączy wskaźniki z cenami i planami, liczy ranking
-  i tworzy mapę. Tu zmienisz wagi kryteriów.
+  i tworzy mapę. Tu zmienisz wagi kryteriów i budżet (`BUDZET_ZL_M2`).
+* [`CLAUDE.md`](CLAUDE.md): Twoje wytyczne (kryteria, budżet, faworyci) dla kolejnych analiz.
 
 ```bash
 pip install geopandas pyarrow networkx rasterio scipy
@@ -493,16 +623,43 @@ python3 skrypty/03_ocena.py dane
   [Olimpin](https://adresowo.pl/dzialki/olimpin/), [Mochle](https://adresowo.pl/dzialki/mochle/),
   [Ostromecko](https://adresowo.pl/dzialki/ostromecko/), [gmina Szubin](https://adresowo.pl/dzialki/gmina-szubin/),
   [gmina Koronowo](https://adresowo.pl/dzialki/gmina-koronowo/), [gmina Nakło](https://adresowo.pl/dzialki/gmina-naklo-nad-notecia/),
-  [gmina Solec Kujawski](https://adresowo.pl/dzialki/gmina-solec-kujawski/)
+  [gmina Solec Kujawski](https://adresowo.pl/dzialki/gmina-solec-kujawski/),
+  [Januszkowo](https://adresowo.pl/dzialki/januszkowo/), [Kobylarnia](https://adresowo.pl/dzialki/kobylarnia/),
+  [wieś Nowa Wieś Wielka](https://adresowo.pl/dzialki/nowa-wies-wielka-n/),
+  [Dąbrowa Wielka](https://adresowo.pl/dzialki/dabrowa-wielka/fz1),
+  [Ojrzanowo](https://adresowo.pl/dzialki/ojrzanowo/), [Oporówek](https://adresowo.pl/dzialki/oporowek-A/)
 * Otodom: [Strzelce Górne](https://otodom.pl/pl/wyniki/sprzedaz/dzialka/kujawsko--pomorskie/bydgoski/dobrcz/strzelce-gorne),
   [Olimpin](https://otodom.pl/pl/wyniki/sprzedaz/dzialka/kujawsko--pomorskie/bydgoski/nowa-wies-wielka/olimpin),
   [Prądocin](https://www.otodom.pl/pl/wyniki/sprzedaz/dzialka,rynek-wtorny/kujawsko--pomorskie/bydgoski/nowa-wies-wielka/pradocin),
   [Brzoza](https://www.otodom.pl/pl/wyniki/sprzedaz/dzialka/kujawsko--pomorskie/bydgoski/nowa-wies-wielka/brzoza),
   [Mochle](https://www.otodom.pl/pl/wyniki/sprzedaz/dzialka/kujawsko--pomorskie/bydgoski/sicienko/mochle),
   [gmina Łabiszyn](https://otodom.pl/pl/wyniki/sprzedaz/dzialka/kujawsko--pomorskie/zninski/labiszyn),
-  [Smerzyn: działka na osiedlu przy jeziorze](https://www.otodom.pl/pl/oferta/dzialka-na-nowopowstajacym-osiedlu-blisko-jeziora-ID4cxe9.html)
+  [Smerzyn: działka na osiedlu przy jeziorze](https://www.otodom.pl/pl/oferta/dzialka-na-nowopowstajacym-osiedlu-blisko-jeziora-ID4cxe9.html),
+  [Januszkowo](https://www.otodom.pl/pl/wyniki/sprzedaz/dzialka/kujawsko--pomorskie/bydgoski/nowa-wies-wielka/januszkowo),
+  [Dąbrowa Wielka](https://www.otodom.pl/pl/wyniki/sprzedaz/dzialka/kujawsko--pomorskie/bydgoski/nowa-wies-wielka/dabrowa-wielka),
+  [Dąbrowa Wielka: działki pod lasem](https://www.otodom.pl/pl/oferta/cisza-i-las-dzialki-z-mediami-blisko-bydgoszczy-ID4A5W9),
+  [wieś Nowa Wieś Wielka](https://www.otodom.pl/pl/wyniki/sprzedaz/dzialka/kujawsko--pomorskie/bydgoski/nowa-wies-wielka/nowa-wies-wielka),
+  [Kobylarnia: działka z MPZP](https://www.otodom.pl/pl/oferta/na-sprzedaz-dz-budowlana-o-pow-1-364-m2-kobylarnia-mpzp-ID4zkza),
+  [Ojrzanowo](https://www.otodom.pl/pl/wyniki/sprzedaz/dzialka/kujawsko--pomorskie/zninski/labiszyn/ojrzanowo),
+  [Oporówek](https://www.otodom.pl/pl/wyniki/sprzedaz/dzialka/kujawsko--pomorskie/zninski/labiszyn/oporowek),
+  [Annowo](https://www.otodom.pl/pl/wyniki/sprzedaz/dzialka/kujawsko--pomorskie/zninski/labiszyn/annowo),
+  [Nowy Dwór](https://www.otodom.pl/pl/wyniki/sprzedaz/dzialka/kujawsko--pomorskie/bydgoski/dabrowa-chelminska/nowy-dwor)
 * Domiporta: [Dziemionna](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-dziemionna-1440m2/155832768),
-  [Olimpin](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-olimpin-1376m2/156799318)
+  [Olimpin](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-olimpin-1376m2/156799318),
+  [Leszyce](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-leszyce-1726m2/156263970),
+  [Klotyldowo](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-klotyldowo-1398m2/155787891),
+  [Nowy Dwór](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-nowy-dwor-3149m2/156446054),
+  [Annowo](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-annowo-1000m2/156817653),
+  [Nowe Dąbie](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-nowe-dabie-1924m2/156500383)
+
+**Koszty zakupu i budowy**
+* Grunt rolny: [art. 12a ustawy o ochronie gruntów rolnych i leśnych (lexlege.pl)](https://lexlege.pl/ustawa-o-ochronie-gruntow-rolnych-i-lesnych/art-12a/)
+* Notariusz: [Infor: maksymalne stawki taksy notarialnej](https://www.infor.pl/wskazniki/oplaty/taksa-notarialna-maksymalne-wynagrodzenie-notariuszy/144,Maksymalne-stawki-taksy-notarialnej.html),
+  [Rzeczpospolita: ile płacimy u notariusza](https://www.rp.pl/narzedzia/art16100781-ile-placimy-u-notariusza)
+* Szambo i oczyszczalnia: [Murator: ceny szamb betonowych](https://muratordom.pl/cenniki-budowlane/ceny-szamb-betonowych-10-m3-i-12-m3-w-2025-roku-ile-kosztuje-szambo-z-montazem-aa-KkNC-SNdm-hhkZ.html),
+  [cenauslug.pl: ile kosztuje szambo](https://cenauslug.pl/poradniki/ile-kosztuje-szambo-cennik-betonowych-plastikowych-i-koszt-montazu),
+  [cenauslug.pl: szambo czy oczyszczalnia](https://cenauslug.pl/poradniki/szambo-czy-przydomowa-oczyszczalnia-sciekow-porownanie-kosztow-wad-i-zalet),
+  [kb.pl: cennik przydomowych oczyszczalni](https://kb.pl/porady/przydomowa-oczyszczalnia-sciekow-koszty-zastosowanie-porady/)
 
 **Planowanie przestrzenne**
 * [Gruntownie: termin planów ogólnych przesunięty na 31.08.2026](https://gruntownie.eu/blog/plan-ogolny-termin-31-sierpnia-2026-ustawa-podpisana),

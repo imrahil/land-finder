@@ -7,6 +7,9 @@ Każde kryterium dostaje ocenę 0-100 (więcej = lepiej), a ocena łączna to ś
 Wagi i progi są celowo proste i jawne - zmień je w słowniku WAGI lub w funkcjach poniżej,
 jeśli coś jest dla Ciebie ważniejsze (np. tylko cisza i cena).
 
+Budżet (BUDZET_ZL_M2, wytyczne w CLAUDE.md) nie zmienia oceny łącznej: każda miejscowość dostaje
+etykietę "mieści się" / "na granicy" / "ponad budżet" i osobne miejsce w rankingu tych, które się mieszczą.
+
 Użycie: python3 03_ocena.py [katalog_dane]   (domyślnie: ../dane względem skryptu)
 """
 import sys, os, json
@@ -18,6 +21,12 @@ DANE = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.pat
 WAGI = {"cena": 0.25, "halas": 0.25, "woda_teren": 0.15, "dojazd": 0.25, "inne": 0.10}
 ULUBIONE = {"Strzelce Górne", "Smerzyn"}
 MIN_ADRESOW = 30          # mniejsze przysiółki są w tabeli, ale poza rankingiem (mało danych)
+
+# Budżet: ok. 100 zł/m². Ceny w danych to typowe ceny miejscowości, a pojedyncze działki bywają
+# o 20-30 % tańsze lub droższe, dlatego są dwa progi.
+BUDZET_ZL_M2 = 100
+MIESCI_SIE_DO = 1.10      # cena typowa do +10 % budżetu: mieści się
+NA_GRANICY_DO = 1.30      # do +30 %: na granicy (trzeba szukać tańszych ofert w tej miejscowości)
 
 m = pd.read_csv(os.path.join(DANE, "metryki_miejscowosci.csv"))
 cg = pd.read_csv(os.path.join(DANE, "ceny_gminy.csv"))
@@ -32,6 +41,9 @@ cena_m = {(r.gmina, r.miejscowosc): r.cena_typowa for r in cm.itertuples()}
 m["cena_zl_m2"] = [cena_m.get((g, n), cena_g.get(gc)) for g, n, gc in zip(m.gmina, m.miejscowosc, m.gmina_cen)]
 m["cena_zrodlo"] = ["miejscowość" if (g, n) in cena_m else "średnia gminy"
                     for g, n in zip(m.gmina, m.miejscowosc)]
+m["cena_vs_budzet_proc"] = (100 * (m.cena_zl_m2 / BUDZET_ZL_M2 - 1)).round().astype(int)
+m["budzet"] = np.select([m.cena_zl_m2 <= BUDZET_ZL_M2 * MIESCI_SIE_DO, m.cena_zl_m2 <= BUDZET_ZL_M2 * NA_GRANICY_DO],
+                        ["mieści się", "na granicy"], "ponad budżet")
 
 
 def clip(x):
@@ -103,7 +115,8 @@ KORYTARZ_LOTNISKA = "W korytarzu podejść/odlotów lotniska BZG."
 TOWAROWA_DK25 = "Linia kolejowa (także pociągi towarowe) i DK25 - wybieraj działki z dala od torów i drogi."
 FERMA_DROBIU = "Spór o przemysłową fermę drobiu (plan >13 mln brojlerów/rok) - sprawdź status w BIP Łabiszyna."
 UWAGI = {
-    "Olimpin": "Chlewnie 1,2-1,5 km na S/SE, obory ok. 2,7 km na W (dane OSM); S10 w budowie ok. 2,8 km na N.",
+    "Olimpin": "Chlewnie 1,2-1,5 km na S/SE, obory ok. 2,7 km na W (dane OSM); S10 w budowie ok. 2,8 km na N; "
+               "oferty od ok. 87 zł/m², więc w budżecie tylko tańsze działki.",
     "Brzoza": "Budowa S10 i obwodnicy Brzozy (nowy przebieg DK25); DK25 i kolej przy wsi.",
     "Prądocin": "Kopalnia kruszywa ok. 1 km.",
     "Kobylarnia": "Kopalnie kruszywa ok. 1 km; część zabudowy nisko w dolinie Noteci.",
@@ -114,8 +127,10 @@ UWAGI = {
     "Ślesin": "Planowany węzeł S10 'Ślesin'.",
     "Otorowo": "Zasięg skażenia wód podziemnych po Zachemie (studnie) - tylko woda z wodociągu.",
     "Strzelce Górne": "Linie 110 kV i linia najwyższego napięcia przy wsi; DW przez wieś; krawędź doliny Wisły "
-                      "na wschodnim skraju; MPZP z 2016 r. (XIII/163/2016, XIII/164/2016).",
-    "Smerzyn": "Nie znaleziono MPZP - tylko działki z ważną decyzją WZ; jezioro i las; usługi w Łabiszynie (ok. 4 km).",
+                      "na wschodnim skraju; MPZP z 2016 r. (XIII/163/2016, XIII/164/2016); najtańsze oferty "
+                      "ok. 138 zł/m², czyli też ponad budżet.",
+    "Smerzyn": "Nie znaleziono MPZP - tylko działki z ważną decyzją WZ; jezioro i las; usługi w Łabiszynie (ok. 4 km); "
+               "działki przy samym jeziorze (220-480 zł/m²) są ponad budżet.",
     "Wielki Sosnowiec": FERMA_DROBIU, "Pszczółczyn": FERMA_DROBIU, "Władysławowo": FERMA_DROBIU,
     "Białe Błota": KORYTARZ_LOTNISKA, "Trzciniec": KORYTARZ_LOTNISKA, "Murowaniec": KORYTARZ_LOTNISKA,
     "Lipniki": KORYTARZ_LOTNISKA, "Kruszyn Krajeński": KORYTARZ_LOTNISKA,
@@ -127,16 +142,20 @@ m["uwagi"] = m.miejscowosc.map(UWAGI).fillna("")
 m["typ"] = np.where(m.gmina.str.startswith("Bydgoszcz"), "dzielnica miasta (odniesienie)",
                     np.where(m.adresy < MIN_ADRESOW, "przysiółek (poza rankingiem)", "miejscowość"))
 ranked = m.typ == "miejscowość"
-for kol, src in (("miejsce_w_rankingu", "ocena_laczna"), ("miejsce_profil_dojazd", "ocena_profil_dojazd"),
-                 ("miejsce_profil_cisza_cena", "ocena_profil_cisza_cena")):
+w_budzecie = ranked & (m.budzet == "mieści się")
+for kol, src, maska in (("miejsce_w_rankingu", "ocena_laczna", ranked),
+                        ("miejsce_profil_dojazd", "ocena_profil_dojazd", ranked),
+                        ("miejsce_profil_cisza_cena", "ocena_profil_cisza_cena", ranked),
+                        ("miejsce_w_budzecie", "ocena_laczna", w_budzecie)):
     # kolejność wg niezaokrąglonej sumy (zaokrąglone oceny mogą remisować)
-    order = surowe.loc[ranked, src].sort_values(ascending=False).index
+    order = surowe.loc[maska, src].sort_values(ascending=False).index
     m[kol] = pd.Series(range(1, len(order) + 1), index=order).astype("Int64")
 
 cols = ["miejsce_w_rankingu", "gmina", "miejscowosc", "typ", "adresy", "ocena_laczna", "ocena_cena",
         "ocena_halas", "ocena_woda_teren", "ocena_dojazd", "ocena_inne", "atut_otoczenie",
         "ocena_profil_dojazd", "miejsce_profil_dojazd", "ocena_profil_cisza_cena", "miejsce_profil_cisza_cena",
-        "cena_zl_m2", "cena_zrodlo", "min_do_centrum", "min_do_lotniska", "plan_ogolny", "uwaga_planistyczna", "uwagi",
+        "cena_zl_m2", "cena_zrodlo", "budzet", "cena_vs_budzet_proc", "miejsce_w_budzecie",
+        "min_do_centrum", "min_do_lotniska", "plan_ogolny", "uwaga_planistyczna", "uwagi",
         "kara_S", "kara_S_budowa", "kara_DK_DW", "kara_kolej", "kara_lotnisko", "lat", "lon"]
 out = m.sort_values(["miejsce_w_rankingu", "ocena_laczna"], ascending=[True, False], na_position="last")[cols]
 out.to_csv(os.path.join(DANE, "ranking.csv"), index=False)
@@ -155,6 +174,9 @@ for r in m.to_dict("records"):
         "Ocena łączna (0-100)": int(r["ocena_laczna"]),
         "Cena / hałas / woda / dojazd / inne": f'{r["ocena_cena"]} / {r["ocena_halas"]} / {r["ocena_woda_teren"]} / {r["ocena_dojazd"]} / {r["ocena_inne"]}',
         "Cena orientacyjna [zł/m²]": int(r["cena_zl_m2"]),
+        f"Cena a budżet {BUDZET_ZL_M2} zł/m²": f'{r["budzet"]} ({r["cena_vs_budzet_proc"]:+d} %)',
+        "Miejsce wśród mieszczących się w budżecie":
+            None if pd.isna(r["miejsce_w_budzecie"]) else int(r["miejsce_w_budzecie"]),
         "Dojazd do centrum [min]": r["min_do_centrum"], "Dojazd na lotnisko [min]": r["min_do_lotniska"],
         "Adresy w 600 m od drogi S [%]": int(r["S_proc_600m"]),
         "Adresy w korytarzu lotniska [%]": int(r["lotn_korytarz_proc"]),
@@ -169,6 +191,10 @@ for r in m.to_dict("records"):
         props["marker-symbol"] = "star"
     elif r["typ"].startswith("dzielnica"):
         props["marker-symbol"] = "building"
+    elif r["budzet"] == "mieści się":
+        props["marker-symbol"] = "circle"
+    elif r["budzet"] == "na granicy":
+        props["marker-symbol"] = "circle-stroked"
     feats.append({"type": "Feature", "properties": props,
                   "geometry": {"type": "Point", "coordinates": [round(r["lon"], 5), round(r["lat"], 5)]}})
 with open(os.path.join(DANE, "miejscowosci.geojson"), "w", encoding="utf-8") as f:
@@ -177,4 +203,8 @@ with open(os.path.join(DANE, "miejscowosci.geojson"), "w", encoding="utf-8") as 
 pd.set_option("display.width", 220)
 print(out[out.typ == "miejscowość"][["miejsce_w_rankingu", "gmina", "miejscowosc", "ocena_laczna", "ocena_cena",
                                      "ocena_halas", "ocena_woda_teren", "ocena_dojazd", "ocena_inne",
-                                     "atut_otoczenie", "cena_zl_m2", "plan_ogolny"]].to_string(index=False))
+                                     "atut_otoczenie", "cena_zl_m2", "budzet", "plan_ogolny"]].to_string(index=False))
+print(f"\nW budżecie {BUDZET_ZL_M2} zł/m² (cena typowa do {BUDZET_ZL_M2 * MIESCI_SIE_DO:.0f} zł/m²):")
+print(out[out.miejsce_w_budzecie.notna()].sort_values("miejsce_w_budzecie")[
+    ["miejsce_w_budzecie", "miejsce_w_rankingu", "gmina", "miejscowosc", "ocena_laczna", "cena_zl_m2",
+     "min_do_centrum", "min_do_lotniska", "plan_ogolny"]].to_string(index=False))

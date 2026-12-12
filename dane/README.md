@@ -9,12 +9,13 @@ Stan na grudzień 2026. Opis metody i wnioski są w [`../RAPORT.md`](../RAPORT.m
 | [`miejscowosci.geojson`](miejscowosci.geojson) | Mapa punktów z oceną (GitHub pokazuje ją jako interaktywną mapę) | `skrypty/03_ocena.py` |
 | [`warstwy.geojson`](warstwy.geojson) | Mapa: drogi ekspresowe (istniejące i w budowie), linie WN, turbiny wiatrowe, pas i korytarze lotniska | `skrypty/02_analiza.py` |
 | [`ceny_gminy.csv`](ceny_gminy.csv) | Ceny działek budowlanych w gminach (oferty i transakcje), ze źródłami | zebrane ręcznie |
-| [`ceny_miejscowosci.csv`](ceny_miejscowosci.csv) | Ceny dla wybranych wsi, gdy było dość ofert | zebrane ręcznie |
+| [`ceny_miejscowosci.csv`](ceny_miejscowosci.csv) | Ceny dla 30 miejscowości (oferty i transakcje), ze źródłami; dla części tanich wsi tylko 1–3 oferty | zebrane ręcznie |
 | [`plany_ogolne.csv`](plany_ogolne.csv) | Status planów ogólnych gmin (ważny dla warunków zabudowy) | zebrane ręcznie |
 
 Kolory na mapie `miejscowosci.geojson`: ciemnozielony ≥ 82 pkt, jasnozielony 78–81, żółty 74–77,
 pomarańczowy 70–73, czerwony < 70, szary = dzielnica Bydgoszczy lub przysiółek poza rankingiem.
-Gwiazdki to Strzelce Górne i Smerzyn.
+Gwiazdki to Strzelce Górne i Smerzyn. Kropka w znaczniku oznacza, że typowa cena mieści się w budżecie
+ok. 100 zł/m² (do 110 zł/m²), a pusty okrąg, że jest na granicy (111–130 zł/m²).
 
 ## Najważniejsze kolumny `metryki_miejscowosci.csv`
 
@@ -58,6 +59,11 @@ faktycznie mieszkają) spełniających warunek. `_med_m` to mediana odległości
 `ocena_profil_dojazd` i `ocena_profil_cisza_cena` to te same oceny przy innych wagach.
 Kolumny `kara_*` pokazują, skąd biorą się punkty ujemne za hałas. `atut_otoczenie` (las, jezioro)
 nie wchodzi do oceny łącznej. `uwagi` to ręczne notatki z researchu (np. planowana droga, ferma).
+
+`budzet` mówi, jak typowa cena (`cena_zl_m2`) ma się do budżetu ok. 100 zł/m²: „mieści się” (do 110 zł/m²),
+„na granicy” (111–130 zł/m²) albo „ponad budżet”. `cena_vs_budzet_proc` to różnica w procentach,
+a `miejsce_w_budzecie` to miejsce wśród miejscowości, które mieszczą się w budżecie (według oceny łącznej).
+Budżet i progi ustawia się w `skrypty/03_ocena.py` (`BUDZET_ZL_M2`, `MIESCI_SIE_DO`, `NA_GRANICY_DO`).
 
 ## Licencje i atrybucja
 
