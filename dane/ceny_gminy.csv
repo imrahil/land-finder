@@ -1,0 +1,13 @@
+gmina,cena_min,cena_max,cena_typowa,transakcyjna_rcn,ofertowa,zrodla,uwagi
+Osielsko,220,400,280,225,333,"dzialkopedia.pl (RCN: 225 zł/m², 1086 transakcji, +19% r/r); adresowo.pl (oferty: 333 zł/m², wieś Osielsko 394 zł/m²)",najdroższa gmina powiatu bydgoskiego
+Białe Błota,170,230,200,170-201,226,"dzialkopedia.pl (RCN: 170 zł/m² z 5 lat / 201 zł/m²); adresowo.pl (oferty: 226 zł/m², 95 ofert)",
+Dobrcz,150,240,170,157-168,243,"dzialkopedia.pl (RCN: 157-168 zł/m²); adresowo.pl (oferty: 243 zł/m², 79 ofert)",średnia ofert zawyżona przez małe działki
+Sicienko,130,180,150,145,145,"dzialkopedia.pl (RCN: 145 zł/m², 83 transakcje); adresowo.pl (oferty: 145 zł/m², wieś Sicienko 180)",
+Koronowo,150,240,170,158,235,"dzialkopedia.pl (RCN: 158 zł/m², 3 lata); adresowo.pl (oferty: 235 zł/m², miasto 304)",wsie tańsze niż miasto Koronowo
+Solec Kujawski,130,200,160,183,132,"dzialkopedia.pl (RCN: ok. 183 zł/m²); adresowo.pl (oferty: 132 zł/m² gmina, 164-201 miasto)",dane niespójne
+Nowa Wieś Wielka,90,140,110,88,114-118,"dzialkopedia.pl (RCN: 88 zł/m², 408 transakcji); adresowo.pl (oferty: 114-118 zł/m²)",
+Dąbrowa Chełmińska,90,230,100,94,86-102,"dzialkopedia.pl (RCN: 94 zł/m², 84 transakcje); adresowo.pl (oferty: 86-102 zł/m², Ostromecko 226)",Ostromecko wyraźnie droższe od reszty gminy
+Łabiszyn,70,110,85,70,106,"dzialkopedia.pl (tabela powiatu żnińskiego: ok. 70 zł/m²); adresowo.pl (oferty: 106 zł/m², 54 oferty)",
+Szubin,120,190,135,190?,138,"adresowo.pl (oferty: 138 zł/m², 98 ofert; Rynarzewo 120); dzialkopedia.pl (niespójne: 190-247 zł/m²)",dane RCN niespójne
+Nakło nad Notecią,120,150,130,124,136,"dzialkopedia.pl (rynkowa 124 zł/m², 123 transakcje); adresowo.pl (oferty: 136 zł/m²)",
+Bydgoszcz (miasto),200,400,280,204,281,"dzialkopedia.pl (RCN: 204 zł/m², średnia rynkowa 281 zł/m²)",dzielnice peryferyjne; centrum droższe

@@ -1,0 +1,3671 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Niemcz",
+    "Gmina": "Osielsko",
+    "Miejsce w rankingu": 75,
+    "Ocena łączna (0-100)": 72,
+    "Cena / hałas / woda / dojazd / inne": "12 / 99 / 100 / 78 / 100",
+    "Cena orientacyjna [zł/m²]": 300,
+    "Dojazd do centrum [min]": 20.0,
+    "Dojazd na lotnisko [min]": 22.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 42,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#fc8d59",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.03593,
+     53.18551
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Osielsko",
+    "Gmina": "Osielsko",
+    "Miejsce w rankingu": 87,
+    "Ocena łączna (0-100)": 70,
+    "Cena / hałas / woda / dojazd / inne": "4 / 99 / 100 / 78 / 100",
+    "Cena orientacyjna [zł/m²]": 320,
+    "Dojazd do centrum [min]": 20.0,
+    "Dojazd na lotnisko [min]": 22.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 21,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#fc8d59",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.07513,
+     53.18545
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Myślęcinek",
+    "Gmina": "Osielsko",
+    "Miejsce w rankingu": 56,
+    "Ocena łączna (0-100)": 76,
+    "Cena / hałas / woda / dojazd / inne": "20 / 96 / 100 / 88 / 100",
+    "Cena orientacyjna [zł/m²]": 280,
+    "Dojazd do centrum [min]": 17.0,
+    "Dojazd na lotnisko [min]": 19.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 48,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#fee08b",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.05424,
+     53.17577
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Czarnówczyn",
+    "Gmina": "Osielsko",
+    "Miejsce w rankingu": 77,
+    "Ocena łączna (0-100)": 72,
+    "Cena / hałas / woda / dojazd / inne": "20 / 100 / 88 / 76 / 100",
+    "Cena orientacyjna [zł/m²]": 280,
+    "Dojazd do centrum [min]": 21.0,
+    "Dojazd na lotnisko [min]": 22.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 48,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#fc8d59",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.08909,
+     53.1671
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Jagodowo",
+    "Gmina": "Osielsko",
+    "Miejsce w rankingu": 73,
+    "Ocena łączna (0-100)": 73,
+    "Cena / hałas / woda / dojazd / inne": "20 / 100 / 100 / 72 / 100",
+    "Cena orientacyjna [zł/m²]": 280,
+    "Dojazd do centrum [min]": 22.0,
+    "Dojazd na lotnisko [min]": 24.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 47,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#fc8d59",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.04347,
+     53.19877
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Maksymilianowo",
+    "Gmina": "Osielsko",
+    "Miejsce w rankingu": 96,
+    "Ocena łączna (0-100)": 68,
+    "Cena / hałas / woda / dojazd / inne": "20 / 89 / 100 / 65 / 90",
+    "Cena orientacyjna [zł/m²]": 280,
+    "Dojazd do centrum [min]": 24.0,
+    "Dojazd na lotnisko [min]": 26.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 64,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#d73027",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.03722,
+     53.21254
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Niwy",
+    "Gmina": "Osielsko",
+    "Miejsce w rankingu": 81,
+    "Ocena łączna (0-100)": 71,
+    "Cena / hałas / woda / dojazd / inne": "20 / 100 / 100 / 65 / 100",
+    "Cena orientacyjna [zł/m²]": 280,
+    "Dojazd do centrum [min]": 24.0,
+    "Dojazd na lotnisko [min]": 26.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 55,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#fc8d59",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.1007,
+     53.19442
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Żołędowo",
+    "Gmina": "Osielsko",
+    "Miejsce w rankingu": 95,
+    "Ocena łączna (0-100)": 68,
+    "Cena / hałas / woda / dojazd / inne": "20 / 89 / 100 / 63 / 100",
+    "Cena orientacyjna [zł/m²]": 280,
+    "Dojazd do centrum [min]": 25.0,
+    "Dojazd na lotnisko [min]": 26.0,
+    "Adresy w 600 m od drogi S [%]": 26,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 38,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#d73027",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.05889,
+     53.21633
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Jarużyn",
+    "Gmina": "Osielsko",
+    "Miejsce w rankingu": 101,
+    "Ocena łączna (0-100)": 66,
+    "Cena / hałas / woda / dojazd / inne": "20 / 100 / 99 / 47 / 98",
+    "Cena orientacyjna [zł/m²]": 280,
+    "Dojazd do centrum [min]": 30.0,
+    "Dojazd na lotnisko [min]": 31.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 5,
+    "Las w promieniu 1 km [%]": 39,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#d73027",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.15358,
+     53.20018
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Bożenkowo",
+    "Gmina": "Osielsko",
+    "Miejsce w rankingu": 102,
+    "Ocena łączna (0-100)": 66,
+    "Cena / hałas / woda / dojazd / inne": "20 / 97 / 98 / 57 / 80",
+    "Cena orientacyjna [zł/m²]": 280,
+    "Dojazd do centrum [min]": 27.0,
+    "Dojazd na lotnisko [min]": 28.0,
+    "Adresy w 600 m od drogi S [%]": 1,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 1,
+    "Adresy ≤100 m od linii WN [%]": 9,
+    "Las w promieniu 1 km [%]": 91,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#d73027",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.96727,
+     53.23375
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Wilcze",
+    "Gmina": "Osielsko",
+    "Miejsce w rankingu": 97,
+    "Ocena łączna (0-100)": 67,
+    "Cena / hałas / woda / dojazd / inne": "20 / 91 / 100 / 59 / 98",
+    "Cena orientacyjna [zł/m²]": 280,
+    "Dojazd do centrum [min]": 26.0,
+    "Dojazd na lotnisko [min]": 28.0,
+    "Adresy w 600 m od drogi S [%]": 15,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 3,
+    "Las w promieniu 1 km [%]": 41,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#d73027",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.12279,
+     53.20917
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Strzelce Górne",
+    "Gmina": "Dobrcz",
+    "Miejsce w rankingu": 51,
+    "Ocena łączna (0-100)": 76,
+    "Cena / hałas / woda / dojazd / inne": "62 / 96 / 97 / 53 / 92",
+    "Cena orientacyjna [zł/m²]": 175,
+    "Dojazd do centrum [min]": 28.0,
+    "Dojazd na lotnisko [min]": 30.0,
+    "Adresy w 600 m od drogi S [%]": 1,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 15,
+    "Las w promieniu 1 km [%]": 20,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "Linie 110 kV i linia najwyższego napięcia przy wsi; DW przez wieś; krawędź doliny Wisły na wschodnim skraju; MPZP z 2016 r. (XIII/163/2016, XIII/164/2016).",
+    "marker-color": "#fee08b",
+    "marker-size": "large",
+    "marker-symbol": "star"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.14371,
+     53.21131
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Strzelce Dolne",
+    "Gmina": "Dobrcz",
+    "Miejsce w rankingu": 70,
+    "Ocena łączna (0-100)": 73,
+    "Cena / hałas / woda / dojazd / inne": "64 / 85 / 92 / 49 / 100",
+    "Cena orientacyjna [zł/m²]": 170,
+    "Dojazd do centrum [min]": 29.0,
+    "Dojazd na lotnisko [min]": 31.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 1,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 36,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "Nadwiślański Park Krajobrazowy (ograniczenia zabudowy); dolina Wisły.",
+    "marker-color": "#fc8d59",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.17646,
+     53.20799
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Gądecz",
+    "Gmina": "Dobrcz",
+    "Miejsce w rankingu": 72,
+    "Ocena łączna (0-100)": 73,
+    "Cena / hałas / woda / dojazd / inne": "64 / 90 / 94 / 46 / 88",
+    "Cena orientacyjna [zł/m²]": 170,
+    "Dojazd do centrum [min]": 30.0,
+    "Dojazd na lotnisko [min]": 32.0,
+    "Adresy w 600 m od drogi S [%]": 17,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 23,
+    "Las w promieniu 1 km [%]": 9,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#fc8d59",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.17134,
+     53.22595
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Borówno",
+    "Gmina": "Dobrcz",
+    "Miejsce w rankingu": 52,
+    "Ocena łączna (0-100)": 76,
+    "Cena / hałas / woda / dojazd / inne": "64 / 95 / 100 / 49 / 90",
+    "Cena orientacyjna [zł/m²]": 170,
+    "Dojazd do centrum [min]": 29.0,
+    "Dojazd na lotnisko [min]": 31.0,
+    "Adresy w 600 m od drogi S [%]": 11,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 41,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#fee08b",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.13299,
+     53.23702
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Nekla",
+    "Gmina": "Dobrcz",
+    "Miejsce w rankingu": 55,
+    "Ocena łączna (0-100)": 76,
+    "Cena / hałas / woda / dojazd / inne": "64 / 95 / 100 / 49 / 90",
+    "Cena orientacyjna [zł/m²]": 170,
+    "Dojazd do centrum [min]": 29.0,
+    "Dojazd na lotnisko [min]": 31.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 52,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#fee08b",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.08467,
+     53.24747
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Augustowo",
+    "Gmina": "Dobrcz",
+    "Miejsce w rankingu": 50,
+    "Ocena łączna (0-100)": 76,
+    "Cena / hałas / woda / dojazd / inne": "64 / 86 / 100 / 56 / 100",
+    "Cena orientacyjna [zł/m²]": 170,
+    "Dojazd do centrum [min]": 27.0,
+    "Dojazd na lotnisko [min]": 29.0,
+    "Adresy w 600 m od drogi S [%]": 40,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 29,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#fee08b",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.09056,
+     53.2261
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Aleksandrowo",
+    "Gmina": "Dobrcz",
+    "Miejsce w rankingu": 100,
+    "Ocena łączna (0-100)": 66,
+    "Cena / hałas / woda / dojazd / inne": "64 / 53 / 100 / 53 / 92",
+    "Cena orientacyjna [zł/m²]": 170,
+    "Dojazd do centrum [min]": 28.0,
+    "Dojazd na lotnisko [min]": 30.0,
+    "Adresy w 600 m od drogi S [%]": 81,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 17,
+    "Las w promieniu 1 km [%]": 16,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#d73027",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.14147,
+     53.2245
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Kusowo",
+    "Gmina": "Dobrcz",
+    "Miejsce w rankingu": 78,
+    "Ocena łączna (0-100)": 72,
+    "Cena / hałas / woda / dojazd / inne": "64 / 88 / 100 / 49 / 66",
+    "Cena orientacyjna [zł/m²]": 170,
+    "Dojazd do centrum [min]": 29.0,
+    "Dojazd na lotnisko [min]": 31.0,
+    "Adresy w 600 m od drogi S [%]": 34,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 47,
+    "Las w promieniu 1 km [%]": 12,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#fc8d59",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.15001,
+     53.23947
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Hutna Wieś",
+    "Gmina": "Dobrcz",
+    "Miejsce w rankingu": 60,
+    "Ocena łączna (0-100)": 75,
+    "Cena / hałas / woda / dojazd / inne": "64 / 100 / 94 / 40 / 100",
+    "Cena orientacyjna [zł/m²]": 170,
+    "Dojazd do centrum [min]": 32.0,
+    "Dojazd na lotnisko [min]": 34.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 16,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#fee08b",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.18614,
+     53.23298
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Dobrcz",
+    "Gmina": "Dobrcz",
+    "Miejsce w rankingu": 57,
+    "Ocena łączna (0-100)": 76,
+    "Cena / hałas / woda / dojazd / inne": "64 / 100 / 100 / 40 / 98",
+    "Cena orientacyjna [zł/m²]": 170,
+    "Dojazd do centrum [min]": 32.0,
+    "Dojazd na lotnisko [min]": 34.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 5,
+    "Las w promieniu 1 km [%]": 7,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#fee08b",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.14652,
+     53.26502
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Trzeciewiec",
+    "Gmina": "Dobrcz",
+    "Miejsce w rankingu": 99,
+    "Ocena łączna (0-100)": 67,
+    "Cena / hałas / woda / dojazd / inne": "64 / 65 / 100 / 41 / 98",
+    "Cena orientacyjna [zł/m²]": 170,
+    "Dojazd do centrum [min]": 32.0,
+    "Dojazd na lotnisko [min]": 33.0,
+    "Adresy w 600 m od drogi S [%]": 67,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 3,
+    "Las w promieniu 1 km [%]": 13,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#d73027",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.19643,
+     53.26327
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Kotomierz",
+    "Gmina": "Dobrcz",
+    "Miejsce w rankingu": 104,
+    "Ocena łączna (0-100)": 65,
+    "Cena / hałas / woda / dojazd / inne": "64 / 73 / 100 / 30 / 80",
+    "Cena orientacyjna [zł/m²]": 170,
+    "Dojazd do centrum [min]": 35.0,
+    "Dojazd na lotnisko [min]": 37.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 14,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#d73027",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.12188,
+     53.28835
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Stronno",
+    "Gmina": "Dobrcz",
+    "Miejsce w rankingu": 103,
+    "Ocena łączna (0-100)": 66,
+    "Cena / hałas / woda / dojazd / inne": "64 / 89 / 100 / 14 / 90",
+    "Cena orientacyjna [zł/m²]": 170,
+    "Dojazd do centrum [min]": 40.0,
+    "Dojazd na lotnisko [min]": 42.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 13,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#d73027",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.06563,
+     53.28903
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Włóki",
+    "Gmina": "Dobrcz",
+    "Miejsce w rankingu": 98,
+    "Ocena łączna (0-100)": 67,
+    "Cena / hałas / woda / dojazd / inne": "64 / 66 / 95 / 44 / 96",
+    "Cena orientacyjna [zł/m²]": 170,
+    "Dojazd do centrum [min]": 31.0,
+    "Dojazd na lotnisko [min]": 32.0,
+    "Adresy w 600 m od drogi S [%]": 40,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 2,
+    "Las w promieniu 1 km [%]": 5,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#d73027",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.19254,
+     53.24836
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Wudzyn",
+    "Gmina": "Dobrcz",
+    "Miejsce w rankingu": 107,
+    "Ocena łączna (0-100)": 64,
+    "Cena / hałas / woda / dojazd / inne": "64 / 82 / 100 / 11 / 100",
+    "Cena orientacyjna [zł/m²]": 170,
+    "Dojazd do centrum [min]": 41.0,
+    "Dojazd na lotnisko [min]": 43.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 27,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#d73027",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.07509,
+     53.32054
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Magdalenka",
+    "Gmina": "Dobrcz",
+    "Miejsce w rankingu": 90,
+    "Ocena łączna (0-100)": 70,
+    "Cena / hałas / woda / dojazd / inne": "64 / 83 / 100 / 33 / 96",
+    "Cena orientacyjna [zł/m²]": 170,
+    "Dojazd do centrum [min]": 34.0,
+    "Dojazd na lotnisko [min]": 36.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 8,
+    "Las w promieniu 1 km [%]": 3,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#fc8d59",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.1193,
+     53.27529
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Sienno",
+    "Gmina": "Dobrcz",
+    "Miejsce w rankingu": 80,
+    "Ocena łączna (0-100)": 71,
+    "Cena / hałas / woda / dojazd / inne": "64 / 90 / 100 / 37 / 84",
+    "Cena orientacyjna [zł/m²]": 170,
+    "Dojazd do centrum [min]": 33.0,
+    "Dojazd na lotnisko [min]": 34.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 11,
+    "Las w promieniu 1 km [%]": 7,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#fc8d59",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.15256,
+     53.28319
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Pawłówek",
+    "Gmina": "Sicienko",
+    "Miejsce w rankingu": 34,
+    "Ocena łączna (0-100)": 78,
+    "Cena / hałas / woda / dojazd / inne": "72 / 66 / 100 / 79 / 86",
+    "Cena orientacyjna [zł/m²]": 150,
+    "Dojazd do centrum [min]": 21.0,
+    "Dojazd na lotnisko [min]": 18.0,
+    "Adresy w 600 m od drogi S [%]": 37,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 27,
+    "Las w promieniu 1 km [%]": 48,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#91cf60",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.86977,
+     53.15597
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Kruszyniec",
+    "Gmina": "Sicienko",
+    "Miejsce w rankingu": 29,
+    "Ocena łączna (0-100)": 79,
+    "Cena / hałas / woda / dojazd / inne": "72 / 72 / 100 / 73 / 100",
+    "Cena orientacyjna [zł/m²]": 150,
+    "Dojazd do centrum [min]": 23.0,
+    "Dojazd na lotnisko [min]": 20.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 20,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#91cf60",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.85092,
+     53.15345
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Szczutki",
+    "Gmina": "Sicienko",
+    "Miejsce w rankingu": 20,
+    "Ocena łączna (0-100)": 81,
+    "Cena / hałas / woda / dojazd / inne": "72 / 81 / 100 / 69 / 100",
+    "Cena orientacyjna [zł/m²]": 150,
+    "Dojazd do centrum [min]": 23.0,
+    "Dojazd na lotnisko [min]": 24.0,
+    "Adresy w 600 m od drogi S [%]": 44,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 32,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#91cf60",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.89573,
+     53.20279
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Kruszyn",
+    "Gmina": "Sicienko",
+    "Miejsce w rankingu": 10,
+    "Ocena łączna (0-100)": 83,
+    "Cena / hałas / woda / dojazd / inne": "72 / 92 / 90 / 73 / 96",
+    "Cena orientacyjna [zł/m²]": 150,
+    "Dojazd do centrum [min]": 23.0,
+    "Dojazd na lotnisko [min]": 20.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 7,
+    "Las w promieniu 1 km [%]": 35,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "Planowana S10 Bydgoszcz-Wyrzysk (wariant 7) ma węzeł 'Kruszyn' - sprawdź przebieg.",
+    "marker-color": "#1a9850",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.83974,
+     53.1588
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Osówiec",
+    "Gmina": "Sicienko",
+    "Miejsce w rankingu": 44,
+    "Ocena łączna (0-100)": 77,
+    "Cena / hałas / woda / dojazd / inne": "72 / 77 / 100 / 64 / 90",
+    "Cena orientacyjna [zł/m²]": 150,
+    "Dojazd do centrum [min]": 25.0,
+    "Dojazd na lotnisko [min]": 25.0,
+    "Adresy w 600 m od drogi S [%]": 47,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 71,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#fee08b",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.88685,
+     53.17603
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Mochle",
+    "Gmina": "Sicienko",
+    "Miejsce w rankingu": 4,
+    "Ocena łączna (0-100)": 84,
+    "Cena / hałas / woda / dojazd / inne": "76 / 100 / 100 / 60 / 100",
+    "Cena orientacyjna [zł/m²]": 140,
+    "Dojazd do centrum [min]": 26.0,
+    "Dojazd na lotnisko [min]": 27.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 27,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#1a9850",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.87087,
+     53.20981
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Dąbrówka Nowa",
+    "Gmina": "Sicienko",
+    "Miejsce w rankingu": 12,
+    "Ocena łączna (0-100)": 81,
+    "Cena / hałas / woda / dojazd / inne": "72 / 100 / 100 / 54 / 100",
+    "Cena orientacyjna [zł/m²]": 150,
+    "Dojazd do centrum [min]": 29.0,
+    "Dojazd na lotnisko [min]": 26.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 70,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#91cf60",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.83289,
+     53.178
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Zielonczyn",
+    "Gmina": "Sicienko",
+    "Miejsce w rankingu": 37,
+    "Ocena łączna (0-100)": 78,
+    "Cena / hałas / woda / dojazd / inne": "72 / 81 / 91 / 63 / 100",
+    "Cena orientacyjna [zł/m²]": 150,
+    "Dojazd do centrum [min]": 26.0,
+    "Dojazd na lotnisko [min]": 23.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 36,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#91cf60",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.80514,
+     53.15361
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Wojnowo",
+    "Gmina": "Sicienko",
+    "Miejsce w rankingu": 42,
+    "Ocena łączna (0-100)": 77,
+    "Cena / hałas / woda / dojazd / inne": "72 / 86 / 100 / 56 / 90",
+    "Cena orientacyjna [zł/m²]": 150,
+    "Dojazd do centrum [min]": 28.0,
+    "Dojazd na lotnisko [min]": 26.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 21,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#fee08b",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.8376,
+     53.21011
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Sicienko",
+    "Gmina": "Sicienko",
+    "Miejsce w rankingu": 39,
+    "Ocena łączna (0-100)": 78,
+    "Cena / hałas / woda / dojazd / inne": "72 / 100 / 100 / 47 / 78",
+    "Cena orientacyjna [zł/m²]": 150,
+    "Dojazd do centrum [min]": 31.0,
+    "Dojazd na lotnisko [min]": 28.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 13,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#91cf60",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.79979,
+     53.20675
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Strzelewo",
+    "Gmina": "Sicienko",
+    "Miejsce w rankingu": 36,
+    "Ocena łączna (0-100)": 78,
+    "Cena / hałas / woda / dojazd / inne": "72 / 77 / 98 / 63 / 100",
+    "Cena orientacyjna [zł/m²]": 150,
+    "Dojazd do centrum [min]": 26.0,
+    "Dojazd na lotnisko [min]": 23.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 21,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#91cf60",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.77766,
+     53.16534
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Kamieniec",
+    "Gmina": "Sicienko",
+    "Miejsce w rankingu": null,
+    "Ocena łączna (0-100)": 85,
+    "Cena / hałas / woda / dojazd / inne": "72 / 100 / 100 / 66 / 100",
+    "Cena orientacyjna [zł/m²]": 150,
+    "Dojazd do centrum [min]": 25.0,
+    "Dojazd na lotnisko [min]": 22.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 41,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "przysiółek (poza rankingiem)",
+    "Uwagi": "",
+    "marker-color": "#888888",
+    "marker-size": "small"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.80772,
+     53.16671
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Tryszczyn",
+    "Gmina": "Koronowo",
+    "Miejsce w rankingu": 49,
+    "Ocena łączna (0-100)": 77,
+    "Cena / hałas / woda / dojazd / inne": "64 / 89 / 87 / 65 / 95",
+    "Cena orientacyjna [zł/m²]": 170,
+    "Dojazd do centrum [min]": 25.0,
+    "Dojazd na lotnisko [min]": 24.0,
+    "Adresy w 600 m od drogi S [%]": 13,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 47,
+    "Plan ogólny gminy": "uchwalony (źródła niespójne)",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#fee08b",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.92517,
+     53.22558
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Wtelno",
+    "Gmina": "Koronowo",
+    "Miejsce w rankingu": 32,
+    "Ocena łączna (0-100)": 79,
+    "Cena / hałas / woda / dojazd / inne": "64 / 100 / 100 / 58 / 80",
+    "Cena orientacyjna [zł/m²]": 170,
+    "Dojazd do centrum [min]": 27.0,
+    "Dojazd na lotnisko [min]": 26.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 22,
+    "Plan ogólny gminy": "uchwalony (źródła niespójne)",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#91cf60",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.89797,
+     53.23961
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Gościeradz",
+    "Gmina": "Koronowo",
+    "Miejsce w rankingu": 64,
+    "Ocena łączna (0-100)": 74,
+    "Cena / hałas / woda / dojazd / inne": "64 / 89 / 99 / 52 / 80",
+    "Cena orientacyjna [zł/m²]": 170,
+    "Dojazd do centrum [min]": 29.0,
+    "Dojazd na lotnisko [min]": 28.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 16,
+    "Plan ogólny gminy": "uchwalony (źródła niespójne)",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#fee08b",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.92825,
+     53.26631
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Samociążek",
+    "Gmina": "Koronowo",
+    "Miejsce w rankingu": 67,
+    "Ocena łączna (0-100)": 74,
+    "Cena / hałas / woda / dojazd / inne": "64 / 100 / 90 / 37 / 98",
+    "Cena orientacyjna [zł/m²]": 170,
+    "Dojazd do centrum [min]": 33.0,
+    "Dojazd na lotnisko [min]": 34.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 3,
+    "Las w promieniu 1 km [%]": 51,
+    "Plan ogólny gminy": "uchwalony (źródła niespójne)",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#fee08b",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.96506,
+     53.27635
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Koronowo",
+    "Gmina": "Koronowo",
+    "Miejsce w rankingu": 111,
+    "Ocena łączna (0-100)": 51,
+    "Cena / hałas / woda / dojazd / inne": "12 / 84 / 82 / 30 / 70",
+    "Cena orientacyjna [zł/m²]": 300,
+    "Dojazd do centrum [min]": 36.0,
+    "Dojazd na lotnisko [min]": 35.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 6,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 23,
+    "Plan ogólny gminy": "uchwalony (źródła niespójne)",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#d73027",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.95355,
+     53.31133
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Ostromecko",
+    "Gmina": "Dąbrowa Chełmińska",
+    "Miejsce w rankingu": 68,
+    "Ocena łączna (0-100)": 74,
+    "Cena / hałas / woda / dojazd / inne": "68 / 86 / 88 / 47 / 100",
+    "Cena orientacyjna [zł/m²]": 160,
+    "Dojazd do centrum [min]": 30.0,
+    "Dojazd na lotnisko [min]": 31.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 85,
+    "Plan ogólny gminy": "uchwalony",
+    "Typ": "miejscowość",
+    "Uwagi": "Nadwiślański Park Krajobrazowy (ograniczenia zabudowy); skarpy doliny Wisły.",
+    "marker-color": "#fee08b",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.20815,
+     53.14495
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Strzyżawa",
+    "Gmina": "Dąbrowa Chełmińska",
+    "Miejsce w rankingu": 45,
+    "Ocena łączna (0-100)": 77,
+    "Cena / hałas / woda / dojazd / inne": "92 / 60 / 100 / 57 / 100",
+    "Cena orientacyjna [zł/m²]": 100,
+    "Dojazd do centrum [min]": 27.0,
+    "Dojazd na lotnisko [min]": 28.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 86,
+    "Plan ogólny gminy": "uchwalony",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#fee08b",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.18682,
+     53.13498
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Czarże",
+    "Gmina": "Dąbrowa Chełmińska",
+    "Miejsce w rankingu": 84,
+    "Ocena łączna (0-100)": 71,
+    "Cena / hałas / woda / dojazd / inne": "92 / 100 / 75 / 9 / 95",
+    "Cena orientacyjna [zł/m²]": 100,
+    "Dojazd do centrum [min]": 42.0,
+    "Dojazd na lotnisko [min]": 43.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 4,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 22,
+    "Plan ogólny gminy": "uchwalony",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#fc8d59",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.27436,
+     53.22309
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Gzin",
+    "Gmina": "Dąbrowa Chełmińska",
+    "Miejsce w rankingu": 92,
+    "Ocena łączna (0-100)": 69,
+    "Cena / hałas / woda / dojazd / inne": "92 / 94 / 92 / 2 / 80",
+    "Cena orientacyjna [zł/m²]": 100,
+    "Dojazd do centrum [min]": 44.0,
+    "Dojazd na lotnisko [min]": 45.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 61,
+    "Plan ogólny gminy": "uchwalony",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#d73027",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.32586,
+     53.20152
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Dąbrowa Chełmińska",
+    "Gmina": "Dąbrowa Chełmińska",
+    "Miejsce w rankingu": 63,
+    "Ocena łączna (0-100)": 74,
+    "Cena / hałas / woda / dojazd / inne": "92 / 94 / 100 / 21 / 71",
+    "Cena orientacyjna [zł/m²]": 100,
+    "Dojazd do centrum [min]": 38.0,
+    "Dojazd na lotnisko [min]": 39.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 33,
+    "Plan ogólny gminy": "uchwalony",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#fee08b",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.30538,
+     53.17527
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Wałdowo Królewskie",
+    "Gmina": "Dąbrowa Chełmińska",
+    "Miejsce w rankingu": 47,
+    "Ocena łączna (0-100)": 77,
+    "Cena / hałas / woda / dojazd / inne": "92 / 100 / 100 / 28 / 70",
+    "Cena orientacyjna [zł/m²]": 100,
+    "Dojazd do centrum [min]": 36.0,
+    "Dojazd na lotnisko [min]": 37.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 2,
+    "Las w promieniu 1 km [%]": 43,
+    "Plan ogólny gminy": "uchwalony",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#fee08b",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.27406,
+     53.16056
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Bolumin",
+    "Gmina": "Dąbrowa Chełmińska",
+    "Miejsce w rankingu": 71,
+    "Ocena łączna (0-100)": 73,
+    "Cena / hałas / woda / dojazd / inne": "92 / 100 / 100 / 15 / 64",
+    "Cena orientacyjna [zł/m²]": 100,
+    "Dojazd do centrum [min]": 40.0,
+    "Dojazd na lotnisko [min]": 41.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 3,
+    "Las w promieniu 1 km [%]": 7,
+    "Plan ogólny gminy": "uchwalony",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#fc8d59",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.29425,
+     53.14657
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Nowy Dwór",
+    "Gmina": "Dąbrowa Chełmińska",
+    "Miejsce w rankingu": 21,
+    "Ocena łączna (0-100)": 80,
+    "Cena / hałas / woda / dojazd / inne": "92 / 94 / 92 / 41 / 100",
+    "Cena orientacyjna [zł/m²]": 100,
+    "Dojazd do centrum [min]": 32.0,
+    "Dojazd na lotnisko [min]": 33.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 32,
+    "Plan ogólny gminy": "uchwalony",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#91cf60",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.22731,
+     53.15791
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Pień",
+    "Gmina": "Dąbrowa Chełmińska",
+    "Miejsce w rankingu": null,
+    "Ocena łączna (0-100)": 70,
+    "Cena / hałas / woda / dojazd / inne": "92 / 100 / 73 / 2 / 100",
+    "Cena orientacyjna [zł/m²]": 100,
+    "Dojazd do centrum [min]": 44.0,
+    "Dojazd na lotnisko [min]": 45.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 61,
+    "Plan ogólny gminy": "uchwalony",
+    "Typ": "przysiółek (poza rankingiem)",
+    "Uwagi": "",
+    "marker-color": "#888888",
+    "marker-size": "small"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.21332,
+     53.18235
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Mała Kępa",
+    "Gmina": "Dąbrowa Chełmińska",
+    "Miejsce w rankingu": null,
+    "Ocena łączna (0-100)": 82,
+    "Cena / hałas / woda / dojazd / inne": "92 / 89 / 60 / 69 / 100",
+    "Cena orientacyjna [zł/m²]": 100,
+    "Dojazd do centrum [min]": 23.0,
+    "Dojazd na lotnisko [min]": 24.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 43,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 72,
+    "Plan ogólny gminy": "uchwalony",
+    "Typ": "przysiółek (poza rankingiem)",
+    "Uwagi": "",
+    "marker-color": "#888888",
+    "marker-size": "small"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.15359,
+     53.12585
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Solec Kujawski",
+    "Gmina": "Solec Kujawski",
+    "Miejsce w rankingu": 61,
+    "Ocena łączna (0-100)": 75,
+    "Cena / hałas / woda / dojazd / inne": "60 / 85 / 100 / 55 / 98",
+    "Cena orientacyjna [zł/m²]": 180,
+    "Dojazd do centrum [min]": 29.0,
+    "Dojazd na lotnisko [min]": 24.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 3,
+    "Las w promieniu 1 km [%]": 35,
+    "Plan ogólny gminy": "uchwalony",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#fee08b",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.22031,
+     53.07493
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Otorowo",
+    "Gmina": "Solec Kujawski",
+    "Miejsce w rankingu": 54,
+    "Ocena łączna (0-100)": 76,
+    "Cena / hałas / woda / dojazd / inne": "68 / 87 / 84 / 62 / 92",
+    "Cena orientacyjna [zł/m²]": 160,
+    "Dojazd do centrum [min]": 26.0,
+    "Dojazd na lotnisko [min]": 24.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 10,
+    "Las w promieniu 1 km [%]": 22,
+    "Plan ogólny gminy": "uchwalony",
+    "Typ": "miejscowość",
+    "Uwagi": "Zasięg skażenia wód podziemnych po Zachemie (studnie) - tylko woda z wodociągu.",
+    "marker-color": "#fee08b",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.16792,
+     53.08159
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Makowiska",
+    "Gmina": "Solec Kujawski",
+    "Miejsce w rankingu": 93,
+    "Ocena łączna (0-100)": 69,
+    "Cena / hałas / woda / dojazd / inne": "68 / 65 / 100 / 68 / 32",
+    "Cena orientacyjna [zł/m²]": 160,
+    "Dojazd do centrum [min]": 25.0,
+    "Dojazd na lotnisko [min]": 20.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 16,
+    "Las w promieniu 1 km [%]": 47,
+    "Plan ogólny gminy": "uchwalony",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#d73027",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.16726,
+     53.07185
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Przyłubie",
+    "Gmina": "Solec Kujawski",
+    "Miejsce w rankingu": 94,
+    "Ocena łączna (0-100)": 68,
+    "Cena / hałas / woda / dojazd / inne": "68 / 77 / 82 / 43 / 90",
+    "Cena orientacyjna [zł/m²]": 160,
+    "Dojazd do centrum [min]": 33.0,
+    "Dojazd na lotnisko [min]": 28.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 2,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 78,
+    "Plan ogólny gminy": "uchwalony",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#d73027",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.31757,
+     53.05378
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Chrośna",
+    "Gmina": "Solec Kujawski",
+    "Miejsce w rankingu": 69,
+    "Ocena łączna (0-100)": 74,
+    "Cena / hałas / woda / dojazd / inne": "68 / 100 / 100 / 30 / 90",
+    "Cena orientacyjna [zł/m²]": 160,
+    "Dojazd do centrum [min]": 38.0,
+    "Dojazd na lotnisko [min]": 29.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 51,
+    "Plan ogólny gminy": "uchwalony",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#fee08b",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.21777,
+     52.98863
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Wypaleniska",
+    "Gmina": "Solec Kujawski",
+    "Miejsce w rankingu": 79,
+    "Ocena łączna (0-100)": 72,
+    "Cena / hałas / woda / dojazd / inne": "68 / 77 / 100 / 69 / 32",
+    "Cena orientacyjna [zł/m²]": 160,
+    "Dojazd do centrum [min]": 25.0,
+    "Dojazd na lotnisko [min]": 19.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 25,
+    "Las w promieniu 1 km [%]": 57,
+    "Plan ogólny gminy": "uchwalony",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#fc8d59",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.17746,
+     53.06593
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Brzoza",
+    "Gmina": "Nowa Wieś Wielka",
+    "Miejsce w rankingu": 22,
+    "Ocena łączna (0-100)": 80,
+    "Cena / hałas / woda / dojazd / inne": "56 / 80 / 100 / 90 / 88",
+    "Cena orientacyjna [zł/m²]": 190,
+    "Dojazd do centrum [min]": 19.0,
+    "Dojazd na lotnisko [min]": 11.0,
+    "Adresy w 600 m od drogi S [%]": 1,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 4,
+    "Las w promieniu 1 km [%]": 54,
+    "Plan ogólny gminy": "uchwalony",
+    "Typ": "miejscowość",
+    "Uwagi": "Budowa S10 i obwodnicy Brzozy (nowy przebieg DK25); DK25 i kolej przy wsi.",
+    "marker-color": "#91cf60",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.00834,
+     53.03212
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Olimpin",
+    "Gmina": "Nowa Wieś Wielka",
+    "Miejsce w rankingu": 1,
+    "Ocena łączna (0-100)": 87,
+    "Cena / hałas / woda / dojazd / inne": "80 / 96 / 98 / 87 / 68",
+    "Cena orientacyjna [zł/m²]": 130,
+    "Dojazd do centrum [min]": 20.0,
+    "Dojazd na lotnisko [min]": 12.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 5,
+    "Las w promieniu 1 km [%]": 55,
+    "Plan ogólny gminy": "uchwalony",
+    "Typ": "miejscowość",
+    "Uwagi": "Chlewnie 1,2-1,5 km na S/SE, obory ok. 2,7 km na W (dane OSM); S10 w budowie ok. 2,8 km na N.",
+    "marker-color": "#1a9850",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.00228,
+     53.02566
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Kobylarnia",
+    "Gmina": "Nowa Wieś Wielka",
+    "Miejsce w rankingu": 9,
+    "Ocena łączna (0-100)": 83,
+    "Cena / hałas / woda / dojazd / inne": "88 / 98 / 70 / 81 / 55",
+    "Cena orientacyjna [zł/m²]": 110,
+    "Dojazd do centrum [min]": 22.0,
+    "Dojazd na lotnisko [min]": 13.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 2,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 49,
+    "Plan ogólny gminy": "uchwalony",
+    "Typ": "miejscowość",
+    "Uwagi": "Kopalnie kruszywa ok. 1 km; część zabudowy nisko w dolinie Noteci.",
+    "marker-color": "#1a9850",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.98956,
+     53.01304
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Prądocin",
+    "Gmina": "Nowa Wieś Wielka",
+    "Miejsce w rankingu": 6,
+    "Ocena łączna (0-100)": 84,
+    "Cena / hałas / woda / dojazd / inne": "72 / 97 / 100 / 74 / 80",
+    "Cena orientacyjna [zł/m²]": 150,
+    "Dojazd do centrum [min]": 24.0,
+    "Dojazd na lotnisko [min]": 16.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 49,
+    "Plan ogólny gminy": "uchwalony",
+    "Typ": "miejscowość",
+    "Uwagi": "Kopalnia kruszywa ok. 1 km.",
+    "marker-color": "#1a9850",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.06795,
+     53.00386
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Nowa Wieś Wielka",
+    "Gmina": "Nowa Wieś Wielka",
+    "Miejsce w rankingu": 27,
+    "Ocena łączna (0-100)": 79,
+    "Cena / hałas / woda / dojazd / inne": "88 / 64 / 100 / 71 / 85",
+    "Cena orientacyjna [zł/m²]": 110,
+    "Dojazd do centrum [min]": 25.0,
+    "Dojazd na lotnisko [min]": 17.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 21,
+    "Plan ogólny gminy": "uchwalony",
+    "Typ": "miejscowość",
+    "Uwagi": "Linia kolejowa (także pociągi towarowe) i DK25 - wybieraj działki z dala od torów i drogi.",
+    "marker-color": "#91cf60",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.09269,
+     52.97331
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Dobromierz",
+    "Gmina": "Nowa Wieś Wielka",
+    "Miejsce w rankingu": 3,
+    "Ocena łączna (0-100)": 87,
+    "Cena / hałas / woda / dojazd / inne": "92 / 91 / 100 / 65 / 95",
+    "Cena orientacyjna [zł/m²]": 100,
+    "Dojazd do centrum [min]": 27.0,
+    "Dojazd na lotnisko [min]": 18.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 65,
+    "Plan ogólny gminy": "uchwalony",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#1a9850",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.09582,
+     52.99304
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Januszkowo",
+    "Gmina": "Nowa Wieś Wielka",
+    "Miejsce w rankingu": 5,
+    "Ocena łączna (0-100)": 84,
+    "Cena / hałas / woda / dojazd / inne": "88 / 81 / 100 / 67 / 95",
+    "Cena orientacyjna [zł/m²]": 110,
+    "Dojazd do centrum [min]": 26.0,
+    "Dojazd na lotnisko [min]": 18.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 46,
+    "Plan ogólny gminy": "uchwalony",
+    "Typ": "miejscowość",
+    "Uwagi": "Linia kolejowa (także pociągi towarowe) i DK25 - wybieraj działki z dala od torów i drogi.",
+    "marker-color": "#1a9850",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.07565,
+     52.97957
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Jakubowo",
+    "Gmina": "Nowa Wieś Wielka",
+    "Miejsce w rankingu": null,
+    "Ocena łączna (0-100)": 84,
+    "Cena / hałas / woda / dojazd / inne": "88 / 100 / 97 / 55 / 90",
+    "Cena orientacyjna [zł/m²]": 110,
+    "Dojazd do centrum [min]": 30.0,
+    "Dojazd na lotnisko [min]": 22.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 51,
+    "Plan ogólny gminy": "uchwalony",
+    "Typ": "przysiółek (poza rankingiem)",
+    "Uwagi": "",
+    "marker-color": "#888888",
+    "marker-size": "small"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.02018,
+     52.96718
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Dziemionna",
+    "Gmina": "Nowa Wieś Wielka",
+    "Miejsce w rankingu": 2,
+    "Ocena łączna (0-100)": 87,
+    "Cena / hałas / woda / dojazd / inne": "92 / 92 / 100 / 65 / 95",
+    "Cena orientacyjna [zł/m²]": 100,
+    "Dojazd do centrum [min]": 27.0,
+    "Dojazd na lotnisko [min]": 18.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 31,
+    "Plan ogólny gminy": "uchwalony",
+    "Typ": "miejscowość",
+    "Uwagi": "Linia kolejowa (także pociągi towarowe) i DK25 - wybieraj działki z dala od torów i drogi.",
+    "marker-color": "#1a9850",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.08411,
+     52.9656
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Dąbrowa Wielka",
+    "Gmina": "Nowa Wieś Wielka",
+    "Miejsce w rankingu": 11,
+    "Ocena łączna (0-100)": 83,
+    "Cena / hałas / woda / dojazd / inne": "88 / 100 / 100 / 45 / 92",
+    "Cena orientacyjna [zł/m²]": 110,
+    "Dojazd do centrum [min]": 33.0,
+    "Dojazd na lotnisko [min]": 25.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 15,
+    "Las w promieniu 1 km [%]": 39,
+    "Plan ogólny gminy": "uchwalony",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#1a9850",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.16749,
+     52.95394
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Chmielniki",
+    "Gmina": "Nowa Wieś Wielka",
+    "Miejsce w rankingu": 35,
+    "Ocena łączna (0-100)": 78,
+    "Cena / hałas / woda / dojazd / inne": "88 / 48 / 100 / 83 / 80",
+    "Cena orientacyjna [zł/m²]": 110,
+    "Dojazd do centrum [min]": 21.0,
+    "Dojazd na lotnisko [min]": 13.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 32,
+    "Plan ogólny gminy": "uchwalony",
+    "Typ": "miejscowość",
+    "Uwagi": "Linia kolejowa (także pociągi towarowe) i DK25 - wybieraj działki z dala od torów i drogi.",
+    "marker-color": "#91cf60",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.04663,
+     53.00708
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Piecki",
+    "Gmina": "Nowa Wieś Wielka",
+    "Miejsce w rankingu": null,
+    "Ocena łączna (0-100)": 85,
+    "Cena / hałas / woda / dojazd / inne": "88 / 100 / 100 / 62 / 75",
+    "Cena orientacyjna [zł/m²]": 110,
+    "Dojazd do centrum [min]": 28.0,
+    "Dojazd na lotnisko [min]": 19.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 40,
+    "Las w promieniu 1 km [%]": 100,
+    "Plan ogólny gminy": "uchwalony",
+    "Typ": "przysiółek (poza rankingiem)",
+    "Uwagi": "",
+    "marker-color": "#888888",
+    "marker-size": "small"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.06197,
+     53.03281
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Nowe Smolno",
+    "Gmina": "Nowa Wieś Wielka",
+    "Miejsce w rankingu": 16,
+    "Ocena łączna (0-100)": 81,
+    "Cena / hałas / woda / dojazd / inne": "88 / 98 / 39 / 77 / 95",
+    "Cena orientacyjna [zł/m²]": 110,
+    "Dojazd do centrum [min]": 23.0,
+    "Dojazd na lotnisko [min]": 15.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 35,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 39,
+    "Plan ogólny gminy": "uchwalony",
+    "Typ": "miejscowość",
+    "Uwagi": "Zabudowa nisko nad Notecią - sprawdź mapy ISOK.",
+    "marker-color": "#91cf60",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.98187,
+     52.99694
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Leszyce",
+    "Gmina": "Nowa Wieś Wielka",
+    "Miejsce w rankingu": 14,
+    "Ocena łączna (0-100)": 81,
+    "Cena / hałas / woda / dojazd / inne": "88 / 100 / 100 / 42 / 88",
+    "Cena orientacyjna [zł/m²]": 110,
+    "Dojazd do centrum [min]": 34.0,
+    "Dojazd na lotnisko [min]": 26.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 4,
+    "Las w promieniu 1 km [%]": 73,
+    "Plan ogólny gminy": "uchwalony",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#91cf60",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.18475,
+     52.9758
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Białe Błota",
+    "Gmina": "Białe Błota",
+    "Miejsce w rankingu": 109,
+    "Ocena łączna (0-100)": 62,
+    "Cena / hałas / woda / dojazd / inne": "40 / 23 / 100 / 90 / 90",
+    "Cena orientacyjna [zł/m²]": 230,
+    "Dojazd do centrum [min]": 17.0,
+    "Dojazd na lotnisko [min]": 16.0,
+    "Adresy w 600 m od drogi S [%]": 31,
+    "Adresy w korytarzu lotniska [%]": 99,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 50,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "W korytarzu podejść/odlotów lotniska BZG.",
+    "marker-color": "#d73027",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.91497,
+     53.09499
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Zielonka",
+    "Gmina": "Białe Błota",
+    "Miejsce w rankingu": 62,
+    "Ocena łączna (0-100)": 75,
+    "Cena / hałas / woda / dojazd / inne": "52 / 72 / 99 / 84 / 78",
+    "Cena orientacyjna [zł/m²]": 200,
+    "Dojazd do centrum [min]": 21.0,
+    "Dojazd na lotnisko [min]": 12.0,
+    "Adresy w 600 m od drogi S [%]": 49,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 14,
+    "Las w promieniu 1 km [%]": 50,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#fee08b",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.9497,
+     53.05547
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Lisi Ogon",
+    "Gmina": "Białe Błota",
+    "Miejsce w rankingu": 85,
+    "Ocena łączna (0-100)": 71,
+    "Cena / hałas / woda / dojazd / inne": "52 / 59 / 100 / 79 / 84",
+    "Cena orientacyjna [zł/m²]": 200,
+    "Dojazd do centrum [min]": 22.0,
+    "Dojazd na lotnisko [min]": 16.0,
+    "Adresy w 600 m od drogi S [%]": 69,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 12,
+    "Las w promieniu 1 km [%]": 36,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#fc8d59",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.87679,
+     53.13068
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Ciele",
+    "Gmina": "Białe Błota",
+    "Miejsce w rankingu": 89,
+    "Ocena łączna (0-100)": 70,
+    "Cena / hałas / woda / dojazd / inne": "52 / 69 / 93 / 79 / 64",
+    "Cena orientacyjna [zł/m²]": 200,
+    "Dojazd do centrum [min]": 22.0,
+    "Dojazd na lotnisko [min]": 16.0,
+    "Adresy w 600 m od drogi S [%]": 49,
+    "Adresy w korytarzu lotniska [%]": 22,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 12,
+    "Las w promieniu 1 km [%]": 60,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#fc8d59",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.90806,
+     53.07291
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Przyłęki",
+    "Gmina": "Białe Błota",
+    "Miejsce w rankingu": 7,
+    "Ocena łączna (0-100)": 83,
+    "Cena / hałas / woda / dojazd / inne": "52 / 100 / 100 / 87 / 84",
+    "Cena orientacyjna [zł/m²]": 200,
+    "Dojazd do centrum [min]": 20.0,
+    "Dojazd na lotnisko [min]": 11.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 13,
+    "Las w promieniu 1 km [%]": 37,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#1a9850",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.96887,
+     53.03915
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Prądki",
+    "Gmina": "Białe Błota",
+    "Miejsce w rankingu": 59,
+    "Ocena łączna (0-100)": 75,
+    "Cena / hałas / woda / dojazd / inne": "52 / 100 / 65 / 74 / 90",
+    "Cena orientacyjna [zł/m²]": 200,
+    "Dojazd do centrum [min]": 24.0,
+    "Dojazd na lotnisko [min]": 16.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 21,
+    "Las w promieniu 1 km [%]": 37,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#fee08b",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.92626,
+     53.05105
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Murowaniec",
+    "Gmina": "Białe Błota",
+    "Miejsce w rankingu": 83,
+    "Ocena łączna (0-100)": 71,
+    "Cena / hałas / woda / dojazd / inne": "52 / 72 / 76 / 74 / 100",
+    "Cena orientacyjna [zł/m²]": 200,
+    "Dojazd do centrum [min]": 23.0,
+    "Dojazd na lotnisko [min]": 18.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 100,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 65,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "W korytarzu podejść/odlotów lotniska BZG.",
+    "marker-color": "#fc8d59",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.84825,
+     53.093
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Łochowo",
+    "Gmina": "Białe Błota",
+    "Miejsce w rankingu": 25,
+    "Ocena łączna (0-100)": 79,
+    "Cena / hałas / woda / dojazd / inne": "52 / 100 / 100 / 66 / 100",
+    "Cena orientacyjna [zł/m²]": 200,
+    "Dojazd do centrum [min]": 26.0,
+    "Dojazd na lotnisko [min]": 20.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 18,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#91cf60",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.83973,
+     53.12581
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Kruszyn Krajeński",
+    "Gmina": "Białe Błota",
+    "Miejsce w rankingu": 106,
+    "Ocena łączna (0-100)": 65,
+    "Cena / hałas / woda / dojazd / inne": "52 / 63 / 47 / 78 / 94",
+    "Cena orientacyjna [zł/m²]": 200,
+    "Dojazd do centrum [min]": 22.0,
+    "Dojazd na lotnisko [min]": 17.0,
+    "Adresy w 600 m od drogi S [%]": 37,
+    "Adresy w korytarzu lotniska [%]": 59,
+    "Adresy ≤3 m nad rzeką [%]": 38,
+    "Adresy ≤100 m od linii WN [%]": 12,
+    "Las w promieniu 1 km [%]": 63,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "W korytarzu podejść/odlotów lotniska BZG.",
+    "marker-color": "#d73027",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.87353,
+     53.07707
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Łochowice",
+    "Gmina": "Białe Błota",
+    "Miejsce w rankingu": 46,
+    "Ocena łączna (0-100)": 77,
+    "Cena / hałas / woda / dojazd / inne": "52 / 100 / 100 / 56 / 100",
+    "Cena orientacyjna [zł/m²]": 200,
+    "Dojazd do centrum [min]": 29.0,
+    "Dojazd na lotnisko [min]": 23.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 50,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#fee08b",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.80008,
+     53.13065
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Trzciniec",
+    "Gmina": "Białe Błota",
+    "Miejsce w rankingu": 105,
+    "Ocena łączna (0-100)": 65,
+    "Cena / hałas / woda / dojazd / inne": "52 / 17 / 100 / 89 / 100",
+    "Cena orientacyjna [zł/m²]": 200,
+    "Dojazd do centrum [min]": 17.0,
+    "Dojazd na lotnisko [min]": 17.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 100,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 95,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "W korytarzu podejść/odlotów lotniska BZG.",
+    "marker-color": "#d73027",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.94531,
+     53.08636
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Lipniki",
+    "Gmina": "Białe Błota",
+    "Miejsce w rankingu": 108,
+    "Ocena łączna (0-100)": 63,
+    "Cena / hałas / woda / dojazd / inne": "52 / 28 / 94 / 78 / 94",
+    "Cena orientacyjna [zł/m²]": 200,
+    "Dojazd do centrum [min]": 22.0,
+    "Dojazd na lotnisko [min]": 17.0,
+    "Adresy w 600 m od drogi S [%]": 67,
+    "Adresy w korytarzu lotniska [%]": 100,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 12,
+    "Las w promieniu 1 km [%]": 56,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "W korytarzu podejść/odlotów lotniska BZG.",
+    "marker-color": "#d73027",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.87122,
+     53.08886
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Drzewce",
+    "Gmina": "Białe Błota",
+    "Miejsce w rankingu": 19,
+    "Ocena łączna (0-100)": 81,
+    "Cena / hałas / woda / dojazd / inne": "52 / 100 / 100 / 73 / 94",
+    "Cena orientacyjna [zł/m²]": 200,
+    "Dojazd do centrum [min]": 23.0,
+    "Dojazd na lotnisko [min]": 20.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 12,
+    "Las w promieniu 1 km [%]": 85,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#91cf60",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.8619,
+     53.10386
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Smerzyn",
+    "Gmina": "Łabiszyn",
+    "Miejsce w rankingu": 13,
+    "Ocena łączna (0-100)": 81,
+    "Cena / hałas / woda / dojazd / inne": "90 / 100 / 100 / 36 / 100",
+    "Cena orientacyjna [zł/m²]": 105,
+    "Dojazd do centrum [min]": 36.0,
+    "Dojazd na lotnisko [min]": 28.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 59,
+    "Plan ogólny gminy": "brak - w przygotowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "Nie znaleziono MPZP - tylko działki z ważną decyzją WZ; jezioro i las; usługi w Łabiszynie (ok. 4 km).",
+    "marker-color": "#91cf60",
+    "marker-size": "large",
+    "marker-symbol": "star"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.86019,
+     52.94099
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Łabiszyn",
+    "Gmina": "Łabiszyn",
+    "Miejsce w rankingu": 86,
+    "Ocena łączna (0-100)": 70,
+    "Cena / hałas / woda / dojazd / inne": "72 / 96 / 47 / 45 / 100",
+    "Cena orientacyjna [zł/m²]": 150,
+    "Dojazd do centrum [min]": 33.0,
+    "Dojazd na lotnisko [min]": 25.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 31,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 52,
+    "Plan ogólny gminy": "brak - w przygotowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#fc8d59",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.91253,
+     52.95025
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Łabiszyn-Wieś",
+    "Gmina": "Łabiszyn",
+    "Miejsce w rankingu": 43,
+    "Ocena łączna (0-100)": 77,
+    "Cena / hałas / woda / dojazd / inne": "98 / 90 / 70 / 48 / 77",
+    "Cena orientacyjna [zł/m²]": 85,
+    "Dojazd do centrum [min]": 32.0,
+    "Dojazd na lotnisko [min]": 24.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 20,
+    "Adresy ≤100 m od linii WN [%]": 6,
+    "Las w promieniu 1 km [%]": 15,
+    "Plan ogólny gminy": "brak - w przygotowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#fee08b",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.93322,
+     52.95016
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Pszczółczyn",
+    "Gmina": "Łabiszyn",
+    "Miejsce w rankingu": 26,
+    "Ocena łączna (0-100)": 79,
+    "Cena / hałas / woda / dojazd / inne": "98 / 100 / 75 / 43 / 80",
+    "Cena orientacyjna [zł/m²]": 85,
+    "Dojazd do centrum [min]": 33.0,
+    "Dojazd na lotnisko [min]": 28.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 25,
+    "Plan ogólny gminy": "brak - w przygotowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "Spór o przemysłową fermę drobiu (plan >13 mln brojlerów/rok) - sprawdź status w BIP Łabiszyna.",
+    "marker-color": "#91cf60",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.89818,
+     53.00687
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Władysławowo",
+    "Gmina": "Łabiszyn",
+    "Miejsce w rankingu": 65,
+    "Ocena łączna (0-100)": 74,
+    "Cena / hałas / woda / dojazd / inne": "98 / 100 / 20 / 49 / 90",
+    "Cena orientacyjna [zł/m²]": 85,
+    "Dojazd do centrum [min]": 31.0,
+    "Dojazd na lotnisko [min]": 26.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 67,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 22,
+    "Plan ogólny gminy": "brak - w przygotowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "Spór o przemysłową fermę drobiu (plan >13 mln brojlerów/rok) - sprawdź status w BIP Łabiszyna.",
+    "marker-color": "#fee08b",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.87929,
+     53.02733
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Annowo",
+    "Gmina": "Łabiszyn",
+    "Miejsce w rankingu": 30,
+    "Ocena łączna (0-100)": 79,
+    "Cena / hałas / woda / dojazd / inne": "98 / 100 / 49 / 51 / 90",
+    "Cena orientacyjna [zł/m²]": 85,
+    "Dojazd do centrum [min]": 30.0,
+    "Dojazd na lotnisko [min]": 26.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 33,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 55,
+    "Plan ogólny gminy": "brak - w przygotowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#91cf60",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.8637,
+     53.02921
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Ojrzanowo",
+    "Gmina": "Łabiszyn",
+    "Miejsce w rankingu": 15,
+    "Ocena łączna (0-100)": 81,
+    "Cena / hałas / woda / dojazd / inne": "98 / 99 / 96 / 39 / 80",
+    "Cena orientacyjna [zł/m²]": 85,
+    "Dojazd do centrum [min]": 35.0,
+    "Dojazd na lotnisko [min]": 27.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 8,
+    "Plan ogólny gminy": "brak - w przygotowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#91cf60",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.95469,
+     52.93226
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Klotyldowo",
+    "Gmina": "Łabiszyn",
+    "Miejsce w rankingu": 23,
+    "Ocena łączna (0-100)": 80,
+    "Cena / hałas / woda / dojazd / inne": "98 / 100 / 100 / 26 / 90",
+    "Cena orientacyjna [zł/m²]": 85,
+    "Dojazd do centrum [min]": 39.0,
+    "Dojazd na lotnisko [min]": 31.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 61,
+    "Plan ogólny gminy": "brak - w przygotowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#91cf60",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.84042,
+     52.94984
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Oporowo",
+    "Gmina": "Łabiszyn",
+    "Miejsce w rankingu": 28,
+    "Ocena łączna (0-100)": 79,
+    "Cena / hałas / woda / dojazd / inne": "98 / 100 / 76 / 33 / 100",
+    "Cena orientacyjna [zł/m²]": 85,
+    "Dojazd do centrum [min]": 37.0,
+    "Dojazd na lotnisko [min]": 28.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 3,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 17,
+    "Plan ogólny gminy": "brak - w przygotowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#91cf60",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.90735,
+     52.92157
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Oporówek",
+    "Gmina": "Łabiszyn",
+    "Miejsce w rankingu": 8,
+    "Ocena łączna (0-100)": 83,
+    "Cena / hałas / woda / dojazd / inne": "98 / 98 / 99 / 39 / 93",
+    "Cena orientacyjna [zł/m²]": 85,
+    "Dojazd do centrum [min]": 35.0,
+    "Dojazd na lotnisko [min]": 27.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 14,
+    "Las w promieniu 1 km [%]": 34,
+    "Plan ogólny gminy": "brak - w przygotowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#1a9850",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.93092,
+     52.92181
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Lubostroń",
+    "Gmina": "Łabiszyn",
+    "Miejsce w rankingu": 31,
+    "Ocena łączna (0-100)": 79,
+    "Cena / hałas / woda / dojazd / inne": "98 / 100 / 94 / 32 / 69",
+    "Cena orientacyjna [zł/m²]": 85,
+    "Dojazd do centrum [min]": 37.0,
+    "Dojazd na lotnisko [min]": 29.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 52,
+    "Plan ogólny gminy": "brak - w przygotowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#91cf60",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.88605,
+     52.9111
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Jeżewo",
+    "Gmina": "Łabiszyn",
+    "Miejsce w rankingu": 41,
+    "Ocena łączna (0-100)": 78,
+    "Cena / hałas / woda / dojazd / inne": "98 / 83 / 98 / 39 / 80",
+    "Cena orientacyjna [zł/m²]": 85,
+    "Dojazd do centrum [min]": 35.0,
+    "Dojazd na lotnisko [min]": 27.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 8,
+    "Plan ogólny gminy": "brak - w przygotowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#91cf60",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.98993,
+     52.95226
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Obórznia",
+    "Gmina": "Łabiszyn",
+    "Miejsce w rankingu": 91,
+    "Ocena łączna (0-100)": 70,
+    "Cena / hałas / woda / dojazd / inne": "98 / 96 / 9 / 59 / 53",
+    "Cena orientacyjna [zł/m²]": 85,
+    "Dojazd do centrum [min]": 29.0,
+    "Dojazd na lotnisko [min]": 20.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 85,
+    "Adresy ≤100 m od linii WN [%]": 24,
+    "Las w promieniu 1 km [%]": 38,
+    "Plan ogólny gminy": "brak - w przygotowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#fc8d59",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.94215,
+     52.97083
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Kąpie",
+    "Gmina": "Łabiszyn",
+    "Miejsce w rankingu": null,
+    "Ocena łączna (0-100)": 77,
+    "Cena / hałas / woda / dojazd / inne": "98 / 96 / 57 / 45 / 90",
+    "Cena orientacyjna [zł/m²]": 85,
+    "Dojazd do centrum [min]": 33.0,
+    "Dojazd na lotnisko [min]": 25.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 14,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 74,
+    "Plan ogólny gminy": "brak - w przygotowaniu",
+    "Typ": "przysiółek (poza rankingiem)",
+    "Uwagi": "",
+    "marker-color": "#888888",
+    "marker-size": "small"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.91164,
+     52.96661
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Nowe Dąbie",
+    "Gmina": "Łabiszyn",
+    "Miejsce w rankingu": 40,
+    "Ocena łączna (0-100)": 78,
+    "Cena / hałas / woda / dojazd / inne": "98 / 98 / 40 / 62 / 70",
+    "Cena orientacyjna [zł/m²]": 85,
+    "Dojazd do centrum [min]": 28.0,
+    "Dojazd na lotnisko [min]": 19.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 42,
+    "Adresy ≤100 m od linii WN [%]": 21,
+    "Las w promieniu 1 km [%]": 58,
+    "Plan ogólny gminy": "brak - w przygotowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#91cf60",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.95919,
+     52.98159
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Wielki Sosnowiec",
+    "Gmina": "Łabiszyn",
+    "Miejsce w rankingu": 38,
+    "Ocena łączna (0-100)": 78,
+    "Cena / hałas / woda / dojazd / inne": "98 / 100 / 100 / 31 / 55",
+    "Cena orientacyjna [zł/m²]": 85,
+    "Dojazd do centrum [min]": 37.0,
+    "Dojazd na lotnisko [min]": 31.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 42,
+    "Plan ogólny gminy": "brak - w przygotowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "Spór o przemysłową fermę drobiu (plan >13 mln brojlerów/rok) - sprawdź status w BIP Łabiszyna.",
+    "marker-color": "#91cf60",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.87249,
+     52.99913
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Jeżewice",
+    "Gmina": "Łabiszyn",
+    "Miejsce w rankingu": 33,
+    "Ocena łączna (0-100)": 78,
+    "Cena / hałas / woda / dojazd / inne": "98 / 100 / 64 / 42 / 85",
+    "Cena orientacyjna [zł/m²]": 85,
+    "Dojazd do centrum [min]": 34.0,
+    "Dojazd na lotnisko [min]": 26.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 33,
+    "Plan ogólny gminy": "brak - w przygotowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#91cf60",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.99873,
+     52.96791
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Smogorzewo",
+    "Gmina": "Łabiszyn",
+    "Miejsce w rankingu": 18,
+    "Ocena łączna (0-100)": 81,
+    "Cena / hałas / woda / dojazd / inne": "98 / 91 / 80 / 45 / 100",
+    "Cena orientacyjna [zł/m²]": 85,
+    "Dojazd do centrum [min]": 33.0,
+    "Dojazd na lotnisko [min]": 25.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 12,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 17,
+    "Plan ogólny gminy": "brak - w przygotowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#91cf60",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.95782,
+     52.95789
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Rynarzewo",
+    "Gmina": "Szubin",
+    "Miejsce w rankingu": 66,
+    "Ocena łączna (0-100)": 74,
+    "Cena / hałas / woda / dojazd / inne": "84 / 77 / 31 / 74 / 100",
+    "Cena orientacyjna [zł/m²]": 120,
+    "Dojazd do centrum [min]": 23.0,
+    "Dojazd na lotnisko [min]": 18.0,
+    "Adresy w 600 m od drogi S [%]": 47,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 48,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 7,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#fee08b",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.82053,
+     53.06147
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Zamość",
+    "Gmina": "Szubin",
+    "Miejsce w rankingu": 110,
+    "Ocena łączna (0-100)": 61,
+    "Cena / hałas / woda / dojazd / inne": "78 / 37 / 27 / 74 / 100",
+    "Cena orientacyjna [zł/m²]": 135,
+    "Dojazd do centrum [min]": 23.0,
+    "Dojazd na lotnisko [min]": 18.0,
+    "Adresy w 600 m od drogi S [%]": 40,
+    "Adresy w korytarzu lotniska [%]": 100,
+    "Adresy ≤3 m nad rzeką [%]": 55,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 53,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#d73027",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.80892,
+     53.07456
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Kołaczkowo",
+    "Gmina": "Szubin",
+    "Miejsce w rankingu": 76,
+    "Ocena łączna (0-100)": 72,
+    "Cena / hałas / woda / dojazd / inne": "78 / 52 / 99 / 61 / 98",
+    "Cena orientacyjna [zł/m²]": 135,
+    "Dojazd do centrum [min]": 27.0,
+    "Dojazd na lotnisko [min]": 23.0,
+    "Adresy w 600 m od drogi S [%]": 78,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 3,
+    "Las w promieniu 1 km [%]": 21,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#fc8d59",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.78588,
+     53.03079
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Małe Rudy",
+    "Gmina": "Szubin",
+    "Miejsce w rankingu": 74,
+    "Ocena łączna (0-100)": 72,
+    "Cena / hałas / woda / dojazd / inne": "78 / 100 / 11 / 65 / 100",
+    "Cena orientacyjna [zł/m²]": 135,
+    "Dojazd do centrum [min]": 26.0,
+    "Dojazd na lotnisko [min]": 21.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 83,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 29,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#fc8d59",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.84448,
+     53.05308
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Tur",
+    "Gmina": "Szubin",
+    "Miejsce w rankingu": 58,
+    "Ocena łączna (0-100)": 76,
+    "Cena / hałas / woda / dojazd / inne": "78 / 100 / 52 / 55 / 95",
+    "Cena orientacyjna [zł/m²]": 135,
+    "Dojazd do centrum [min]": 29.0,
+    "Dojazd na lotnisko [min]": 24.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 24,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 43,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#fee08b",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.73712,
+     53.08722
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Szubin",
+    "Gmina": "Szubin",
+    "Miejsce w rankingu": 17,
+    "Ocena łączna (0-100)": 81,
+    "Cena / hałas / woda / dojazd / inne": "75 / 91 / 100 / 59 / 100",
+    "Cena orientacyjna [zł/m²]": 142,
+    "Dojazd do centrum [min]": 28.0,
+    "Dojazd na lotnisko [min]": 23.0,
+    "Adresy w 600 m od drogi S [%]": 3,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 20,
+    "Plan ogólny gminy": "brak - w opracowaniu",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#91cf60",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.73738,
+     53.00919
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Potulice",
+    "Gmina": "Nakło nad Notecią",
+    "Miejsce w rankingu": 53,
+    "Ocena łączna (0-100)": 76,
+    "Cena / hałas / woda / dojazd / inne": "80 / 100 / 95 / 27 / 100",
+    "Cena orientacyjna [zł/m²]": 130,
+    "Dojazd do centrum [min]": 38.0,
+    "Dojazd na lotnisko [min]": 32.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 60,
+    "Plan ogólny gminy": "brak danych",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#fee08b",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.69135,
+     53.12603
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Ślesin",
+    "Gmina": "Nakło nad Notecią",
+    "Miejsce w rankingu": 48,
+    "Ocena łączna (0-100)": 77,
+    "Cena / hałas / woda / dojazd / inne": "80 / 86 / 98 / 50 / 81",
+    "Cena orientacyjna [zł/m²]": 130,
+    "Dojazd do centrum [min]": 30.0,
+    "Dojazd na lotnisko [min]": 27.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 8,
+    "Las w promieniu 1 km [%]": 13,
+    "Plan ogólny gminy": "brak danych",
+    "Typ": "miejscowość",
+    "Uwagi": "Planowany węzeł S10 'Ślesin'.",
+    "marker-color": "#fee08b",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.70285,
+     53.16556
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Występ",
+    "Gmina": "Nakło nad Notecią",
+    "Miejsce w rankingu": 88,
+    "Ocena łączna (0-100)": 70,
+    "Cena / hałas / woda / dojazd / inne": "80 / 100 / 71 / 18 / 100",
+    "Cena orientacyjna [zł/m²]": 130,
+    "Dojazd do centrum [min]": 41.0,
+    "Dojazd na lotnisko [min]": 35.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 17,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 27,
+    "Plan ogólny gminy": "brak danych",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#fc8d59",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.65186,
+     53.12194
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Minikowo",
+    "Gmina": "Nakło nad Notecią",
+    "Miejsce w rankingu": null,
+    "Ocena łączna (0-100)": 77,
+    "Cena / hałas / woda / dojazd / inne": "80 / 74 / 100 / 57 / 97",
+    "Cena orientacyjna [zł/m²]": 130,
+    "Dojazd do centrum [min]": 28.0,
+    "Dojazd na lotnisko [min]": 25.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 15,
+    "Plan ogólny gminy": "brak danych",
+    "Typ": "przysiółek (poza rankingiem)",
+    "Uwagi": "",
+    "marker-color": "#888888",
+    "marker-size": "small"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.74068,
+     53.1663
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Gorzeń",
+    "Gmina": "Nakło nad Notecią",
+    "Miejsce w rankingu": 24,
+    "Ocena łączna (0-100)": 79,
+    "Cena / hałas / woda / dojazd / inne": "80 / 100 / 100 / 40 / 95",
+    "Cena orientacyjna [zł/m²]": 130,
+    "Dojazd do centrum [min]": 34.0,
+    "Dojazd na lotnisko [min]": 28.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 40,
+    "Plan ogólny gminy": "brak danych",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#91cf60",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.73521,
+     53.13405
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Nakło nad Notecią",
+    "Gmina": "Nakło nad Notecią",
+    "Miejsce w rankingu": 82,
+    "Ocena łączna (0-100)": 71,
+    "Cena / hałas / woda / dojazd / inne": "74 / 88 / 98 / 24 / 98",
+    "Cena orientacyjna [zł/m²]": 145,
+    "Dojazd do centrum [min]": 38.0,
+    "Dojazd na lotnisko [min]": 36.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 4,
+    "Las w promieniu 1 km [%]": 27,
+    "Plan ogólny gminy": "brak danych",
+    "Typ": "miejscowość",
+    "Uwagi": "",
+    "marker-color": "#fc8d59",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.59742,
+     53.14091
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Osowa Góra",
+    "Gmina": "Bydgoszcz (miasto)",
+    "Miejsce w rankingu": null,
+    "Ocena łączna (0-100)": 72,
+    "Cena / hałas / woda / dojazd / inne": "20 / 93 / 100 / 76 / 100",
+    "Cena orientacyjna [zł/m²]": 280,
+    "Dojazd do centrum [min]": 20.0,
+    "Dojazd na lotnisko [min]": 24.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 58,
+    "Plan ogólny gminy": "uchwalony",
+    "Typ": "dzielnica miasta (odniesienie)",
+    "Uwagi": "",
+    "marker-color": "#888888",
+    "marker-size": "small",
+    "marker-symbol": "building"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.91211,
+     53.15755
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Smukała - Opławiec - Janowo",
+    "Gmina": "Bydgoszcz (miasto)",
+    "Miejsce w rankingu": null,
+    "Ocena łączna (0-100)": 71,
+    "Cena / hałas / woda / dojazd / inne": "20 / 100 / 94 / 70 / 95",
+    "Cena orientacyjna [zł/m²]": 280,
+    "Dojazd do centrum [min]": 22.0,
+    "Dojazd na lotnisko [min]": 26.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 1,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 99,
+    "Plan ogólny gminy": "uchwalony",
+    "Typ": "dzielnica miasta (odniesienie)",
+    "Uwagi": "",
+    "marker-color": "#888888",
+    "marker-size": "small",
+    "marker-symbol": "building"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.96291,
+     53.18788
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Miedzyń-Prądy",
+    "Gmina": "Bydgoszcz (miasto)",
+    "Miejsce w rankingu": null,
+    "Ocena łączna (0-100)": 75,
+    "Cena / hałas / woda / dojazd / inne": "20 / 94 / 100 / 86 / 100",
+    "Cena orientacyjna [zł/m²]": 280,
+    "Dojazd do centrum [min]": 17.0,
+    "Dojazd na lotnisko [min]": 21.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 0,
+    "Las w promieniu 1 km [%]": 53,
+    "Plan ogólny gminy": "uchwalony",
+    "Typ": "dzielnica miasta (odniesienie)",
+    "Uwagi": "",
+    "marker-color": "#888888",
+    "marker-size": "small",
+    "marker-symbol": "building"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.92416,
+     53.13395
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "Miejscowość": "Stary Fordon",
+    "Gmina": "Bydgoszcz (miasto)",
+    "Miejsce w rankingu": null,
+    "Ocena łączna (0-100)": 66,
+    "Cena / hałas / woda / dojazd / inne": "20 / 89 / 99 / 57 / 99",
+    "Cena orientacyjna [zł/m²]": 280,
+    "Dojazd do centrum [min]": 27.0,
+    "Dojazd na lotnisko [min]": 28.0,
+    "Adresy w 600 m od drogi S [%]": 0,
+    "Adresy w korytarzu lotniska [%]": 0,
+    "Adresy ≤3 m nad rzeką [%]": 0,
+    "Adresy ≤100 m od linii WN [%]": 2,
+    "Las w promieniu 1 km [%]": 11,
+    "Plan ogólny gminy": "uchwalony",
+    "Typ": "dzielnica miasta (odniesienie)",
+    "Uwagi": "",
+    "marker-color": "#888888",
+    "marker-size": "small",
+    "marker-symbol": "building"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.17032,
+     53.15337
+    ]
+   }
+  }
+ ]
+}
