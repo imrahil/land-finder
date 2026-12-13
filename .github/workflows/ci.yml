@@ -1,0 +1,75 @@
+name: CI
+
+# Every pull request, and every deploy (deploy.yml calls this first).
+on:
+  pull_request:
+  workflow_call:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    name: Lint, unit tests, build
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: strona
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: strona/package-lock.json
+      - run: npm ci
+      - run: npm run lint
+      - run: npm test
+      - run: npm run build
+
+  e2e:
+    name: End-to-end (Playwright)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: strona
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: strona/package-lock.json
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npm run e2e
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: playwright-report
+          path: |
+            strona/playwright-report
+            strona/test-results
+          retention-days: 7
+
+  data:
+    # The site shows dane/ as committed: fail if someone changed prices or plans
+    # (dane/ceny_*.csv, dane/plany_ogolne.csv) without rerunning the scoring script.
+    name: Ranking up to date (skrypty/03_ocena.py)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - run: pip install pandas==3.0.5 numpy==2.5.3
+      - run: python3 skrypty/03_ocena.py dane > /dev/null
+      - name: Check that dane/ is up to date
+        run: |
+          if [ -n "$(git status --porcelain -- dane/)" ]; then
+            git status --short -- dane/
+            echo "::error::dane/ is out of date: run python3 skrypty/03_ocena.py dane and commit the result."
+            exit 1
+          fi

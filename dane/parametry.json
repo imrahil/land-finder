@@ -1,0 +1,34 @@
+{
+ "stan_na": "grudzień 2026",
+ "budzet_zl_m2": 100,
+ "miesci_sie_do_zl_m2": 110,
+ "na_granicy_do_zl_m2": 130,
+ "wagi": {
+  "cena": 0.25,
+  "halas": 0.25,
+  "woda_teren": 0.15,
+  "dojazd": 0.25,
+  "inne": 0.1
+ },
+ "profile": {
+  "dojazd": {
+   "cena": 0.2,
+   "halas": 0.2,
+   "woda_teren": 0.1,
+   "dojazd": 0.4,
+   "inne": 0.1
+  },
+  "cisza_cena": {
+   "cena": 0.3,
+   "halas": 0.35,
+   "woda_teren": 0.15,
+   "dojazd": 0.1,
+   "inne": 0.1
+  }
+ },
+ "ulubione": [
+  "Smerzyn",
+  "Strzelce Górne"
+ ],
+ "min_adresow": 30
+}

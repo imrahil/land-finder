@@ -48,3 +48,24 @@ pod względem:
 * `skrypty/02_analiza.py` liczy wskaźniki przestrzenne. Potrzebuje danych Overture Maps
   (`skrypty/01_pobierz_overture.py`) i kafli Copernicus DEM GLO-30 (komendy w `README.md`).
 * Po zmianie danych, wag albo budżetu zaktualizuj tabele i wnioski w `RAPORT.md` i `README.md`.
+* W CI (`.github/workflows/ci.yml`) job `data` uruchamia `03_ocena.py` i sprawdza, że `dane/` się nie
+  zmienia: wyniki skryptu zawsze commituj razem z danymi wejściowymi.
+
+## Strona www
+
+* Kod strony jest w `strona/`: React + Vite + TypeScript + Tailwind 4, mapa Leaflet. Konfiguracja
+  i styl jak w innych repozytoriach właściciela (np. hex-lights, dice-and-digits).
+* Strona nie ma własnej kopii danych: `strona/scripts/kopiuj-dane.mjs` kopiuje `RAPORT.md` i `dane/`
+  do `strona/public/` przed `npm run dev`, `build` i `e2e`. Strona czyta `dane/ranking.csv`
+  (`src/lib/places.ts`), `dane/parametry.json`, `dane/warstwy.geojson` i `RAPORT.md`. Po zmianie
+  kolumn albo nagłówków raportu popraw stronę: test `src/lib/data.test.ts` sprawdza prawdziwe pliki.
+* Polecenia w `strona/`: `npm ci`, `npm run dev`, `npm run lint` (`npm run lint:fix`), `npm test`,
+  `npm run build`, `npm run e2e`. Przed zakończeniem pracy uruchom lint, testy i build, a przy zmianach
+  komponentów także e2e.
+* Styl kodu wymusza `strona/eslint.config.js`: klamry przy każdym `if`/`for`, puste linie między krokami,
+  bez średników, pojedyncze cudzysłowy. Eksporty nazwane, logika w `src/lib/` (z testami Vitest),
+  komponenty w `src/components/`, hooki w `src/hooks/`, wspólne typy w `src/types.ts`. Teksty na stronie
+  po polsku.
+* Przed mergem podbij `version` w `strona/package.json` (widać ją w stopce strony).
+* Publikacja: push na `main` → `.github/workflows/deploy.yml` (najpierw `ci.yml`: lint, testy, e2e,
+  build, aktualność `dane/`) → GitHub Pages: https://imrahil.github.io/land-finder/

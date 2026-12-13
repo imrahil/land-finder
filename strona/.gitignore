@@ -1,0 +1,15 @@
+node_modules
+dist
+dist-ssr
+dist-e2e
+*.local
+.DS_Store
+.vite
+*.tsbuildinfo
+test-results
+playwright-report
+coverage
+
+# Copied from the repository root by scripts/kopiuj-dane.mjs before every dev/build/e2e run.
+public/RAPORT.md
+public/dane
