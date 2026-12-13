@@ -489,7 +489,7 @@ za 90 zł/m² albo mniej, zwłaszcza że szambo trzeba potem regularnie opróżn
 
 *Stan na 13 grudnia 2026 r. Ogłoszenia z Adresowo i Domiporty sprawdziłem bezpośrednio na portalach.
 Otodom blokuje automatyczne sprawdzanie (zwraca błąd 403), a tej blokady nie obchodzę, więc jego
-oferty znam tylko z wyników wyszukiwarki i mogły się zmienić. Pełna lista (41 ofert, z kolumną
+oferty znam tylko z wyników wyszukiwarki i mogły się zmienić. Pełna lista (42 oferty, z kolumną
 `zrodlo`) jest w [`dane/oferty.csv`](dane/oferty.csv), a na stronie www w sekcji „Oferty”.*
 
 ### 6.1. Czy da się podpiąć Otodom?
@@ -551,8 +551,9 @@ Okolice Smerzyna (gmina Łabiszyn nie ma planu ogólnego, więc liczą się tylk
 \* Ogłoszenie z Otodom, znane tylko z wyników wyszukiwarki.
 
 W pliku są też oferty z Ojrzanowa (od 54 zł/m²), Nowego Dworu, Kobylarni, Jakubowa, Nowego Smolna,
-wsi Nowa Wieś Wielka, Pszczółczyna i Olimpina. W miejscowości Strzelce Górne nie znalazłem ofert
-w budżecie (najtańsze ok. 138 zł/m²).
+wsi Nowa Wieś Wielka, Pszczółczyna i Olimpina. W miejscowości Strzelce Górne Adresowo ma 3 oferty,
+wszystkie ponad budżet: najtańsza to 4499 m² z MPZP przy ul. Kasztanowej za 629 860 zł (140 zł/m²),
+pozostałe kosztują 248 i 335 zł/m² (na Otodom według wyszukiwarki od ok. 138 zł/m²).
 
 * **Najciekawsza jest działka w Dziemionnie przy ul. Malinowej (958 m²):** MPZP, kanalizacja
   i wodociąg, 95 zł/m² i bez prowizji, bo sprzedaje właściciel. Ma też sąsiednie działki 874 i 973 m².
