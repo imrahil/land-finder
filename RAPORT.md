@@ -54,8 +54,9 @@ przed zakupem.*
    więcej niż budżet.
 7. **Aktualne oferty (13.12.2026):** w budżecie są m.in. działka 958 m² z MPZP, kanalizacją
    i wodociągiem w Dziemionnie za 91 tys. zł od właściciela (95 zł/m²), działki 830–1322 m²
-   w Januszkowie za 70–105 tys. zł (70–84 zł/m²) i działka 3015 m² z WZ i pełnymi mediami w drodze
-   w Leszycach za 210 tys. zł (70 zł/m²). Otodom ma API tylko dla ogłoszeniodawców i blokuje
+   w Januszkowie za 70–105 tys. zł (70–84 zł/m²), działka 1000 m² z WZ w Prądocinie (7. w rankingu)
+   za 98 tys. zł i działka 3015 m² z WZ i pełnymi mediami w drodze w Leszycach za 210 tys. zł
+   (70 zł/m²). Otodom ma API tylko dla ogłoszeniodawców i blokuje
    automatyczne sprawdzanie ofert, więc listę prowadzę ręcznie w `dane/oferty.csv` i na stronie www,
    a nowe oferty najlepiej łapać powiadomieniami z portali (punkt 6).
 
@@ -497,7 +498,7 @@ za 90 zł/m² albo mniej, zwłaszcza że szambo trzeba potem regularnie opróżn
 *Stan na 13 grudnia 2026 r. Każde ogłoszenie z listy sprawdziłem na stronie ogłoszenia: na Adresowo,
 Domiporcie albo na stronie biura (dwie działki biura TARA). Otodom blokuje automatyczne sprawdzanie
 (zwraca błąd 403), a tej blokady nie obchodzę. Ogłoszenia z Otodom znane tylko z wyników wyszukiwarki
-usunąłem z listy, bo większość była już nieaktualna albo w archiwum. Pełna lista (33 oferty) jest
+usunąłem z listy, bo większość była już nieaktualna albo w archiwum. Pełna lista (48 ofert) jest
 w [`dane/oferty.csv`](dane/oferty.csv), a na stronie www w sekcji „Oferty”.*
 
 ### 6.1. Czy da się podpiąć Otodom?
@@ -543,6 +544,9 @@ Gmina Nowa Wieś Wielka (plan ogólny uchwalony):
 | Januszkowo (5.) | 1322 m² | 105 000 zł | 79 zł | brak informacji; prąd, woda, kanalizacja | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-nowa-wies-wielka-januszkowo-1-322-m2-u4l8o6) |
 | Leszyce (9.) | 3015 m² | 210 000 zł | 70 zł | WZ; prąd, woda, kanalizacja w drodze | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-nowa-wies-wielka-leszyce-3-015-m2-a0k7q0) |
 | Leszyce (9.) | 1541 m² | 140 000 zł | 91 zł | WZ; prąd | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-nowa-wies-wielka-leszyce-1-541-m2-m6v1z8) |
+| Dobromierz (3.) | 922 m² | 91 278 zł | 99 zł | WZ bezterminowe; prąd i woda w drodze | Ojczenasz Nieruchomości | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-dobromierz-922m2/156981421) |
+| Prądocin (7.) | 1000 m² | 98 000 zł | 98 zł | WZ (15 działek); prąd w drodze | Nieruchomości Apartament | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-pradocin-1000m2/155087994) |
+| Nowe Smolno (15.) | 1000 m² | 88 000 zł | 88 zł | WZ; prąd (umowa zawarta) | Home Estate | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-nowe-smolno-1000m2/156817654) |
 
 Okolice Smerzyna (gmina Łabiszyn nie ma planu ogólnego, więc liczą się tylko wydane już WZ
 i pozwolenia na budowę):
@@ -557,16 +561,43 @@ i pozwolenia na budowę):
 | Smogorzewo (30.) | 981 m² | 93 195 zł | 95 zł | WZ; media przy działce | właściciel | [adresowo](https://adresowo.pl/o/dzialka-rolno-budowlana-labiszyn-smogorzewo-981-m2-e5v6t0) |
 | Łabiszyn-Wieś (42.) | 1202 m² | 108 180 zł | 90 zł | WZ; prąd i woda w drodze, asfalt | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-labiszyn-labiszyn-wies-1-202-m2-t6v8d4) |
 | Nowe Dąbie (45.) | 912–1268 m² | 90–120 tys. zł | 90–100 zł | WZ | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-labiszyn-nowe-dabie-912-m2-a7v6x0) |
+| Nowe Dąbie (45.) | 1100 m² | 71 500 zł | 65 zł | WZ; dojazd utwardzony | Ojczenasz Nieruchomości | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-nowe-dabie-1100m2/156369426) |
+| Wielki Sosnowiec (38.) | 934 m² | 90 000 zł | 96 zł | MPZP; prąd w drodze, woda ok. 100 m | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-labiszyn-wielki-sosnowiec-934-m2-a7i1z1) |
+| Łabiszyn-Wieś (42.) | 926 m² | 83 000 zł | 90 zł | WZ (12 działek przy lesie); wodociąg | Nieruchomości Apartament | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-labiszyn-wies-926m2/155088415) |
+| Władysławowo (65.) | 1105 m² | 83 000 zł | 75 zł | WZ; prąd na działce | Sfera Nieruchomości | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-wladyslawowo-1105m2/154936225) |
+| Władysławowo (65.) | 940–1060 m² | ok. 80 000 zł | 80 zł | WZ bezterminowe; prąd i woda w drodze | Home Estate | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-annowo-1000m2/156817653) |
 
-W pliku są też oferty z Ojrzanowa (od 54 zł/m²), Nowego Dworu, Kobylarni, Jakubowa, Nowego Smolna,
-Dobromierza, Dąbrowy Wielkiej, Pszczółczyna i Olimpina. W miejscowości Strzelce Górne Adresowo ma 3 oferty,
+Inne gminy:
+
+| Miejscowość, gmina (miejsce w rankingu) | Działka | Cena | Za m² | Podstawa zabudowy, media | Sprzedający | Ogłoszenie |
+|---|---:|---:|---:|---|---|---|
+| Przyłęki, Białe Błota (10.) | 984 m² | 110 000 zł | 112 zł, na granicy | WZ; prąd w drodze, woda ze studni | Nieruchomości Apartament | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-przyleki-984m2/155087728) |
+| Strzelewo, Sicienko (36.) | 1928 m² | 158 000 zł | 82 zł | WZ; prąd, woda i gaz przy działce | Ojczenasz Nieruchomości | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-strzelewo-1928m2/156942783) |
+| Wałdowo Królewskie, Dąbrowa Chełmińska (47.) | 1006 m² | 85 510 zł | 85 zł | WZ; wodociąg, prąd, asfalt | Nieruchomości Apartament | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-waldowo-krolewskie-zacisze-1006m2/155280225) |
+| Ślesin, Nakło nad Notecią (48.) | 802 m² | 85 000 zł | 106 zł | WZ; prąd, wodociąg, kanalizacja | Atlantis Nieruchomości | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-slesin-dworcowa-802m2/156877459) |
+| Dąbrowa Chełmińska (63.) | 1852 m² | 99 000 zł | 53 zł | MPZP; prąd i woda w drodze | Ojczenasz Nieruchomości | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-dabrowa-chelminska-1852m2/155133628) |
+| Czarże, Dąbrowa Chełmińska (84.) | 1530 m² | 88 000 zł | 58 zł | WZ; dojazd polny | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-dabrowa-chelminska-czarze-ul-szlachecka-d2c8m0) |
+
+Przyłęki, Prądocin i Strzelewo mają typową cenę ponad budżetem, ale te oferty się w nim mieszczą
+(Przyłęki na granicy).
+
+W pliku są też oferty z Ojrzanowa (od 54 zł/m²), Oporówka, Nowego Dworu, Kobylarni, Jakubowa, Nowego
+Smolna, Dobromierza, Dąbrowy Wielkiej, Pszczółczyna i Olimpina. W miejscowości Strzelce Górne Adresowo ma 3 oferty,
 wszystkie ponad budżet: najtańsza to 4499 m² z MPZP przy ul. Kasztanowej za 629 860 zł (140 zł/m²),
 pozostałe kosztują 248 i 335 zł/m².
 
 * **Najciekawsza jest działka w Dziemionnie przy ul. Malinowej (958 m²):** MPZP, kanalizacja
   i wodociąg, 95 zł/m² i bez prowizji, bo sprzedaje właściciel. Ma też sąsiednie działki 874 i 973 m².
   Poproś o wypis i wyrys z planu.
-* **Dobromierz, ul. Solna (958 m², 91 tys. zł, ogłoszenie jest teraz wstrzymane):** działka nie ma
+* **Plan miejscowy za niewielkie pieniądze:** w Wielkim Sosnowcu (934 m², 96 zł/m², od właściciela)
+  i w Dąbrowie Chełmińskiej (1852 m², 53 zł/m²) działki są według ogłoszeń w MPZP, czyli bez ryzyka
+  związanego z WZ. Poproś o wypis i wyrys.
+* **„Brak MPZP” w gminie Łabiszyn** (np. Oporówek 900 m² za 63 tys. zł, Ojrzanowo 900 m² za 54 tys. zł):
+  bez ważnej decyzji WZ domu tam teraz nie postawisz, bo gmina nie ma planu ogólnego (punkt 5.1).
+  Zapytaj biuro o decyzję WZ, zanim pojedziesz.
+* **Cena „dla inwestora”:** w Dobromierzu to samo biuro wystawia działkę 922 m² za 65 zł/m², ale ta
+  cena dotyczy tylko zakupu 8 działek naraz; pojedyncza kosztuje 99 zł/m².
+* **Dobromierz, ul. Solna (958 m², 91 tys. zł, ogłoszenie wstrzymane i usunięte z listy):** działka nie ma
   MPZP i jest gruntem rolnym klasy VI, a według ogłoszenia „do budowy domu wystarczy uzyskanie
   warunków zabudowy”. Od 1 września 2026 r. nowe WZ wydaje się tylko w obszarze uzupełnienia zabudowy
   z planu ogólnego (punkt 5.1), więc przed zakupem zapytaj w gminie, czy działka w nim leży.
@@ -591,13 +622,16 @@ pozostałe kosztują 248 i 335 zł/m².
 
 ### 6.3. Kto wystawia te ogłoszenia
 
-Własną stronę www z ofertami ma tylko biuro TARA; pozostałe sprzedają przez portale. Dane poniżej
+Własne strony www z ofertami mają biura TARA, Ojczenasz i Sfera; pozostałe sprzedają przez portale. Dane poniżej
 pochodzą z profili biur na Otodom i Sonarhome (sprawdzanych przez wyszukiwarkę) oraz z ogłoszeń.
 
 | Biuro | Siedziba | Na Otodom od | Ofert w profilu | Co ustaliłem |
 |---|---|---|---:|---|
 | [Nieruchomości Apartament](https://www.otodom.pl/pl/firmy/biura-nieruchomosci/nieruchomosci-apartament-ID311311) | Bydgoszcz, ul. Marii Konopnickiej 60 (w części ogłoszeń ul. Poznańska 27/1) | 2011 | 237 | duże, długo działające biuro; ma też oddział w Chojnicach; oferty w Klotyldowie i Nowym Smolnie |
 | [Atlantis Nieruchomości](https://www.otodom.pl/pl/firmy/biura-nieruchomosci/atlantis-nieruchomosci-ID10651005) | Bydgoszcz, ul. Seminaryjna 10/11 | 2025 | 65 | bardzo krótko na Otodom; profil także na [Sonarhome](https://sonarhome.pl/agencja-nieruchomosci/atlantis-nieruchomosci-CPa8Tp8h) |
+| [Nieruchomości Ojczenasz](https://www.otodom.pl/pl/firmy/biura-nieruchomosci/nieruchomosci-ojczenasz-ID93963) | Bydgoszcz, ul. Gdańska 1 | 2008 | ok. 97 (81 na sprzedaż, 16 na wynajem) | długo działające biuro z własną stroną (www.ojczenasz.com, według ogłoszeń); wiele działek w gminach Łabiszyn, Nowa Wieś Wielka, Dąbrowa Chełmińska i Sicienko; profil także na [Sonarhome](https://sonarhome.pl/agencja-nieruchomosci/biuro-nieruchomosciami-ojczenasz-1Yx1473s) |
+| Home Estate (oddział Bydgoszcz) | Bydgoszcz | b.d. | b.d. | sieć biur; profilu biura na Otodom nie znalazłem, są profile agentów; działki w Nowym Smolnie i Władysławowie (w ogłoszeniu podano Annowo) |
+| [Sfera Nieruchomości s.c.](https://www.otodom.pl/pl/firmy/biura-nieruchomosci/sfera-nieruchomosci-s-c-ID702869) | Bydgoszcz, ul. Gdańska 68 | 2014 | ok. 208 | duże biuro z własną stroną (sfera-nieruchomosci.pl, według ogłoszenia); działka we Władysławowie |
 | [TARA Nieruchomości](https://www.otodom.pl/pl/firmy/biura-nieruchomosci/biuro-posrednictwa-w-obrocie-nieruchomosciami-tara-maria-rogaczewska-ID10581016) (Biuro Pośrednictwa w Obrocie Nieruchomościami Tara Maria Rogaczewska) | Żnin, ul. Czarnieckiego 5 | 2025 | 20 | własna strona [nieruchomoscitara.pl](https://nieruchomoscitara.pl/oferty/) z 45 ofertami (25 działek, prawie wszystkie na Pałukach, poza obszarem tej analizy); pośrednik z państwową licencją nr 5308 (takie licencje wydawano do 2014 r.); według ogłoszeń członek stowarzyszenia pośredników SPONPiK w Bydgoszczy, Maria Rogaczewska jest na [liście członków](https://sponpk.kip.pl/czlonkowie/maria-rogaczewska/); działki w Smerzynie sprzedaje na wyłączność |
 | Biuro Nieruchomości Magdalena Grochowska | Bydgoszcz, ul. Sandomierska 38/2 | 2021 | 21 | w [katalogu biur Otodom](https://www.otodom.pl/bydgoszcz/firmy/biura-nieruchomosci/) oznaczone jako deweloper (oferty za 69–899 tys. zł); działki z WZ w Dobromierzu, Jakubowie i Kobylarni; w części ogłoszeń „kupujący nie płaci PCC” (sprzedaż z VAT) |
 
@@ -952,6 +986,15 @@ python3 skrypty/04_dzialka.py dane ilustracje 041904_5.0016.409/34 041904_5.0016
   [mapy zagrożenia powodziowego ISOK](https://wody.isok.gov.pl/imap_kzgw/?gpmap=gpMZP);
   [warunki techniczne, § 271 (odległość od lasu)](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20020750690),
   [ustawa o ochronie przyrody, art. 83f (wycinka drzew)](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20040920880)
+* Domiporta, wyszukiwanie w promieniu (13.12.2026):
+  [10 km od Nowej Wsi Wielkiej](https://www.domiporta.pl/dzialke/sprzedam/kujawsko-pomorskie/nowa-wies-wielka?Distance=10),
+  [10 km od Łabiszyna](https://www.domiporta.pl/dzialke/sprzedam/kujawsko-pomorskie/labiszyn?Distance=10),
+  [10 km od Dąbrowy Chełmińskiej](https://www.domiporta.pl/dzialke/sprzedam/kujawsko-pomorskie/dabrowa-chelminska?Distance=10),
+  [10 km od Nakła nad Notecią](https://www.domiporta.pl/dzialke/sprzedam/kujawsko-pomorskie/naklo-nad-notecia?Distance=10),
+  [5 km od Rynarzewa](https://www.domiporta.pl/dzialke/sprzedam/kujawsko-pomorskie/rynarzewo?Distance=5)
+* Biura: [Nieruchomości Ojczenasz na Otodom](https://www.otodom.pl/pl/firmy/biura-nieruchomosci/nieruchomosci-ojczenasz-ID93963)
+  i [na Sonarhome](https://sonarhome.pl/agencja-nieruchomosci/biuro-nieruchomosciami-ojczenasz-1Yx1473s),
+  [Sfera Nieruchomości na Otodom](https://www.otodom.pl/pl/firmy/biura-nieruchomosci/sfera-nieruchomosci-s-c-ID702869)
 * Biuro TARA: [oferty na stronie biura](https://nieruchomoscitara.pl/oferty/), [działka 1042 m²](https://nieruchomoscitara.pl/oferta/dzialka-smerzyn-5362/),
   [działka 974 m²](https://nieruchomoscitara.pl/oferta/dzialka-smerzyn-5361/), [ogłoszenie na Otodom (ID4v0xC)](https://www.otodom.pl/pl/oferta/dzialka-budowlana-w-smerzynie-ID4v0xC),
   [profil na Otodom](https://www.otodom.pl/pl/firmy/biura-nieruchomosci/biuro-posrednictwa-w-obrocie-nieruchomosciami-tara-maria-rogaczewska-ID10581016),
