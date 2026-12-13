@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { scoreColor, scoreTextColor } from './colors'
+import { planningBadge, scoreColor, scoreTextColor } from './colors'
 import { budgetText, formatBytes, formatDate, formatMinutes, formatPct, formatPrice, formatZloty } from './format'
 import { popupHtml } from './popup'
 import type { Place } from '../types'
@@ -70,6 +70,15 @@ describe('colors', () => {
     expect(scoreTextColor(87)).toBe('#ffffff')
     expect(scoreTextColor(76)).toBe('#1f2937')
     expect(scoreTextColor(65)).toBe('#ffffff')
+  })
+
+  it('gives every planning basis its own badge, with unknown values in grey', () => {
+    const badges = ['pozwolenie na budowę', 'MPZP', 'WZ', 'brak', 'brak informacji'].map(planningBadge)
+
+    expect(new Set(badges).size).toBe(5)
+    expect(planningBadge('pozwolenie na budowę')).toContain('emerald')
+    expect(planningBadge('brak')).toContain('rose')
+    expect(planningBadge('coś innego')).toBe(planningBadge('brak informacji'))
   })
 })
 

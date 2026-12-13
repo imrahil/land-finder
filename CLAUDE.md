@@ -29,7 +29,8 @@ pod względem:
   na północ od Fordonu). Prawidłowa nazwa to „Strzelce Górne”. Zapisuj ją dokładnie tak, z polskimi
   znakami, także w zdaniach (np. „wieś Strzelce Górne”, „w miejscowości Strzelce Górne”). Nie myl jej
   z sąsiednią wsią Strzelce Dolne.
-* **Smerzyn**: gmina Łabiszyn, powiat żniński, na południe od Bydgoszczy.
+* **Smerzyn**: gmina Łabiszyn, powiat żniński, na południe od Bydgoszczy. Ulubione działki: dwie
+  sąsiednie działki biura TARA z Żnina (1042 m² i 974 m², z pozwoleniem na budowę; `dane/oferty.csv`).
 * Faworytów zawsze porównuj z najlepszymi miejscowościami w budżecie.
 
 ## Forma wyników

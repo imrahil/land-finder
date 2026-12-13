@@ -24,6 +24,11 @@ przed zakupem.*
    zajmuje 59 % terenu w promieniu 1 km. Słabe strony: dojazd 36 min do centrum (poza szczytem), brak
    kolei w pobliżu, sklep i szkoła ok. 3–4 km dalej (w Łabiszynie). Działki przy samym jeziorze
    (220–480 zł/m²) są ponad budżet.
+   **Twoje ulubione działki w Smerzynie mieszczą się w budżecie:** biuro TARA z Żnina sprzedaje dwie
+   sąsiednie działki, 1042 m² za 100 000 zł (96 zł/m²) i 974 m² za 98 000 zł (101 zł/m²). Obie mają
+   pozwolenie na budowę z projektem domu, a to w gminie bez planu ogólnego najmocniejsza podstawa
+   zakupu. Przed rezerwacją sprawdź datę i przeniesienie pozwolenia oraz prawa do projektu
+   (część „Strzelce Górne kontra Smerzyn”).
    **Strzelce Górne** (51. miejsce) kosztują ok. 175 zł/m², czyli ok. 75 % więcej niż budżet, a nawet
    najtańsze oferty (ok. 138 zł/m²) przekraczają go o ok. 40 %. Wygrywają dojazdem (28 min, autobus 95
    do tramwaju w Fordonie) i usługami na miejscu, ale mają przy zabudowie linie wysokiego napięcia
@@ -487,9 +492,10 @@ za 90 zł/m² albo mniej, zwłaszcza że szambo trzeba potem regularnie opróżn
 
 ## 6. Ogłoszenia: co jest teraz w ofercie i gdzie szukać
 
-*Stan na 13 grudnia 2026 r. Ogłoszenia z Adresowo i Domiporty sprawdziłem bezpośrednio na portalach.
+*Stan na 13 grudnia 2026 r. Ogłoszenia z Adresowo i Domiporty sprawdziłem bezpośrednio na portalach, a dwie działki biura TARA
+na jego stronie.
 Otodom blokuje automatyczne sprawdzanie (zwraca błąd 403), a tej blokady nie obchodzę, więc jego
-oferty znam tylko z wyników wyszukiwarki i mogły się zmienić. Pełna lista (42 oferty, z kolumną
+oferty znam tylko z wyników wyszukiwarki i mogły się zmienić. Pełna lista (44 oferty, z kolumną
 `zrodlo`) jest w [`dane/oferty.csv`](dane/oferty.csv), a na stronie www w sekcji „Oferty”.*
 
 ### 6.1. Czy da się podpiąć Otodom?
@@ -536,13 +542,16 @@ Gmina Nowa Wieś Wielka (plan ogólny uchwalony):
 | Leszyce (9.) | 3015 m² | 210 000 zł | 70 zł | WZ; prąd, woda, kanalizacja w drodze | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-nowa-wies-wielka-leszyce-3-015-m2-a0k7q0) |
 | Leszyce (9.) | 1541 m² | 140 000 zł | 91 zł | WZ; prąd | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-nowa-wies-wielka-leszyce-1-541-m2-m6v1z8) |
 
-Okolice Smerzyna (gmina Łabiszyn nie ma planu ogólnego, więc liczą się tylko wydane już WZ):
+Okolice Smerzyna (gmina Łabiszyn nie ma planu ogólnego, więc liczą się tylko wydane już WZ
+i pozwolenia na budowę):
 
 | Miejscowość (miejsce w rankingu) | Działka | Cena | Za m² | Podstawa zabudowy, media | Sprzedający | Ogłoszenie |
 |---|---:|---:|---:|---|---|---|
+| **Smerzyn (14.), Twoja działka** | 1042 m² | 100 000 zł | 96 zł | pozwolenie na budowę z projektem domu; prąd | TARA Nieruchomości | [strona biura](https://nieruchomoscitara.pl/oferta/dzialka-smerzyn-5362/) |
+| **Smerzyn (14.), działka obok** | 974 m² | 98 000 zł | 101 zł | pozwolenie na budowę z projektem domu; prąd | TARA Nieruchomości | [strona biura](https://nieruchomoscitara.pl/oferta/dzialka-smerzyn-5361/) |
 | Oporówek (8.) | 1040 m² | 78 000 zł | 75 zł | WZ; prąd, woda | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-labiszyn-oporowek-1-040-m2-l8l7t6) |
 | Ojrzanowo (12.) | 1200 m² | 85 000 zł | 71 zł | WZ | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-labiszyn-ojrzanowo-1-200-m2-n8v6y0) |
-| **Smerzyn (14.)** | ok. 1040 m² | 130 000 zł | 125 zł, na granicy | WZ; w lesie, 500 m od jeziora | nie ustaliłem | [otodom](https://www.otodom.pl/pl/oferta/dzialka-bud-w-lesie-jezioro-plaza-stawy-ID4x3Og)\* |
+| Smerzyn (14.) | ok. 1040 m² | 130 000 zł | 125 zł, na granicy | WZ; w lesie, 500 m od jeziora | nie ustaliłem | [otodom](https://www.otodom.pl/pl/oferta/dzialka-bud-w-lesie-jezioro-plaza-stawy-ID4x3Og)\* |
 | Klotyldowo (20.) | 1398 m² | 76 900 zł | 55 zł | WZ; media w drodze | Nieruchomości Apartament | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-klotyldowo-1398m2/155787891) |
 | Smogorzewo (30.) | 981 m² | 93 195 zł | 95 zł | WZ; media przy działce | właściciel | [adresowo](https://adresowo.pl/o/dzialka-rolno-budowlana-labiszyn-smogorzewo-981-m2-e5v6t0) |
 | Łabiszyn-Wieś (42.) | 1202 m² | 108 180 zł | 90 zł | WZ; prąd i woda w drodze, asfalt | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-labiszyn-labiszyn-wies-1-202-m2-t6v8d4) |
@@ -596,6 +605,7 @@ wyszukiwarkę) oraz z ogłoszeń.
 | [Atlantis Nieruchomości](https://www.otodom.pl/pl/firmy/biura-nieruchomosci/atlantis-nieruchomosci-ID10651005) | Bydgoszcz, ul. Seminaryjna 10/11 | 2025 | 65 | bardzo krótko na Otodom; profil także na [Sonarhome](https://sonarhome.pl/agencja-nieruchomosci/atlantis-nieruchomosci-CPa8Tp8h) |
 | [ALDEA](https://www.otodom.pl/pl/firmy/biura-nieruchomosci/aldea-ID8131365) | Bydgoszcz, ul. Kijowska 44 | 2021 | 43 | dużo działek w gminie Nowa Wieś Wielka (Olimpin, Dąbrowa Wielka) i na Pałukach; profil także na [Sonarhome](https://sonarhome.pl/agencja-nieruchomosci/aldea-q2BmBwm3) |
 | [Czas Nieruchomości](https://www.otodom.pl/pl/firmy/biura-nieruchomosci/czas-nieruchomosci-ID643210) | Kruszwica, Rynek 21 | 2013 | 81 | biuro spoza okolic Bydgoszczy, oferty z 53 miejscowości |
+| [TARA Nieruchomości](https://www.otodom.pl/pl/firmy/biura-nieruchomosci/biuro-posrednictwa-w-obrocie-nieruchomosciami-tara-maria-rogaczewska-ID10581016) (Biuro Pośrednictwa w Obrocie Nieruchomościami Tara Maria Rogaczewska) | Żnin, ul. Czarnieckiego 5 | 2025 | 20 | własna strona [nieruchomoscitara.pl](https://nieruchomoscitara.pl/oferty/) z 45 ofertami (25 działek, prawie wszystkie na Pałukach, poza obszarem tej analizy); pośrednik z państwową licencją nr 5308 (takie licencje wydawano do 2014 r.); według ogłoszeń członek stowarzyszenia pośredników SPONPiK w Bydgoszczy, Maria Rogaczewska jest na [liście członków](https://sponpk.kip.pl/czlonkowie/maria-rogaczewska/); działki w Smerzynie sprzedaje na wyłączność |
 | Biuro Nieruchomości Magdalena Grochowska | Bydgoszcz, ul. Sandomierska 38/2 | 2021 | 21 | w [katalogu biur Otodom](https://www.otodom.pl/bydgoszcz/firmy/biura-nieruchomosci/) oznaczone jako deweloper (oferty za 69–899 tys. zł); działki z WZ w Dobromierzu, Jakubowie i Kobylarni; w części ogłoszeń „kupujący nie płaci PCC” (sprzedaż z VAT) |
 
 Zanim podpiszesz cokolwiek z biurem:
@@ -663,9 +673,79 @@ a nawet najtańsze oferty przekraczają budżet o ok. 40 %. Strzelce Górne maj�
 możesz podnieść budżet, codziennie dojeżdżasz do centrum albo do Fordonu i zależy Ci na usługach na
 miejscu. Wybierz wtedy działkę w MPZP, z dala od linii WN, drogi wojewódzkiej i krawędzi skarpy.
 Smerzyn jest dobrym wyborem, jeśli pracujesz zdalnie lub rzadziej jeździsz do miasta, a chcesz ciszy,
-lasu i jeziora. Kupuj tam tylko działkę z ważną decyzją WZ i sprawdzoną kanalizacją oraz wodą gruntową.
+lasu i jeziora. Kupuj tam tylko działkę z ważną decyzją WZ albo pozwoleniem na budowę (jak dwie działki opisane niżej)
+oraz ze sprawdzoną kanalizacją i wodą gruntową.
 Jeśli chcesz zmieścić się w budżecie i mieć krótszy dojazd, obejrzyj Dziemionnę, Dobromierz
 i Januszkowo (26–27 min do centrum, ok. 95–100 zł/m²) oraz tańsze oferty w Olimpinie.
+
+### Twoje działki w Smerzynie (biuro TARA)
+
+*Stan na 13 grudnia 2026 r., według ogłoszeń na stronie biura i zdjęć z drona. Decyzji ani numerów
+działek nie widziałem. Twoje ogłoszenie z Otodom
+([ID4v0xC](https://www.otodom.pl/pl/oferta/dzialka-budowlana-w-smerzynie-ID4v0xC)) to najpewniej jedna
+z tych dwóch ofert; Otodom blokuje automatyczne sprawdzanie, więc dane pochodzą ze strony biura.*
+
+| | Działka 1 | Działka 2 |
+|---|---|---|
+| Ogłoszenie biura | [nr 5362](https://nieruchomoscitara.pl/oferta/dzialka-smerzyn-5362/) | [nr 5361](https://nieruchomoscitara.pl/oferta/dzialka-smerzyn-5361/) |
+| Powierzchnia | 1042 m² | 974 m² |
+| Cena | 100 000 zł | 98 000 zł |
+| Za m² | 96 zł, mieści się w budżecie | 101 zł, mieści się w budżecie |
+| Podstawa zabudowy | pozwolenie na budowę | pozwolenie na budowę |
+| Media według ogłoszenia | prąd (złącze na granicy działki) | prąd (złącze na granicy działki) |
+
+Obie razem: 2016 m² za 198 000 zł (98 zł/m²).
+
+Co już wiadomo:
+
+* **Pozwolenie na budowę.** Dla obu działek wydano decyzję zatwierdzającą projekt zagospodarowania
+  terenu i projekt architektoniczno-budowlany oraz pozwolenie na budowę domu jednorodzinnego
+  wolnostojącego z poddaszem użytkowym: 132,6 m² użytkowych, z garażem, ogrzewanie pompą ciepła
+  powietrze–woda 8,5 kW. W gminie Łabiszyn, która nie ma planu ogólnego i nie wydaje nowych WZ, to
+  najmocniejsza podstawa zakupu, lepsza niż sama decyzja WZ.
+* **Cena.** 96–101 zł/m², czyli mniej niż typowa cena w Smerzynie (ok. 105 zł/m²) i wyraźnie mniej niż
+  działka ok. 1040 m² z samą WZ, w lesie 500 m od jeziora, za 130 000 zł (125 zł/m², punkt 6.2).
+* **Położenie.** Według opisu ok. 1 km od Jeziora Smerzyńskiego, „na terenie, gdzie powstają domy”.
+  Na zdjęciach z drona działki leżą przy lesie, obok kilku nowych domów i drogi gruntowej. Dojazd
+  asfaltem, ostatni odcinek drogą gruntową. Pinezka na mapie biura stoi na południowym skraju wsi,
+  ok. 300 m od jeziora, więc jest raczej przybliżona.
+* **Cisza.** Od pinezki biura: droga ekspresowa ok. 10 km, linia WN ok. 4 km, najbliższa turbina
+  wiatrowa ok. 6,6 km, korytarz lotniska ok. 16 km. Według danych dla wsi w promieniu 1,5 km nie ma
+  chlewni. Przesunięcie o kilkaset metrów tego nie zmienia. Dojazd jak dla wsi: 36 min do centrum
+  i 28 min na lotnisko (poza szczytem).
+* **Biuro.** TARA sprzedaje obie działki na wyłączność, więc kupujesz przez biuro (punkt 6.3).
+
+Do sprawdzenia przed rezerwacją:
+
+1. **Data pozwolenia.** Pozwolenie wygasa, jeśli budowy nie rozpoczęto w ciągu 3 lat od dnia, w którym
+   decyzja stała się ostateczna (art. 37 Prawa budowlanego). Poproś o kopię decyzji z tą datą. Jeśli
+   termin jest blisko, ustal, kto i kiedy formalnie rozpocznie budowę (wpis w dzienniku budowy).
+2. **Przeniesienie pozwolenia.** Starosta przenosi pozwolenie na nowego inwestora za zgodą obecnego
+   (art. 40 Prawa budowlanego). Zapisz w umowie przedwstępnej, że sprzedający tę zgodę da.
+3. **Prawa do projektu.** Kupując działkę, nie dostajesz automatycznie praw autorskich do projektu.
+   Potrzebujesz zgody autora na budowę według projektu i na zmiany. Przed budową trzeba też zamówić
+   projekt techniczny (urząd go nie zatwierdza), zwykle u tego samego projektanta. Zapytaj o koszt.
+4. **Decyzja WZ.** W Smerzynie nie znalazłem MPZP, więc pozwolenie wydano najpewniej na podstawie
+   WZ. Poproś też o nią: jeśli zechcesz inny dom, nowy projekt musi się zmieścić w tej WZ, bo nowej
+   gmina teraz nie wyda.
+5. **Obie działki naraz.** Każda ma osobne pozwolenie na osobny dom. Jeśli chcesz jeden dom i duży
+   ogród, postaw dom na jednej działce zgodnie z jej pozwoleniem, a drugą zostaw na ogród. Dom
+   w innym miejscu albo na połączonych działkach wymaga nowego pozwolenia zgodnego z WZ.
+6. **Staw obok.** Na zdjęciach z drona w pobliżu działek widać staw w niecce, być może dawne
+   wyrobisko. Sprawdź, do kogo należy i jak blisko jest granicy. Zrób badanie gruntu: lustro wody
+   w stawie podpowiada, jak płytko może być woda gruntowa (ważne przy fundamentach, szambie
+   i oczyszczalni).
+7. **Woda i ścieki.** Ogłoszenie wymienia tylko prąd. Projekt zagospodarowania z pozwolenia pokazuje,
+   skąd będzie woda i dokąd ścieki: jeśli to szambo albo przydomowa oczyszczalnia, dolicz
+   5–25 tys. zł (punkt 5.9).
+8. **Dojazd.** Sprawdź, czy gruntowy odcinek to droga gminna, czy prywatna, i czy w cenie jest udział
+   w niej albo służebność.
+9. **Koszty zakupu.** Gdy sprzedaje osoba prywatna, dochodzi 2 % PCC (2 tys. zł za jedną działkę,
+   ok. 4 tys. zł za obie), notariusz i sąd (ok. 2 tys. zł za akt) oraz ewentualna prowizja biura.
+   Zanim podpiszesz protokół oględzin albo umowę z biurem, zapytaj, czy i ile płaci kupujący
+   (punkt 5.9).
+10. **Położenie działki.** Poproś o numery działek i sprawdź je na Geoportalu: granice, odległość od
+    stawu i lasu oraz mapy zagrożenia powodziowego (ISOK).
 
 ## Alternatywy warte obejrzenia
 
@@ -702,7 +782,8 @@ i Januszkowo (26–27 min do centrum, ok. 95–100 zł/m²) oraz tańsze oferty 
 ## Lista kontrolna dla konkretnej działki
 
 1. **Planowanie:** wypis i wyrys z MPZP albo ważna decyzja WZ (data, treść, możliwość przeniesienia)
-   lub pozwolenie na budowę. W gminie z planem ogólnym sprawdź też strefę i obszar uzupełnienia
+   lub pozwolenie na budowę (data, od której jest ostateczne, zgoda na przeniesienie, prawa do projektu).
+   W gminie z planem ogólnym sprawdź też strefę i obszar uzupełnienia
    zabudowy. Przejrzyj w BIP projekty planów i decyzje środowiskowe dla okolicy (fermy, kopalnie,
    farmy PV i wiatrowe, przemysł). W wypisie z ewidencji gruntów sprawdź klasę gruntu (czy trzeba
    go wyłączyć z produkcji rolnej).
@@ -836,6 +917,11 @@ python3 skrypty/03_ocena.py dane
 * Powiadomienia z wielu portali: [OnGeo: powiadomienia](https://www.blog.ongeo.pl/powiadomienia-o-nowych-ogloszeniach),
   [kb.pl: szukanie na kilku portalach naraz](https://kb.pl/prawo/kupno-sprzedaz-nieruchomosci/jak-szukac-mieszkania-na-kilku-portalach-naraz-i-nie-przegapic-ogloszen-_wp26/),
   [Antyweb: LZX](https://antyweb.pl/lzx-monitorowanie-ogloszen-na-olx-czy-aukcji-na-allegro)
+* Biuro TARA: [oferty na stronie biura](https://nieruchomoscitara.pl/oferty/), [działka 1042 m²](https://nieruchomoscitara.pl/oferta/dzialka-smerzyn-5362/),
+  [działka 974 m²](https://nieruchomoscitara.pl/oferta/dzialka-smerzyn-5361/), [ogłoszenie na Otodom (ID4v0xC)](https://www.otodom.pl/pl/oferta/dzialka-budowlana-w-smerzynie-ID4v0xC),
+  [profil na Otodom](https://www.otodom.pl/pl/firmy/biura-nieruchomosci/biuro-posrednictwa-w-obrocie-nieruchomosciami-tara-maria-rogaczewska-ID10581016),
+  [SPON Pomorza i Kujaw: członkowie](https://sponpk.kip.pl/czlonkowie/maria-rogaczewska/);
+  [Prawo budowlane (ISAP), art. 37 i 40](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19940890414)
 * Biura: profile na Otodom w tabeli w punkcie 6.3, [ING: laureaci „Lider Nieruchomości Otodom 2019”](https://www.ing.pl/_fileserver/item/rlasy3j)
 * Przetargi i licytacje: [KOWR OT Bydgoszcz](https://www.gov.pl/web/kowr/ot-bydgoszcz),
   [jakiwniosek.pl: licytacje komornicze w Bydgoszczy](https://jakiwniosek.pl/wnioski/prawo/licytacje-komornicze/bydgoszcz)

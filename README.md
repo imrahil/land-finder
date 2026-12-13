@@ -20,10 +20,12 @@ działa po jednorazowym włączeniu GitHub Pages, zob. [Strona www](#strona-www)
 * **Olimpin**, najlepsza miejscowość rankingu ogólnego (20 min do centrum, 12 min na lotnisko), jest
   na granicy budżetu: typowo ok. 130 zł/m², oferty od ok. 87 zł/m².
 * **Smerzyn mieści się w budżecie** (ok. 105 zł/m², 8. miejsce z 30 miejscowości w budżecie): cisza,
-  las i jezioro, ale 36 min do centrum poza szczytem. **Strzelce Górne** (ok. 175 zł/m²) przekraczają
+  las i jezioro, ale 36 min do centrum poza szczytem. Twoje ulubione działki w Smerzynie (biuro TARA,
+  1042 m² za 100 000 zł i 974 m² obok za 98 000 zł) mieszczą się w budżecie i mają pozwolenie na budowę
+  z projektem domu. **Strzelce Górne** (ok. 175 zł/m²) przekraczają
   budżet o ok. 75 %. Mają lepszy dojazd (28 min) i usługi na miejscu.
 * **Aktualne oferty** (13.12.2026), np. działka 958 m² z MPZP, kanalizacją i wodociągiem w Dziemionnie
-  za 91 tys. zł od właściciela (95 zł/m²): 42 wybrane ogłoszenia są w [`dane/oferty.csv`](dane/oferty.csv),
+  za 91 tys. zł od właściciela (95 zł/m²): 44 wybrane ogłoszenia są w [`dane/oferty.csv`](dane/oferty.csv),
   na stronie (sekcja „Oferty”)
   i w punkcie 6 raportu, razem z oceną biur i listą innych źródeł (portale, przetargi gmin i KOWR,
   licytacje). Otodom ma API tylko dla ogłoszeniodawców (wystawianie własnych ofert), więc cudzych

@@ -53,8 +53,12 @@ export const BUDGET_STYLES: Record<BudgetStatus, BudgetStyle> = {
   'ponad budżet': { badge: 'bg-rose-100 text-rose-800 ring-rose-600/30', stroke: '#ffffff', weight: 1 },
 }
 
-/** Badge classes for an offer's planning basis: a local plan is the safest, no basis at all the riskiest. */
+/** Badge classes for an offer's planning basis: a building permit or a local plan is the safest, no basis at all the riskiest. */
 export function planningBadge(planning: string): string {
+  if (planning === 'pozwolenie na budowę') {
+    return 'bg-emerald-200 text-emerald-900 ring-emerald-700/40'
+  }
+
   if (planning === 'MPZP') {
     return 'bg-emerald-100 text-emerald-800 ring-emerald-600/30'
   }
