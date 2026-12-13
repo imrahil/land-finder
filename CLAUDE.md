@@ -51,8 +51,12 @@ pod względem:
   sprzedający, data sprawdzenia; kolumny w `dane/README.md`). Nie pobieraj ogłoszeń z Otodom
   automatycznie: Real Estate API grupy OLX służy tylko do wystawiania własnych ogłoszeń, a regulamin
   zabrania wykorzystywania treści serwisu. Otodom blokuje też automatyczne sprawdzanie stron (403):
-  nie obchodź tego, tylko sprawdzaj przez wyszukiwarkę i inne portale (Adresowo, Domiporta),
-  a w kolumnie `zrodlo` zapisz, skąd wiesz. Przy ogłoszeniu biura sprawdzaj
+  nie obchodź tego. Ogłoszeń znanych tylko z wyników wyszukiwarki nie dopisuj, bo szybko się
+  dezaktualizują (13.12.2026 większość była już nieaktualna albo w archiwum). Ogłoszenie z Otodom
+  dopisz dopiero wtedy, gdy sprawdzisz je na innym portalu (Adresowo, Domiporta) albo na stronie biura,
+  i zapisz to w kolumnie `zrodlo`. Przy każdej aktualizacji sprawdzaj, czy ogłoszenia są jeszcze
+  aktywne (Adresowo: „Ogłoszenie usunięte” albo „wstrzymane”, Domiporta: archiwum), a nieaktywne
+  usuwaj. Przy ogłoszeniu biura sprawdzaj
   też biuro (siedziba, staż, umowa pośrednictwa, prowizja), jak w punkcie 6 raportu.
 * Konkretne działki sprawdzaj skryptem `skrypty/04_dzialka.py dane ilustracje <identyfikatory działek>`
   (granice, wysokość, odległości, GESUT, MPZP, mapy ISOK; wyniki w `dane/dzialki.csv`, ortofotomapy

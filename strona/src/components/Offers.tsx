@@ -33,10 +33,11 @@ export function Offers({ offers, favourites, budgetFilter, onBudgetFilterChange,
     <div>
       <BudgetFilterControl value={budgetFilter} onChange={onBudgetFilterChange} counts={counts} />
       <p className="mt-3 max-w-4xl text-sm text-slate-500">
-        Stan na {checked ? formatDate(checked) : '–'}. Ogłoszenia z Adresowo, Domiporty i stron biur sprawdziłem na stronie ogłoszenia,
-        a z Otodom tylko w wynikach wyszukiwarki (Otodom blokuje automatyczne sprawdzanie). Przed kontaktem otwórz
-        ogłoszenie. „Podstawa zabudowy” to MPZP, decyzja WZ, pozwolenie na budowę albo „brak” (ani planu, ani WZ)
-        według ogłoszenia, do potwierdzenia w gminie.
+        Stan na {checked ? formatDate(checked) : '–'}. Każde ogłoszenie sprawdziłem na stronie ogłoszenia (Adresowo,
+        Domiporta, strony biur). Otodom blokuje automatyczne sprawdzanie, więc jego ogłoszenia dopisuję tylko wtedy,
+        gdy znajdę je też na innym portalu albo na stronie biura. Przed kontaktem otwórz ogłoszenie. „Podstawa
+        zabudowy” to MPZP, decyzja WZ, pozwolenie na budowę albo „brak” (ani planu, ani WZ) według ogłoszenia,
+        do potwierdzenia w gminie.
       </p>
       <div className="mt-2 overflow-x-auto rounded-xl border border-slate-200 bg-white">
         <table data-testid="offers-table" className="min-w-full text-sm">

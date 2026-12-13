@@ -84,7 +84,7 @@ w `parametry.json`), więc w pliku są tylko dane z ogłoszenia.
 | `biuro`, `biuro_profil` | nazwa biura i link do jego profilu, jeśli są znane |
 | `portal`, `url` | gdzie jest ogłoszenie |
 | `uwagi` | ważne szczegóły z ogłoszenia i rzeczy do sprawdzenia |
-| `zrodlo` | `portal` (sprawdzone na stronie ogłoszenia: na portalu albo na stronie biura) albo `wyszukiwarka` (znane tylko z wyników wyszukiwania, np. z Otodom, który blokuje automatyczne sprawdzanie) |
+| `zrodlo` | `portal` (sprawdzone na stronie ogłoszenia: na portalu albo na stronie biura) albo `wyszukiwarka` (znane tylko z wyników wyszukiwania, np. z Otodom, który blokuje automatyczne sprawdzanie; od 13.12.2026 takich ogłoszeń nie dopisuję, bo szybko się dezaktualizują) |
 
 ## Licencje i atrybucja
 

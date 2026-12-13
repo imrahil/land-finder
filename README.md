@@ -26,7 +26,7 @@ działa po jednorazowym włączeniu GitHub Pages, zob. [Strona www](#strona-www)
   przed zakupem zbadaj wodę gruntową. **Strzelce Górne** (ok. 175 zł/m²) przekraczają
   budżet o ok. 75 %. Mają lepszy dojazd (28 min) i usługi na miejscu.
 * **Aktualne oferty** (13.12.2026), np. działka 958 m² z MPZP, kanalizacją i wodociągiem w Dziemionnie
-  za 91 tys. zł od właściciela (95 zł/m²): 44 wybrane ogłoszenia są w [`dane/oferty.csv`](dane/oferty.csv),
+  za 91 tys. zł od właściciela (95 zł/m²): 33 sprawdzone ogłoszenia są w [`dane/oferty.csv`](dane/oferty.csv),
   na stronie (sekcja „Oferty”)
   i w punkcie 6 raportu, razem z oceną biur i listą innych źródeł (portale, przetargi gmin i KOWR,
   licytacje). Otodom ma API tylko dla ogłoszeniodawców (wystawianie własnych ofert), więc cudzych
