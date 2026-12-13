@@ -22,6 +22,16 @@ export function formatMinutes(n: number | null): string {
   return n == null ? '–' : `${formatNumber(n)}${NBSP}min`
 }
 
+/** "75 000 zł" */
+export function formatZloty(n: number): string {
+  return `${formatNumber(n)}${NBSP}zł`
+}
+
+/** "2026-12-13" -> "13 grudnia 2026" (midday, so no time zone moves the day). */
+export function formatDate(isoDate: string): string {
+  return new Date(`${isoDate}T12:00:00`).toLocaleDateString('pl-PL', { day: 'numeric', month: 'long', year: 'numeric' })
+}
+
 export function formatBytes(n: number): string {
   if (n < 1024) {
     return `${n}${NBSP}B`

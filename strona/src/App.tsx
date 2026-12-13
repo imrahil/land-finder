@@ -3,6 +3,7 @@ import { DataFiles } from './components/DataFiles'
 import { Footer } from './components/Footer'
 import { Header, Nav } from './components/Header'
 import { MapLegend, MapView } from './components/MapView'
+import { Offers } from './components/Offers'
 import { RankingTable } from './components/RankingTable'
 import { Report } from './components/Report'
 import { Summary } from './components/Summary'
@@ -90,6 +91,19 @@ export function App() {
                 counts={counts}
                 selectedKey={selection?.key ?? null}
                 onSelect={selectFromList}
+              />
+            </Section>
+            <Section
+              id="oferty"
+              title="Oferty"
+              description="Wybrane ogłoszenia działek w miejscowościach z czołówki rankingu i w okolicy Twoich faworytów. Cena za m² liczona z ceny i powierzchni z ogłoszenia. Kliknij miejscowość, żeby zobaczyć ją na mapie."
+            >
+              <Offers
+                offers={data.offers}
+                favourites={data.params.ulubione}
+                budgetFilter={budgetFilter}
+                onBudgetFilterChange={setBudgetFilter}
+                onSelectPlace={selectFromList}
               />
             </Section>
             <Section id="raport" title="Raport">

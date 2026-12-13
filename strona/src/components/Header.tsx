@@ -36,6 +36,7 @@ const LINKS = [
   ['podsumowanie', 'Podsumowanie'],
   ['mapa', 'Mapa'],
   ['ranking', 'Ranking'],
+  ['oferty', 'Oferty'],
   ['raport', 'Raport'],
   ['dane', 'Dane'],
 ] as const

@@ -52,3 +52,16 @@ export const BUDGET_STYLES: Record<BudgetStatus, BudgetStyle> = {
   'na granicy': { badge: 'bg-amber-100 text-amber-900 ring-amber-600/30', stroke: '#92400e', weight: 2.5, dash: '4 3' },
   'ponad budżet': { badge: 'bg-rose-100 text-rose-800 ring-rose-600/30', stroke: '#ffffff', weight: 1 },
 }
+
+/** Badge classes for an offer's planning basis: a local plan is the safest, an unknown basis the riskiest. */
+export function planningBadge(planning: string): string {
+  if (planning === 'MPZP') {
+    return 'bg-emerald-100 text-emerald-800 ring-emerald-600/30'
+  }
+
+  if (planning === 'WZ') {
+    return 'bg-sky-100 text-sky-800 ring-sky-600/30'
+  }
+
+  return 'bg-slate-100 text-slate-600 ring-slate-400/30'
+}

@@ -7,6 +7,8 @@ Statyczna strona z wynikami analizy:
 - **mapa** (Leaflet i OpenStreetMap): miejscowości w kolorach oceny, z obwódką pokazującą cenę wobec
   budżetu, oraz warstwy: drogi ekspresowe (także w budowie), linie WN, wiatraki i korytarze lotniska,
 - **ranking** z filtrem budżetu, wyborem gminy, wyszukiwaniem i sortowaniem po każdej kolumnie,
+- **oferty**: wybrane ogłoszenia z `dane/oferty.csv` z ceną za m², oceną wobec budżetu, podstawą
+  zabudowy, biurem i linkiem do ogłoszenia,
 - **cały raport** ze spisem treści,
 - **pliki danych** do pobrania.
 
@@ -21,7 +23,7 @@ Strona nie ma własnej kopii danych. Przed `npm run dev`, `npm run build` i `npm
 | Skąd | Dokąd | Do czego |
 |---|---|---|
 | `RAPORT.md` | `public/RAPORT.md` | raport i „W skrócie” w podsumowaniu |
-| `dane/*.csv`, `*.geojson`, `*.json`, `README.md` | `public/dane/` | ranking, mapa, budżet i pliki do pobrania |
+| `dane/*.csv`, `*.geojson`, `*.json`, `README.md` | `public/dane/` | ranking, oferty, mapa, budżet i pliki do pobrania |
 
 Skrypt zapisuje też `public/dane/pliki.json`, czyli listę plików do pobrania. Skopiowane pliki nie
 trafiają do gita (`.gitignore`). Jeśli brakuje `RAPORT.md` albo plików, z których strona korzysta
@@ -51,9 +53,11 @@ npm run e2e        # Playwright na buildzie produkcyjnym (raz wcześniej: npx pl
 
 - `src/hooks/useSiteData.ts` wczytuje raport i dane.
 - `src/lib/` to logika z testami: CSV (`csv.ts`), miejscowości, filtry i sortowanie (`places.ts`),
+  oferty z ceną za m² i budżetem (`offers.ts`),
   raport z Markdownu z identyfikatorami nagłówków i spisem treści (`report.ts`), formaty liczb
   (`format.ts`), kolory ocen (`colors.ts`, te same progi co mapa GeoJSON na GitHubie) i dymki mapy
   (`popup.ts`).
-- `src/components/` to sekcje strony: `Summary`, `MapView`, `RankingTable`, `Report` i `DataFiles`.
+- `src/components/` to sekcje strony: `Summary`, `MapView`, `RankingTable`, `Offers`, `Report`
+  i `DataFiles`.
 - Strona ma znacznik `noindex`, bo to osobista analiza z budżetem: wyszukiwarki nie powinny jej
   indeksować. To jednak nie ukrywa strony przed kimś, kto zna adres.

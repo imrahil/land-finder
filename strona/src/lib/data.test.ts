@@ -1,8 +1,10 @@
 import { describe, expect, it } from 'vitest'
+import offersCsv from '../../../dane/oferty.csv?raw'
 import parametersJson from '../../../dane/parametry.json?raw'
 import rankingCsv from '../../../dane/ranking.csv?raw'
 import reportMarkdown from '../../../RAPORT.md?raw'
 import { parseCsvRecords } from './csv'
+import { parseOffers } from './offers'
 import { toPlace } from './places'
 import { extractSection, renderMarkdown } from './report'
 import type { Params } from '../types'
@@ -46,6 +48,33 @@ describe('dane/ranking.csv', () => {
     for (const name of params.ulubione) {
       expect(places.some((place) => place.name === name), name).toBe(true)
     }
+  })
+})
+
+describe('dane/oferty.csv', () => {
+  const offers = parseOffers(offersCsv, params, places)
+
+  it('parses every offer and finds its village in the ranking', () => {
+    expect(offers.length).toBeGreaterThan(0)
+
+    for (const offer of offers) {
+      expect(offer.place, `${offer.village} (${offer.gmina})`).not.toBeNull()
+    }
+  })
+
+  it('has a check date, a planning basis from the fixed list and links that open', () => {
+    for (const offer of offers) {
+      expect(offer.checked, offer.url).toMatch(/^\d{4}-\d{2}-\d{2}$/)
+      expect(['MPZP', 'WZ', 'brak informacji'], offer.url).toContain(offer.planning)
+      expect(['biuro', 'właściciel', 'nie ustalono'], offer.url).toContain(offer.seller)
+      expect(offer.url).toMatch(/^https:\/\//)
+
+      if (offer.agencyUrl) {
+        expect(offer.agencyUrl).toMatch(/^https:\/\//)
+      }
+    }
+
+    expect(new Set(offers.map((offer) => offer.url)).size).toBe(offers.length)
   })
 })
 

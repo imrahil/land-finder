@@ -67,13 +67,14 @@ export function toPlace(row: Record<string, string>): Place {
   }
 }
 
-export function matchesBudget(place: Place, filter: BudgetFilter): boolean {
+/** For places (typical price) and offers (asking price) alike. */
+export function matchesBudget(item: { budget: BudgetStatus }, filter: BudgetFilter): boolean {
   if (filter === 'fits') {
-    return place.budget === 'mieści się'
+    return item.budget === 'mieści się'
   }
 
   if (filter === 'upToBorderline') {
-    return place.budget !== 'ponad budżet'
+    return item.budget !== 'ponad budżet'
   }
 
   return true
