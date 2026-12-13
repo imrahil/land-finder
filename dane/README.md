@@ -11,6 +11,7 @@ Stan na grudzień 2026. Opis metody i wnioski są w [`../RAPORT.md`](../RAPORT.m
 | [`ceny_gminy.csv`](ceny_gminy.csv) | Ceny działek budowlanych w gminach (oferty i transakcje), ze źródłami | zebrane ręcznie |
 | [`ceny_miejscowosci.csv`](ceny_miejscowosci.csv) | Ceny dla 30 miejscowości (oferty i transakcje), ze źródłami; dla części tanich wsi tylko 1–3 oferty | zebrane ręcznie |
 | [`plany_ogolne.csv`](plany_ogolne.csv) | Status planów ogólnych gmin (ważny dla warunków zabudowy) | zebrane ręcznie |
+| [`oferty.csv`](oferty.csv) | Wybrane ręcznie ogłoszenia działek z linkami i datą sprawdzenia (czyta je strona www) | zebrane ręcznie |
 | [`parametry.json`](parametry.json) | Budżet, progi „mieści się / na granicy”, wagi i faworyci użyte w ocenie (czyta je strona www) | `skrypty/03_ocena.py` |
 
 Kolory na mapie `miejscowosci.geojson`: ciemnozielony ≥ 82 pkt, jasnozielony 78–81, żółty 74–77,
@@ -65,6 +66,23 @@ nie wchodzi do oceny łącznej. `uwagi` to ręczne notatki z researchu (np. plan
 „na granicy” (111–130 zł/m²) albo „ponad budżet”. `cena_vs_budzet_proc` to różnica w procentach,
 a `miejsce_w_budzecie` to miejsce wśród miejscowości, które mieszczą się w budżecie (według oceny łącznej).
 Budżet i progi ustawia się w `skrypty/03_ocena.py` (`BUDZET_ZL_M2`, `MIESCI_SIE_DO`, `NA_GRANICY_DO`).
+
+## Kolumny `oferty.csv`
+
+Jeden wiersz to jedno ogłoszenie. Cenę za m² i ocenę wobec budżetu liczy strona www (te same progi co
+w `parametry.json`), więc w pliku są tylko dane z ogłoszenia.
+
+| Kolumna | Znaczenie |
+|---|---|
+| `sprawdzono` | data sprawdzenia ogłoszenia (RRRR-MM-DD) |
+| `gmina`, `miejscowosc` | jak w `ranking.csv` (strona łączy ofertę z miejscowością) |
+| `powierzchnia_m2`, `cena_zl` | z ogłoszenia; przy „ok.” w uwagach powierzchnia jest wyliczona z ceny i ceny za m² |
+| `podstawa_zabudowy` | `MPZP`, `WZ` albo `brak informacji`, według ogłoszenia (do potwierdzenia w gminie) |
+| `media` | uzbrojenie według ogłoszenia |
+| `sprzedajacy` | `biuro`, `właściciel` albo `nie ustalono` |
+| `biuro`, `biuro_profil` | nazwa biura i link do jego profilu, jeśli są znane |
+| `portal`, `url` | gdzie jest ogłoszenie |
+| `uwagi` | ważne szczegóły z ogłoszenia i rzeczy do sprawdzenia |
 
 ## Licencje i atrybucja
 

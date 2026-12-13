@@ -7,6 +7,7 @@ const DESCRIPTIONS: Record<string, string> = {
   'ceny_miejscowosci.csv': 'Ceny działek w miejscowościach, ze źródłami',
   'ceny_gminy.csv': 'Ceny działek w gminach, ze źródłami',
   'plany_ogolne.csv': 'Statusy planów ogólnych gmin',
+  'oferty.csv': 'Wybrane ogłoszenia działek, z datą sprawdzenia i linkami',
   'miejscowosci.geojson': 'Miejscowości z oceną (GeoJSON, np. do QGIS)',
   'warstwy.geojson': 'Drogi ekspresowe, linie WN, wiatraki i korytarze lotniska (GeoJSON)',
   'parametry.json': 'Budżet, progi i wagi użyte w ocenie',

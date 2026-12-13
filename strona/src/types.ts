@@ -69,6 +69,36 @@ export interface SiteData {
   layers: FeatureCollection
   report: string
   files: DataFile[]
+  offers: Offer[]
+}
+
+/** One row of dane/oferty.csv: a listing picked by hand, priced against the budget. */
+export interface Offer {
+  /** When the listing was checked (YYYY-MM-DD). */
+  checked: string
+  gmina: string
+  village: string
+  /** m² */
+  area: number
+  /** zł */
+  price: number
+  /** zł/m², rounded: the budget label follows the shown number. */
+  pricePerM2: number
+  budget: BudgetStatus
+  budgetDiffPct: number
+  /** `MPZP`, `WZ` or `brak informacji`, as the listing states it. */
+  planning: string
+  utilities: string
+  /** `biuro`, `właściciel` or `nie ustalono`. */
+  seller: string
+  agency: string
+  /** The agency's profile page, if known. */
+  agencyUrl: string
+  portal: string
+  url: string
+  notes: string
+  /** The village in the ranking (null if the names don't match). */
+  place: Place | null
 }
 
 /** A heading of the report, for its table of contents. */

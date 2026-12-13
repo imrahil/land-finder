@@ -45,6 +45,12 @@ przed zakupem.*
    Nowe Smolno) oraz studni w zasięgu skażenia po Zachemie (Łęgnowo, Otorowo, Plątnowo).
    Osielsko i Niemcz są świetne pod każdym względem poza ceną: ok. 280–320 zł/m², czyli ok. 3 razy
    więcej niż budżet.
+7. **Aktualne oferty (13.12.2026):** w budżecie są m.in. działka 843 m² z MPZP, wodą, prądem
+   i kanalizacją w Dziemionnie za 75 tys. zł (89 zł/m², w ogłoszeniu dopisek „Rezerwacja”), trzy
+   działki 830–1329 m² w Januszkowie za 83–120 tys. zł (90–100 zł/m²) i działka 832 m² z WZ
+   w Dąbrowie Wielkiej za 58 tys. zł (70 zł/m²). Otodomu nie da się legalnie podpiąć automatycznie
+   (nie ma publicznego API), więc wybrane oferty są w `dane/oferty.csv` i na stronie www, a nowe
+   najlepiej łapać powiadomieniami z portali (punkt 6).
 
 ## Jak to policzyłem
 
@@ -467,12 +473,119 @@ Przy ograniczonym budżecie łatwo przeoczyć koszty, które dochodzą do ceny z
   Powyżej tego limitu mogą obowiązywać opłaty.
 * **Geodeta i badanie gruntu.** Mapa do celów projektowych, wznowienie granic i badanie geotechniczne
   to razem zwykle kilka tysięcy złotych.
+* **Prowizja pośrednika.** Przy zakupie przez biuro prowizja wynosi zwykle 2–5 % ceny łącznie, a gdy
+  płacą obie strony, często po 1,5–2 %, do tego 23 % VAT. Przy działce za 100 tys. zł i stawce 2 % to
+  ok. 2,5 tys. zł. Stawka i to, kto ją płaci, muszą być w pisemnej umowie pośrednictwa (punkt 6.3).
+  W 2026 r. rząd przygotował projekt zakazu pobierania prowizji od obu stron; nie ustaliłem, czy już
+  obowiązuje.
 
 Przykład: działka 1000 m² za 100 tys. zł od osoby prywatnej, bez kanalizacji w drodze. Dochodzi
 2 tys. zł PCC, ok. 2 tys. zł za notariusza i sąd, 5–25 tys. zł za szambo lub oczyszczalnię i kilka
 tysięcy złotych za geodetę i badanie gruntu. Razem ok. 110–135 tys. zł, czyli ok. 110–135 zł/m².
 Działka za 110 zł/m² z kanalizacją w drodze może więc w sumie kosztować tyle samo co „goła” działka
 za 90 zł/m² albo mniej, zwłaszcza że szambo trzeba potem regularnie opróżniać.
+
+## 6. Ogłoszenia: co jest teraz w ofercie i gdzie szukać
+
+*Stan na 13 grudnia 2026 r. Oferty znalazłem przez wyszukiwarkę (samych portali nie mogłem otworzyć
+z mojego środowiska), więc mogły się zmienić albo zniknąć. Pełna lista jest w
+[`dane/oferty.csv`](dane/oferty.csv), a na stronie www w sekcji „Oferty”.*
+
+### 6.1. Czy da się podpiąć Otodom?
+
+* **Nie ma publicznego API do pobierania ogłoszeń.** Otodom ma API i import XML dla biur i ich
+  programów CRM, ale służą one do wystawiania ofert, a dostęp daje dział partnerski
+  ([partner.otodom.pl](https://partner.otodom.pl)).
+* **Regulamin chroni treści ogłoszeń.** Regulamin dla biur zabrania wykorzystywania treści bez
+  pisemnej zgody uprawnionych. Istnieją nieoficjalne „scrapery” (np. gotowe skrypty na Apify), ale
+  omijają regulamin i często się psują, więc ich nie podpinałem.
+* **Co działa legalnie i za darmo:** zapisane wyszukiwanie z powiadomieniami e-mail i w aplikacji
+  (po zalogowaniu; można ustawić, jak często mają przychodzić). Ustaw je dla gmin Nowa Wieś Wielka,
+  Łabiszyn i Dąbrowa Chełmińska, typ „działka”, z górną granicą ceny i minimalną powierzchnią.
+  To samo zrób na innych portalach (punkt 6.4).
+* **W tym repozytorium** ciekawe ogłoszenia dopisuję ręcznie do `dane/oferty.csv`: link, cenę,
+  powierzchnię, podstawę zabudowy, sprzedającego i datę sprawdzenia. Strona sama liczy cenę za m²,
+  porównuje ją z budżetem i pokazuje miejsce wsi w rankingu.
+
+### 6.2. Ciekawe oferty w budżecie
+
+| Miejscowość (miejsce w rankingu) | Działka | Cena | Za m² | Podstawa zabudowy | Sprzedający | Ogłoszenie |
+|---|---:|---:|---:|---|---|---|
+| Dziemionna (2.) | 843 m² | 75 000 zł | 89 zł | MPZP; woda, prąd, kanalizacja | Nieruchomości Apartament | [otodom](https://otodom.pl/pl/oferta/dziemionna-843m2-dzialka-z-planem-mpzp-ID4tGZR) |
+| Dziemionna (2.) | 1440 m² | 130 000 zł | 90 zł | WZ | nie ustaliłem | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-dziemionna-1440m2/155832768) |
+| Dobromierz (3.) | 958 m² | 91 010 zł | 95 zł | brak informacji | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-nowa-wies-wielka-dobromierz-ul-solna-b1h3x2) |
+| Dobromierz (3.) | ok. 1750 m² | 136 000 zł | 78 zł | brak informacji | nie ustaliłem | [otodom](https://www.otodom.pl/pl/oferta/duza-dzialka-dobromierz-ID4tzwR) |
+| Dąbrowa Wielka (4.) | 832 m² | 58 240 zł | 70 zł | WZ; prąd i woda w drodze | ALDEA | [otodom](https://www.otodom.pl/pl/oferta/cisza-i-las-dzialki-z-mediami-blisko-bydgoszczy-ID4A5W9) |
+| Januszkowo (5.) | 830 m² | 83 000 zł | 100 zł | WZ | Atlantis Nieruchomości | [adresowo](https://adresowo.pl/o/dzialka-budowlana-nowa-wies-wielka-januszkowo-830-m2-v7y0x4) |
+| Januszkowo (5.) | 1050 m² | 99 750 zł | 95 zł | brak informacji | Ostoja Nieruchomości | [otodom](https://www.otodom.pl/pl/oferta/dzialka-budowlana-ID4vamD) |
+| Januszkowo (5.) | 1329 m² | 120 000 zł | 90 zł | brak informacji | LIBERA Nieruchomości | [otodom](https://www.otodom.pl/pl/oferta/tylko-u-nas-dzialka-bydowlana-januszkowo-ID4zi2J) |
+| Leszyce (9.) | 1726 m² | 110 000 zł | 64 zł | WZ | nie ustaliłem | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-leszyce-1726m2/156263970) |
+| **Smerzyn (14.)** | ok. 3000 m² | 255 000 zł | 85 zł | brak informacji; linia brzegowa jeziora | Czas Nieruchomości | [otodom](https://www.otodom.pl/pl/oferta/dzialka-budowlana-z-linia-brzegowa-bez-100m-ID4wT17.html) |
+| **Smerzyn (14.)** | ok. 1040 m² | 130 000 zł | 125 zł, na granicy | WZ; w lesie, 500 m od jeziora | nie ustaliłem | [otodom](https://www.otodom.pl/pl/oferta/dzialka-bud-w-lesie-jezioro-plaza-stawy-ID4x3Og) |
+
+W `dane/oferty.csv` są jeszcze oferty z Ojrzanowa, Klotyldowa, Nowego Dworu, Kobylarni, wsi Nowa
+Wieś Wielka i Olimpina (ok. 3000 m² po 100 zł/m²) oraz duża działka przy lesie w Dobromierzu
+(ok. 6070 m² za 121 tys. zł, z WZ). W miejscowości Strzelce Górne nie znalazłem ofert w budżecie
+(najtańsze ok. 138 zł/m²).
+
+* **Najciekawsza jest działka w Dziemionnie (843 m²):** jedyna z MPZP i pełnymi mediami, poniżej
+  budżetu. W ogłoszeniu jest dopisek „Rezerwacja”, więc zapytaj, czy jest jeszcze wolna, i poproś
+  o wypis z planu.
+* **Dąbrowa Wielka:** biuro ALDEA sprzedaje 16 działek pod lasem z WZ (693–832 m², ok. 70 zł/m²).
+  Sprawdź odległość od linii wysokiego napięcia: w tej wsi 15 % adresów jest bliżej niż 100 m od linii.
+* **Oferty bez informacji o podstawie zabudowy:** zanim pojedziesz, poproś o wypis z MPZP albo kopię
+  decyzji WZ. W gminie Nowa Wieś Wielka nowe WZ są możliwe już tylko w obszarze uzupełnienia
+  zabudowy z planu ogólnego, a w gminie Łabiszyn wcale (punkt 5.1).
+* **Działka z linią brzegową w Smerzynie:** w obszarach chronionego krajobrazu uchwała często zakazuje
+  budowy w pasie 100 m od brzegu jeziora. Zapytaj biuro, co znaczy „bez 100 m” w tytule ogłoszenia,
+  i sprawdź uchwałę dla tego terenu oraz WZ.
+
+### 6.3. Kto wystawia te ogłoszenia
+
+Żadne z tych biur nie ma własnej strony www, którą znalazłbym w wyszukiwarce: wszystkie sprzedają
+przez portale. Dane poniżej pochodzą z ich profili na Otodom i Sonarhome oraz z ogłoszeń.
+
+| Biuro | Siedziba | Na Otodom od | Ofert w profilu | Co ustaliłem |
+|---|---|---|---:|---|
+| [Nieruchomości Apartament](https://www.otodom.pl/pl/firmy/biura-nieruchomosci/nieruchomosci-apartament-ID311311) | Bydgoszcz, ul. Marii Konopnickiej 60 (w części ogłoszeń ul. Poznańska 27/1) | 2011 | 237 | duże, długo działające biuro; ma też oddział w Chojnicach |
+| LIBERA Nieruchomości | Bydgoszcz, ul. Jana Ostroroga 13 | b.d. | b.d. | odpowiedzialna pośredniczka ma licencję zawodową nr 20122 (licencje wydawano do 2014 r.) i nagrodę „Lider Nieruchomości Otodom 2019”; biuro pomaga też w kredycie |
+| [Ostoja Nieruchomości](https://www.otodom.pl/pl/firmy/biura-nieruchomosci/ostoja-nieruchomosci-ID10333132) | Bydgoszcz, ul. Słowiańska 1 | 2024 | 40 | młode biuro, większość ofert w Osielsku, Niemczu i Fordonie |
+| [Atlantis Nieruchomości](https://www.otodom.pl/pl/firmy/biura-nieruchomosci/atlantis-nieruchomosci-ID10651005) | Bydgoszcz, ul. Seminaryjna 10/11 | 2025 | 65 | bardzo krótko na Otodom; profil także na [Sonarhome](https://sonarhome.pl/agencja-nieruchomosci/atlantis-nieruchomosci-CPa8Tp8h) |
+| [ALDEA](https://www.otodom.pl/pl/firmy/biura-nieruchomosci/aldea-ID8131365) | Bydgoszcz, ul. Kijowska 44 | 2021 | 43 | dużo działek w gminie Nowa Wieś Wielka (Olimpin, Dąbrowa Wielka) i na Pałukach; profil także na [Sonarhome](https://sonarhome.pl/agencja-nieruchomosci/aldea-q2BmBwm3) |
+| [Czas Nieruchomości](https://www.otodom.pl/pl/firmy/biura-nieruchomosci/czas-nieruchomosci-ID643210) | Kruszwica, Rynek 21 | 2013 | 81 | biuro spoza okolic Bydgoszczy, oferty z 53 miejscowości |
+
+Zanim podpiszesz cokolwiek z biurem:
+
+* **Umowa pośrednictwa na piśmie.** Bez formy pisemnej lub elektronicznej jest nieważna (art. 180
+  ust. 3 ustawy o gospodarce nieruchomościami). Sprawdź w niej stawkę prowizji, kto ją płaci i za co.
+* **Ubezpieczenie OC.** Pośrednik musi je mieć (art. 181 tej ustawy). Poproś o kopię polisy.
+* **Firma w rejestrze.** Numer NIP z umowy sprawdź w CEIDG albo KRS, a opinie w Mapach Google.
+* **Zanim zapłacisz:** numer księgi wieczystej sprawdź w
+  [Elektronicznych Księgach Wieczystych](https://ekw.ms.gov.pl). Rezerwacji ani zaliczki nie wpłacaj
+  bez pisemnej umowy.
+* **Ta sama działka w kilku ogłoszeniach:** porównaj ceny na różnych portalach. Ta sama działka bywa
+  wystawiona przez właściciela i przez biuro po różnej cenie.
+
+### 6.4. Gdzie jeszcze szukać
+
+* **Inne portale:** [OLX](https://www.olx.pl), [Adresowo](https://adresowo.pl) (dużo ofert „bez
+  pośredników”), [Domiporta](https://www.domiporta.pl), [Gratka](https://gratka.pl),
+  [Morizon](https://www.morizon.pl), [Nieruchomości-online](https://www.nieruchomosci-online.pl),
+  [Sprzedajemy](https://sprzedajemy.pl) i [OnGeo](https://www.ongeo.pl) (działki; do 10 powiadomień,
+  wysyłanych raz dziennie). Każdy ma własne powiadomienia. [Tabelaofert.pl](https://tabelaofert.pl)
+  zbiera ogłoszenia z kilku źródeł. Narzędzie LZX monitoruje zapisane wyszukiwania na różnych
+  portalach, ale nie sprawdzałem, czy obsługuje portale z działkami.
+* **Przetargi gmin:** gminy publikują w BIP wykazy nieruchomości do sprzedaży i ogłoszenia
+  o przetargach. Zaletą jest jasny stan prawny i brak prowizji, wadą wadium i licytacja. W 2026 r.
+  nie znalazłem przetargu na działkę budowlaną w gminach Nowa Wieś Wielka, Łabiszyn ani Dąbrowa
+  Chełmińska, więc warto co jakiś czas zaglądać do ich BIP.
+* **KOWR (grunty Skarbu Państwa):** [Oddział Terenowy w Bydgoszczy](https://www.gov.pl/web/kowr/ot-bydgoszcz)
+  publikuje co miesiąc harmonogram przetargów. Bywają w nim działki przeznaczone pod zabudowę, np.
+  działka 43/8 (0,2073 ha) w Nowej Wsi Wielkiej (przetarg 6.03.2025) albo działka 39/9 (0,38 ha)
+  w Hucie w gminie Koronowo za 90 000 zł (przetarg 8.05.2026).
+* **Licytacje komornicze:** [licytacje.komornik.pl](https://licytacje.komornik.pl). Cena wywołania
+  to 3/4 wartości z operatu na pierwszej licytacji i 2/3 na drugiej. Trzeba wpłacić rękojmię
+  (1/10 wartości) i liczyć się z tym, że nieruchomości nie da się dokładnie obejrzeć.
 
 ## Strzelce Górne kontra Smerzyn
 
@@ -564,6 +677,8 @@ i Januszkowo (26–27 min do centrum, ok. 95–100 zł/m²) oraz tańsze oferty 
    koszt (PCC lub VAT, notariusz, przyłącza, szambo lub oczyszczalnia) porównaj z budżetem. W umowie
    przedwstępnej zapisz warunki (np. pozytywne badanie gruntu, ważność WZ).
 9. **Sąsiedztwo rolne:** opryski, obornik, maszyny na drodze, dzierżawy pod fotowoltaikę.
+10. **Pośrednik:** pisemna umowa pośrednictwa (stawka prowizji i kto ją płaci), polisa OC, firma
+    w CEIDG albo KRS (punkt 6.3).
 
 ## Ograniczenia analizy
 
@@ -660,6 +775,21 @@ python3 skrypty/03_ocena.py dane
   [cenauslug.pl: ile kosztuje szambo](https://cenauslug.pl/poradniki/ile-kosztuje-szambo-cennik-betonowych-plastikowych-i-koszt-montazu),
   [cenauslug.pl: szambo czy oczyszczalnia](https://cenauslug.pl/poradniki/szambo-czy-przydomowa-oczyszczalnia-sciekow-porownanie-kosztow-wad-i-zalet),
   [kb.pl: cennik przydomowych oczyszczalni](https://kb.pl/porady/przydomowa-oczyszczalnia-sciekow-koszty-zastosowanie-porady/)
+* Prowizja pośrednika: [OnGeo: ile wynosi prowizja biura](https://blog.ongeo.pl/ile-naprawde-wynosi-prowizja-biura-nieruchomosci),
+  [Prawo.pl: projekt prowizji od jednej strony](https://www.prawo.pl/biznes/prowizje-zaplaci-tylko-jedna-strona-transakcji,1559805.html)
+
+**Ogłoszenia, biura i przetargi**
+* Otodom: [partner.otodom.pl (API i XML dla biur)](https://partner.otodom.pl),
+  [regulamin dla biur](https://www.otodom.pl/regulamin/biura-nieruchomosci/), [regulamin](https://www.otodom.pl/regulamin),
+  [konto: powiadomienia e-mail o nowych ofertach](https://www.otodom.pl/konto/korzysci/),
+  [przykładowy nieoficjalny scraper (Apify)](https://apify.com/redomic/otodom-scraper)
+* Powiadomienia z wielu portali: [OnGeo: powiadomienia](https://www.blog.ongeo.pl/powiadomienia-o-nowych-ogloszeniach),
+  [kb.pl: szukanie na kilku portalach naraz](https://kb.pl/prawo/kupno-sprzedaz-nieruchomosci/jak-szukac-mieszkania-na-kilku-portalach-naraz-i-nie-przegapic-ogloszen-_wp26/),
+  [Antyweb: LZX](https://antyweb.pl/lzx-monitorowanie-ogloszen-na-olx-czy-aukcji-na-allegro)
+* Biura: profile na Otodom w tabeli w punkcie 6.3, [ING: laureaci „Lider Nieruchomości Otodom 2019”](https://www.ing.pl/_fileserver/item/rlasy3j)
+* Przetargi i licytacje: [KOWR OT Bydgoszcz](https://www.gov.pl/web/kowr/ot-bydgoszcz),
+  [jakiwniosek.pl: licytacje komornicze w Bydgoszczy](https://jakiwniosek.pl/wnioski/prawo/licytacje-komornicze/bydgoszcz)
+* Zabudowa przy jeziorach: [Rzeczpospolita: działki nad jeziorem z ograniczeniem](https://www.rp.pl/nieruchomosci/art37269941-dzialki-na-jeziorem-z-ograniczeniem)
 
 **Planowanie przestrzenne**
 * [Gruntownie: termin planów ogólnych przesunięty na 31.08.2026](https://gruntownie.eu/blog/plan-ogolny-termin-31-sierpnia-2026-ustawa-podpisana),

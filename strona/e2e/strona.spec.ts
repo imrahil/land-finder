@@ -60,3 +60,18 @@ test('pliki danych można pobrać', async ({ page, request }) => {
   expect(response.ok()).toBe(true)
   expect(await response.text()).toContain('miejsce_w_rankingu')
 })
+
+test('oferty pokazują cenę za m² i filtr budżetu działa także na nie', async ({ page }) => {
+  const offers = page.getByTestId('offer-row')
+  const all = await offers.count()
+
+  expect(all).toBeGreaterThan(0)
+  await expect(page.getByTestId('offers-table')).toContainText('zł/m²')
+
+  await page.locator('#oferty').getByRole('radio', { name: /^W budżecie\s*\d/ }).click()
+  await expect.poll(() => offers.count()).toBeLessThan(all)
+
+  const budgets = await page.getByTestId('offer-budget').allInnerTexts()
+
+  expect(budgets.every((text) => text.trim() === 'mieści się')).toBe(true)
+})

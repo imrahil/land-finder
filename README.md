@@ -22,6 +22,10 @@ działa po jednorazowym włączeniu GitHub Pages, zob. [Strona www](#strona-www)
 * **Smerzyn mieści się w budżecie** (ok. 105 zł/m², 8. miejsce z 30 miejscowości w budżecie): cisza,
   las i jezioro, ale 36 min do centrum poza szczytem. **Strzelce Górne** (ok. 175 zł/m²) przekraczają
   budżet o ok. 75 %. Mają lepszy dojazd (28 min) i usługi na miejscu.
+* **Aktualne oferty** (13.12.2026), np. działka 843 m² z MPZP i mediami w Dziemionnie za 75 tys. zł
+  (89 zł/m²): wybrane ogłoszenia są w [`dane/oferty.csv`](dane/oferty.csv), na stronie (sekcja „Oferty”)
+  i w punkcie 6 raportu, razem z oceną biur i listą innych źródeł (portale, przetargi gmin i KOWR,
+  licytacje). Otodom nie ma publicznego API, więc ogłoszeń nie da się pobierać automatycznie.
 * **Uwaga:** w gminach bez planu ogólnego (m.in. Dobrcz i Łabiszyn) od 1.09.2026 r. nie da się uzyskać
   nowych warunków zabudowy. Kupuj tam tylko działki w MPZP albo z ważną decyzją WZ. Do ceny działki
   dolicz podatek, notariusza i przyłącza (w tym szambo lub oczyszczalnię, jeśli nie ma kanalizacji).
@@ -33,6 +37,7 @@ działa po jednorazowym włączeniu GitHub Pages, zob. [Strona www](#strona-www)
 | [`RAPORT.md`](RAPORT.md) | raport z rekomendacją, porównaniem faworytów, listą kontrolną i źródłami |
 | [`CLAUDE.md`](CLAUDE.md) | Twoje wytyczne do kolejnych analiz: kryteria, budżet, faworyci, forma wyników |
 | [`dane/`](dane/README.md) | ranking, wskaźniki dla 122 miejscowości, ceny, statusy planów ogólnych, mapy GeoJSON |
+| [`dane/oferty.csv`](dane/oferty.csv) | wybrane ogłoszenia działek (cena, powierzchnia, podstawa zabudowy, biuro, link), z datą sprawdzenia |
 | [`dane/miejscowosci.geojson`](dane/miejscowosci.geojson) | mapa ocen (GitHub wyświetla ją interaktywnie) |
 | [`dane/warstwy.geojson`](dane/warstwy.geojson) | mapa: drogi ekspresowe, S10 w budowie, linie WN, wiatraki, korytarze lotniska |
 | [`skrypty/`](skrypty/) | pobieranie danych (Overture Maps), analiza przestrzenna i ranking (Python) |

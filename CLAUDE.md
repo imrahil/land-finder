@@ -45,6 +45,10 @@ pod względem:
 * Nowe ceny dopisuj do `dane/ceny_miejscowosci.csv` (typowa cena i źródła), statusy planów ogólnych
   do `dane/plany_ogolne.csv`. Potem uruchom `python3 skrypty/03_ocena.py dane` (ranking,
   `dane/ranking.csv`, mapa `dane/miejscowosci.geojson`).
+* Ciekawe ogłoszenia dopisuj do `dane/oferty.csv` (link, cena, powierzchnia, podstawa zabudowy,
+  sprzedający, data sprawdzenia; kolumny w `dane/README.md`). Nie pobieraj ogłoszeń z Otodom
+  automatycznie: nie ma publicznego API, a regulamin tego zabrania. Przy ogłoszeniu biura sprawdzaj
+  też biuro (siedziba, staż, umowa pośrednictwa, prowizja), jak w punkcie 6 raportu.
 * `skrypty/02_analiza.py` liczy wskaźniki przestrzenne. Potrzebuje danych Overture Maps
   (`skrypty/01_pobierz_overture.py`) i kafli Copernicus DEM GLO-30 (komendy w `README.md`).
 * Po zmianie danych, wag albo budżetu zaktualizuj tabele i wnioski w `RAPORT.md` i `README.md`.
@@ -57,7 +61,8 @@ pod względem:
   i styl jak w innych repozytoriach właściciela (np. hex-lights, dice-and-digits).
 * Strona nie ma własnej kopii danych: `strona/scripts/kopiuj-dane.mjs` kopiuje `RAPORT.md` i `dane/`
   do `strona/public/` przed `npm run dev`, `build` i `e2e`. Strona czyta `dane/ranking.csv`
-  (`src/lib/places.ts`), `dane/parametry.json`, `dane/warstwy.geojson` i `RAPORT.md`. Po zmianie
+  (`src/lib/places.ts`), `dane/oferty.csv` (`src/lib/offers.ts`), `dane/parametry.json`,
+  `dane/warstwy.geojson` i `RAPORT.md`. Po zmianie
   kolumn albo nagłówków raportu popraw stronę: test `src/lib/data.test.ts` sprawdza prawdziwe pliki.
 * Polecenia w `strona/`: `npm ci`, `npm run dev`, `npm run lint` (`npm run lint:fix`), `npm test`,
   `npm run build`, `npm run e2e`. Przed zakończeniem pracy uruchom lint, testy i build, a przy zmianach

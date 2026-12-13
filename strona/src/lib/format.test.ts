@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { scoreColor, scoreTextColor } from './colors'
-import { budgetText, formatBytes, formatMinutes, formatPct, formatPrice } from './format'
+import { budgetText, formatBytes, formatDate, formatMinutes, formatPct, formatPrice, formatZloty } from './format'
 import { popupHtml } from './popup'
 import type { Place } from '../types'
 
@@ -39,6 +39,11 @@ describe('format', () => {
     expect(formatPct(0)).toBe(`±0${NBSP}%`)
     expect(formatMinutes(26.5)).toBe(`26,5${NBSP}min`)
     expect(formatMinutes(null)).toBe('–')
+  })
+
+  it('formats amounts and dates', () => {
+    expect(formatZloty(75000)).toBe(`75${NBSP}000${NBSP}zł`)
+    expect(formatDate('2026-12-13')).toBe('13 grudnia 2026')
   })
 
   it('formats file sizes', () => {

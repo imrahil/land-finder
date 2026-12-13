@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import type { FeatureCollection } from 'geojson'
 import { parseCsvRecords } from '../lib/csv'
+import { parseOffers } from '../lib/offers'
 import { toPlace } from '../lib/places'
 import type { DataFile, Params, SiteData } from '../types'
 
@@ -19,22 +20,41 @@ async function fetchText(path: string): Promise<string> {
   return response.text()
 }
 
+/** '' when the file isn't there (the site works without hand-picked offers). */
+async function fetchOptionalText(path: string): Promise<string> {
+  const response = await fetch(path)
+
+  if (response.status === 404) {
+    return ''
+  }
+
+  if (!response.ok) {
+    throw new Error(`${path}: HTTP ${response.status}`)
+  }
+
+  return response.text()
+}
+
 /** The report and data files that scripts/kopiuj-dane.mjs copies next to the site. */
 export async function loadSiteData(): Promise<SiteData> {
-  const [ranking, params, layers, report, files] = await Promise.all([
+  const [ranking, paramsJson, layers, report, files, offers] = await Promise.all([
     fetchText('./dane/ranking.csv'),
     fetchText('./dane/parametry.json'),
     fetchText('./dane/warstwy.geojson'),
     fetchText('./RAPORT.md'),
     fetchText('./dane/pliki.json'),
+    fetchOptionalText('./dane/oferty.csv'),
   ])
+  const places = parseCsvRecords(ranking).map(toPlace)
+  const params = JSON.parse(paramsJson) as Params
 
   return {
-    places: parseCsvRecords(ranking).map(toPlace),
-    params: JSON.parse(params) as Params,
+    places,
+    params,
     layers: JSON.parse(layers) as FeatureCollection,
     report,
     files: JSON.parse(files) as DataFile[],
+    offers: parseOffers(offers, params, places),
   }
 }
 
