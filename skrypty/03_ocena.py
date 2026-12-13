@@ -18,6 +18,7 @@ import pandas as pd
 
 DANE = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "dane")
 
+STAN_NA = "grudzień 2026"  # data cen i statusów planów (pokazywana na stronie www)
 WAGI = {"cena": 0.25, "halas": 0.25, "woda_teren": 0.15, "dojazd": 0.25, "inne": 0.10}
 ULUBIONE = {"Strzelce Górne", "Smerzyn"}
 MIN_ADRESOW = 30          # mniejsze przysiółki są w tabeli, ale poza rankingiem (mało danych)
@@ -199,6 +200,15 @@ for r in m.to_dict("records"):
                   "geometry": {"type": "Point", "coordinates": [round(r["lon"], 5), round(r["lat"], 5)]}})
 with open(os.path.join(DANE, "miejscowosci.geojson"), "w", encoding="utf-8") as f:
     json.dump({"type": "FeatureCollection", "features": feats}, f, ensure_ascii=False, indent=1)
+
+# ------------------------------------------------------------------ parametry (dla strony www w strona/)
+with open(os.path.join(DANE, "parametry.json"), "w", encoding="utf-8") as f:
+    json.dump({"stan_na": STAN_NA, "budzet_zl_m2": BUDZET_ZL_M2,
+               "miesci_sie_do_zl_m2": round(BUDZET_ZL_M2 * MIESCI_SIE_DO),
+               "na_granicy_do_zl_m2": round(BUDZET_ZL_M2 * NA_GRANICY_DO),
+               "wagi": WAGI, "profile": PROFILE, "ulubione": sorted(ULUBIONE), "min_adresow": MIN_ADRESOW},
+              f, ensure_ascii=False, indent=1)
+    f.write("\n")
 
 pd.set_option("display.width", 220)
 print(out[out.typ == "miejscowość"][["miejsce_w_rankingu", "gmina", "miejscowosc", "ocena_laczna", "ocena_cena",

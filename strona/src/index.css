@@ -1,0 +1,56 @@
+@import 'tailwindcss';
+@plugin '@tailwindcss/typography';
+
+html {
+  /* Anchor links land below the sticky section bar. */
+  scroll-padding-top: 3.75rem;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900 antialiased;
+}
+
+/* Wide report tables scroll sideways instead of stretching the page (see lib/report.ts). */
+.prose .table-wrap {
+  overflow-x: auto;
+  margin-block: 1.25em;
+}
+
+.prose .table-wrap table {
+  margin-block: 0;
+  font-size: 0.85em;
+}
+
+/* ---- map ---------------------------------------------------------------------------- */
+
+.leaflet-container {
+  font: inherit;
+}
+
+.leaflet-popup-content {
+  margin: 12px 14px;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.popup-title {
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.popup-muted {
+  margin-bottom: 4px;
+  color: var(--color-slate-500);
+}
+
+.popup-note {
+  margin-top: 6px;
+  color: var(--color-slate-600);
+}
+
+.leaflet-tooltip.favourite-label {
+  padding: 1px 6px;
+  border: 0;
+  font-weight: 700;
+  color: var(--color-slate-900);
+}

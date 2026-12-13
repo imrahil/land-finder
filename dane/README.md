@@ -11,6 +11,7 @@ Stan na grudzień 2026. Opis metody i wnioski są w [`../RAPORT.md`](../RAPORT.m
 | [`ceny_gminy.csv`](ceny_gminy.csv) | Ceny działek budowlanych w gminach (oferty i transakcje), ze źródłami | zebrane ręcznie |
 | [`ceny_miejscowosci.csv`](ceny_miejscowosci.csv) | Ceny dla 30 miejscowości (oferty i transakcje), ze źródłami; dla części tanich wsi tylko 1–3 oferty | zebrane ręcznie |
 | [`plany_ogolne.csv`](plany_ogolne.csv) | Status planów ogólnych gmin (ważny dla warunków zabudowy) | zebrane ręcznie |
+| [`parametry.json`](parametry.json) | Budżet, progi „mieści się / na granicy”, wagi i faworyci użyte w ocenie (czyta je strona www) | `skrypty/03_ocena.py` |
 
 Kolory na mapie `miejscowosci.geojson`: ciemnozielony ≥ 82 pkt, jasnozielony 78–81, żółty 74–77,
 pomarańczowy 70–73, czerwony < 70, szary = dzielnica Bydgoszczy lub przysiółek poza rankingiem.

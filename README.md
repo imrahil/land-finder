@@ -7,6 +7,9 @@ woda). Budżet: ok. 100 zł/m². Stan na grudzień 2026.
 
 **➡ Pełny raport: [RAPORT.md](RAPORT.md)**
 
+**➡ Strona www: https://imrahil.github.io/land-finder/** (mapa, ranking z filtrem budżetu i raport;
+działa po jednorazowym włączeniu GitHub Pages, zob. [Strona www](#strona-www))
+
 ## Najważniejsze wnioski
 
 * **W budżecie ok. 100 zł/m²** najlepiej wypadają Dziemionna, Dobromierz i Januszkowo w gminie
@@ -33,6 +36,8 @@ woda). Budżet: ok. 100 zł/m². Stan na grudzień 2026.
 | [`dane/miejscowosci.geojson`](dane/miejscowosci.geojson) | mapa ocen (GitHub wyświetla ją interaktywnie) |
 | [`dane/warstwy.geojson`](dane/warstwy.geojson) | mapa: drogi ekspresowe, S10 w budowie, linie WN, wiatraki, korytarze lotniska |
 | [`skrypty/`](skrypty/) | pobieranie danych (Overture Maps), analiza przestrzenna i ranking (Python) |
+| [`strona/`](strona/README.md) | strona www raportu (React + Vite + Leaflet), publikowana na GitHub Pages |
+| [`.github/workflows/`](.github/workflows/) | CI (lint, testy, build, aktualność danych) i publikacja strony z gałęzi `main` |
 
 ## Odtworzenie wyników
 
@@ -42,6 +47,33 @@ python3 skrypty/01_pobierz_overture.py /tmp/ov          # dane Overture Maps (an
 # kafle Copernicus DEM GLO-30 (N52/N53 × E017/E018) do /tmp/dem
 python3 skrypty/02_analiza.py /tmp/ov /tmp/dem dane      # wskaźniki przestrzenne
 python3 skrypty/03_ocena.py dane                         # ranking i mapa (tu zmienisz wagi i budżet)
+```
+
+## Strona www
+
+Każdy push na `main` uruchamia [`deploy.yml`](.github/workflows/deploy.yml): najpierw testy z
+[`ci.yml`](.github/workflows/ci.yml), potem build strony z `strona/`, do którego skrypt
+[`strona/scripts/kopiuj-dane.mjs`](strona/scripts/kopiuj-dane.mjs) kopiuje `RAPORT.md` i pliki z `dane/`
+z tego samego commita. Gotowa strona trafia na GitHub Pages. Zmiana cen czy raportu na `main` wystarczy,
+żeby strona się zaktualizowała.
+
+**Jednorazowo:** w ustawieniach repozytorium wybierz *Settings → Pages → Build and deployment → Source:
+GitHub Actions*.
+
+**Uwaga na prywatność:** to repozytorium jest prywatne. GitHub Pages z prywatnego repozytorium działa
+tylko w płatnych planach (Pro, Team, Enterprise), a opublikowana strona jest i tak **publiczna** dla każdego,
+kto zna adres (dostęp tylko dla wybranych osób daje wyłącznie GitHub Enterprise Cloud). Na stronie widać
+Twój budżet i faworytów. Strona ma znacznik `noindex`, więc wyszukiwarki nie powinny jej pokazywać,
+ale to nie jest zabezpieczenie.
+
+Lokalnie (Node 22+):
+
+```bash
+cd strona
+npm ci
+npm run dev       # serwer deweloperski (najpierw kopiuje raport i dane)
+npm run lint && npm test && npm run build
+npm run e2e       # Playwright; raz wcześniej: npx playwright install chromium
 ```
 
 Dane: © Overture Maps Foundation, w tym © współtwórcy OpenStreetMap (ODbL) i punkty adresowe PRG (GUGiK);

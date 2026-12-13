@@ -1,0 +1,59 @@
+# Strona www raportu
+
+Statyczna strona z wynikami analizy:
+
+- **podsumowanie**: najlepsze miejscowości w budżecie, te na granicy budżetu i Twoi faworyci, plus
+  „W skrócie” z raportu,
+- **mapa** (Leaflet i OpenStreetMap): miejscowości w kolorach oceny, z obwódką pokazującą cenę wobec
+  budżetu, oraz warstwy: drogi ekspresowe (także w budowie), linie WN, wiatraki i korytarze lotniska,
+- **ranking** z filtrem budżetu, wyborem gminy, wyszukiwaniem i sortowaniem po każdej kolumnie,
+- **cały raport** ze spisem treści,
+- **pliki danych** do pobrania.
+
+**Adres:** https://imrahil.github.io/land-finder/. Strona działa po jednorazowym włączeniu GitHub Pages
+w repozytorium: *Settings → Pages → Build and deployment → Source: GitHub Actions*.
+
+## Skąd strona bierze dane
+
+Strona nie ma własnej kopii danych. Przed `npm run dev`, `npm run build` i `npm run e2e` skrypt
+[`scripts/kopiuj-dane.mjs`](scripts/kopiuj-dane.mjs) kopiuje pliki z katalogu głównego repozytorium:
+
+| Skąd | Dokąd | Do czego |
+|---|---|---|
+| `RAPORT.md` | `public/RAPORT.md` | raport i „W skrócie” w podsumowaniu |
+| `dane/*.csv`, `*.geojson`, `*.json`, `README.md` | `public/dane/` | ranking, mapa, budżet i pliki do pobrania |
+
+Skrypt zapisuje też `public/dane/pliki.json`, czyli listę plików do pobrania. Skopiowane pliki nie
+trafiają do gita (`.gitignore`). Jeśli brakuje `RAPORT.md` albo plików, z których strona korzysta
+(`ranking.csv`, `parametry.json`, `warstwy.geojson`), skrypt przerywa build.
+
+## Publikacja
+
+Każdy push na `main` uruchamia [`deploy.yml`](../.github/workflows/deploy.yml). Najpierw idzie
+[`ci.yml`](../.github/workflows/ci.yml): lint, testy jednostkowe, build, testy e2e oraz sprawdzenie, czy
+`dane/` zgadza się z wynikiem `skrypty/03_ocena.py`. Potem `npm run build` i wysyłka `dist/` na GitHub
+Pages. Pull requesty przechodzą te same testy.
+
+## Praca lokalna
+
+Potrzebny Node 22 lub nowszy (w CI: 24).
+
+```sh
+npm ci
+npm run dev        # serwer deweloperski
+npm run lint       # ESLint (npm run lint:fix poprawia prawie wszystko sam)
+npm test           # Vitest: logika w src/lib i sprawdzenie prawdziwych plików z dane/
+npm run build      # sprawdzenie typów i build do dist/
+npm run e2e        # Playwright na buildzie produkcyjnym (raz wcześniej: npx playwright install chromium)
+```
+
+## Budowa
+
+- `src/hooks/useSiteData.ts` wczytuje raport i dane.
+- `src/lib/` to logika z testami: CSV (`csv.ts`), miejscowości, filtry i sortowanie (`places.ts`),
+  raport z Markdownu z identyfikatorami nagłówków i spisem treści (`report.ts`), formaty liczb
+  (`format.ts`), kolory ocen (`colors.ts`, te same progi co mapa GeoJSON na GitHubie) i dymki mapy
+  (`popup.ts`).
+- `src/components/` to sekcje strony: `Summary`, `MapView`, `RankingTable`, `Report` i `DataFiles`.
+- Strona ma znacznik `noindex`, bo to osobista analiza z budżetem: wyszukiwarki nie powinny jej
+  indeksować. To jednak nie ukrywa strony przed kimś, kto zna adres.
