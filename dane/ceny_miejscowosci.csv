@@ -1,0 +1,31 @@
+miejscowosc,gmina,cena_typowa,zrodla
+Białe Błota,Białe Błota,230,adresowo.pl (ul. Łochowska 250 zł/m²; wieś 485 zł/m² z 3 ofert - mało wiarygodne)
+Strzelce Górne,Dobrcz,175,"dzialkopedia.pl (obręb Strzelce Górne: RCN 172 zł/m², 51 transakcji w 3 lata; oferty 181 zł/m²); adresowo.pl (219 zł/m², 3 oferty); otodom (138-240 zł/m²)"
+Nowy Dwór,Dąbrowa Chełmińska,100,"otodom.pl, domiporta.pl, adresowo.pl (oferty 100-120 zł/m², np. 1000 m² za 100 tys. zł, 3149 m² z WZ za 320 tys. zł)"
+Ostromecko,Dąbrowa Chełmińska,160,"adresowo.pl (226 zł/m², 6 ofert; pojedyncze oferty 117-194 zł/m²)"
+Koronowo,Koronowo,300,"adresowo.pl (miasto: 304 zł/m², 23 oferty)"
+Nakło nad Notecią,Nakło nad Notecią,145,"adresowo.pl (miasto: 146 zł/m², 20 ofert)"
+Brzoza,Nowa Wieś Wielka,190,"otodom.pl (oferty XII 2026: ok. 187-349 zł/m², np. 1875 m² za 350 tys. zł, 210 zł/m²); adresowo.pl (średnia ofert 265 zł/m², XI 2026); pojedyncze tańsze oferty ok. 140 zł/m²"
+Dobromierz,Nowa Wieś Wielka,100,otodom.pl (oferty do ok. 111 zł/m²)
+Dziemionna,Nowa Wieś Wielka,100,"domiporta.pl (90-111 zł/m²); adresowo.pl (95 zł/m², 1 oferta)"
+Dąbrowa Wielka,Nowa Wieś Wielka,65,"otodom.pl (XII 2026: oferty 49-70 zł/m², np. 832 m² z WZ i mediami w drodze za 58 240 zł, 1000 m² za 65 tys. zł; osiedle 16 działek pod lasem); adresowo.pl (średnia 60 zł/m² z 3 ofert)"
+Januszkowo,Nowa Wieś Wielka,95,"adresowo.pl (VIII 2026: średnia ofert 100 zł/m²); otodom.pl i adresowo.pl (oferty 90-100 zł/m², np. 1050 m² za 99 750 zł)"
+Kobylarnia,Nowa Wieś Wielka,130,"adresowo.pl (VIII 2026: średnia ofert 141 zł/m², działki 70-260 tys. zł); oferty 86-207 zł/m² (z MPZP i mediami 125 zł/m²)"
+Leszyce,Nowa Wieś Wielka,90,"domiporta.pl (1 oferta: 1726 m² z WZ za 110 tys. zł, ok. 64 zł/m²); mało danych - przyjęto 90 zł/m² (transakcje w gminie ok. 88 zł/m²)"
+Nowa Wieś Wielka,Nowa Wieś Wielka,115,"adresowo.pl (VIII 2026: średnia 114 zł/m², 2 oferty); otodom.pl (oferty ok. 98-138 zł/m²)"
+Olimpin,Nowa Wieś Wielka,130,"adresowo.pl (VIII 2026: średnia ofert 132 zł/m², działki 100-430 tys. zł); otodom/domiporta (87-200 zł/m²)"
+Prądocin,Nowa Wieś Wielka,150,"otodom.pl (średnia 155 zł/m², 12 ofert z 6.12.2026); oferty 96-210 zł/m² (MPZP + media ok. 163 zł/m²)"
+Niemcz,Osielsko,300,"jak gmina Osielsko (RCN 225, oferty ~330 zł/m²), bliskość miasta"
+Osielsko,Osielsko,320,adresowo.pl (XII 2025: 394 zł/m² dla wsi Osielsko); gmina RCN 225 zł/m²
+Mochle,Sicienko,140,"adresowo.pl (VIII 2026: średnia ofert 138 zł/m²); otodom (100-150 zł/m², z WZ 169-189 zł/m²)"
+Solec Kujawski,Solec Kujawski,180,adresowo.pl (miasto: 164-201 zł/m²)
+Rynarzewo,Szubin,120,"adresowo.pl (120 zł/m², 9 ofert)"
+Szubin,Szubin,142,"adresowo.pl (miasto: 142 zł/m², 17 ofert)"
+Annowo,Łabiszyn,90,"adresowo.pl, domiporta.pl, otodom.pl (oferty 80-103 zł/m², np. 1000 m² z mediami w drodze za 80 tys. zł)"
+Klotyldowo,Łabiszyn,55,"domiporta.pl (2 oferty: 51-55 zł/m², np. 1398 m² z WZ za 76,9 tys. zł)"
+Nowe Dąbie,Łabiszyn,90,"adresowo.pl, otodom.pl, domiporta.pl (oferty 68-119 zł/m²; z WZ ok. 101 zł/m², z MPZP 119 zł/m²)"
+Ojrzanowo,Łabiszyn,70,"otodom.pl (średnia 71 zł/m², działki ok. 98-180 tys. zł; oferty 50-78 zł/m², z WZ 59 zł/m²)"
+Oporówek,Łabiszyn,75,adresowo.pl (średnia ofert 75 zł/m²); otodom.pl (70-75 zł/m²)
+Smerzyn,Łabiszyn,105,"adresowo.pl (VIII 2026: średnio 105 zł/m², działki 80-240 tys. zł); działki z linią brzegową jeziora 220-480 zł/m² (otodom, domiporta)"
+Smogorzewo,Łabiszyn,105,"otodom.pl (1 oferta: 1006 m² za 105 tys. zł, wśród nowych domów); mało danych"
+Łabiszyn,Łabiszyn,150,adresowo.pl (miasto: 196 zł/m² z 6 ofert; gmina 106)
