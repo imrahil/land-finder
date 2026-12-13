@@ -86,7 +86,7 @@ export interface Offer {
   pricePerM2: number
   budget: BudgetStatus
   budgetDiffPct: number
-  /** `MPZP`, `WZ` or `brak informacji`, as the listing states it. */
+  /** `MPZP`, `WZ`, `brak` (the listing says there is neither) or `brak informacji`. */
   planning: string
   utilities: string
   /** `biuro`, `właściciel` or `nie ustalono`. */
@@ -97,6 +97,8 @@ export interface Offer {
   portal: string
   url: string
   notes: string
+  /** `portal`: checked on the listing page; `wyszukiwarka`: known only from search results. */
+  source: string
   /** The village in the ranking (null if the names don't match). */
   place: Place | null
 }

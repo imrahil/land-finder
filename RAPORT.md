@@ -45,13 +45,12 @@ przed zakupem.*
    Nowe Smolno) oraz studni w zasięgu skażenia po Zachemie (Łęgnowo, Otorowo, Plątnowo).
    Osielsko i Niemcz są świetne pod każdym względem poza ceną: ok. 280–320 zł/m², czyli ok. 3 razy
    więcej niż budżet.
-7. **Aktualne oferty (13.12.2026):** w budżecie są m.in. działka 843 m² z MPZP, wodą, prądem
-   i kanalizacją w Dziemionnie za 75 tys. zł (89 zł/m², w ogłoszeniu dopisek „Rezerwacja”), trzy
-   działki 830–1329 m² w Januszkowie za 83–120 tys. zł (90–100 zł/m²) i działka 832 m² z WZ
-   w Dąbrowie Wielkiej za 58 tys. zł (70 zł/m²). Otodom ma API tylko dla ogłoszeniodawców (do
-   wystawiania własnych ofert), więc cudzych ogłoszeń nie da się legalnie pobierać automatycznie.
-   Wybrane oferty są w `dane/oferty.csv` i na stronie www, a nowe najlepiej łapać powiadomieniami
-   z portali (punkt 6).
+7. **Aktualne oferty (13.12.2026):** w budżecie są m.in. działka 958 m² z MPZP, kanalizacją
+   i wodociągiem w Dziemionnie za 91 tys. zł od właściciela (95 zł/m²), działki 830–1322 m²
+   w Januszkowie za 70–105 tys. zł (70–84 zł/m²) i działka 3015 m² z WZ i pełnymi mediami w drodze
+   w Leszycach za 210 tys. zł (70 zł/m²). Otodom ma API tylko dla ogłoszeniodawców i blokuje
+   automatyczne sprawdzanie ofert, więc listę prowadzę ręcznie w `dane/oferty.csv` i na stronie www,
+   a nowe oferty najlepiej łapać powiadomieniami z portali (punkt 6).
 
 ## Jak to policzyłem
 
@@ -488,9 +487,10 @@ za 90 zł/m² albo mniej, zwłaszcza że szambo trzeba potem regularnie opróżn
 
 ## 6. Ogłoszenia: co jest teraz w ofercie i gdzie szukać
 
-*Stan na 13 grudnia 2026 r. Oferty znalazłem przez wyszukiwarkę (samych portali nie mogłem otworzyć
-z mojego środowiska), więc mogły się zmienić albo zniknąć. Pełna lista jest w
-[`dane/oferty.csv`](dane/oferty.csv), a na stronie www w sekcji „Oferty”.*
+*Stan na 13 grudnia 2026 r. Ogłoszenia z Adresowo i Domiporty sprawdziłem bezpośrednio na portalach.
+Otodom blokuje automatyczne sprawdzanie (zwraca błąd 403), a tej blokady nie obchodzę, więc jego
+oferty znam tylko z wyników wyszukiwarki i mogły się zmienić. Pełna lista (41 ofert, z kolumną
+`zrodlo`) jest w [`dane/oferty.csv`](dane/oferty.csv), a na stronie www w sekcji „Oferty”.*
 
 ### 6.1. Czy da się podpiąć Otodom?
 
@@ -514,56 +514,88 @@ z mojego środowiska), więc mogły się zmienić albo zniknąć. Pełna lista j
   (po zalogowaniu; można ustawić, jak często mają przychodzić). Ustaw je dla gmin Nowa Wieś Wielka,
   Łabiszyn i Dąbrowa Chełmińska, typ „działka”, z górną granicą ceny i minimalną powierzchnią.
   To samo zrób na innych portalach (punkt 6.4).
+* **Otodom blokuje też zwykłe automatyczne sprawdzanie stron** (serwer odpowiada błędem 403), więc
+  ogłoszenia z Otodom sprawdzam przez wyszukiwarkę i ich odpowiedniki na innych portalach.
 * **W tym repozytorium** ciekawe ogłoszenia dopisuję ręcznie do `dane/oferty.csv`: link, cenę,
   powierzchnię, podstawę zabudowy, sprzedającego i datę sprawdzenia. Strona sama liczy cenę za m²,
   porównuje ją z budżetem i pokazuje miejsce wsi w rankingu.
 
 ### 6.2. Ciekawe oferty w budżecie
 
-| Miejscowość (miejsce w rankingu) | Działka | Cena | Za m² | Podstawa zabudowy | Sprzedający | Ogłoszenie |
+Gmina Nowa Wieś Wielka (plan ogólny uchwalony):
+
+| Miejscowość (miejsce w rankingu) | Działka | Cena | Za m² | Podstawa zabudowy, media | Sprzedający | Ogłoszenie |
 |---|---:|---:|---:|---|---|---|
-| Dziemionna (2.) | 843 m² | 75 000 zł | 89 zł | MPZP; woda, prąd, kanalizacja | Nieruchomości Apartament | [otodom](https://otodom.pl/pl/oferta/dziemionna-843m2-dzialka-z-planem-mpzp-ID4tGZR) |
-| Dziemionna (2.) | 1440 m² | 130 000 zł | 90 zł | WZ | nie ustaliłem | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-dziemionna-1440m2/155832768) |
-| Dobromierz (3.) | 958 m² | 91 010 zł | 95 zł | brak informacji | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-nowa-wies-wielka-dobromierz-ul-solna-b1h3x2) |
-| Dobromierz (3.) | ok. 1750 m² | 136 000 zł | 78 zł | brak informacji | nie ustaliłem | [otodom](https://www.otodom.pl/pl/oferta/duza-dzialka-dobromierz-ID4tzwR) |
-| Dąbrowa Wielka (4.) | 832 m² | 58 240 zł | 70 zł | WZ; prąd i woda w drodze | ALDEA | [otodom](https://www.otodom.pl/pl/oferta/cisza-i-las-dzialki-z-mediami-blisko-bydgoszczy-ID4A5W9) |
-| Januszkowo (5.) | 830 m² | 83 000 zł | 100 zł | WZ | Atlantis Nieruchomości | [adresowo](https://adresowo.pl/o/dzialka-budowlana-nowa-wies-wielka-januszkowo-830-m2-v7y0x4) |
-| Januszkowo (5.) | 1050 m² | 99 750 zł | 95 zł | brak informacji | Ostoja Nieruchomości | [otodom](https://www.otodom.pl/pl/oferta/dzialka-budowlana-ID4vamD) |
-| Januszkowo (5.) | 1329 m² | 120 000 zł | 90 zł | brak informacji | LIBERA Nieruchomości | [otodom](https://www.otodom.pl/pl/oferta/tylko-u-nas-dzialka-bydowlana-januszkowo-ID4zi2J) |
-| Leszyce (9.) | 1726 m² | 110 000 zł | 64 zł | WZ | nie ustaliłem | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-leszyce-1726m2/156263970) |
-| **Smerzyn (14.)** | ok. 3000 m² | 255 000 zł | 85 zł | brak informacji; linia brzegowa jeziora | Czas Nieruchomości | [otodom](https://www.otodom.pl/pl/oferta/dzialka-budowlana-z-linia-brzegowa-bez-100m-ID4wT17.html) |
-| **Smerzyn (14.)** | ok. 1040 m² | 130 000 zł | 125 zł, na granicy | WZ; w lesie, 500 m od jeziora | nie ustaliłem | [otodom](https://www.otodom.pl/pl/oferta/dzialka-bud-w-lesie-jezioro-plaza-stawy-ID4x3Og) |
+| Dziemionna (2.) | 958 m² | 91 010 zł | 95 zł | MPZP; kanalizacja, wodociąg | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-nowa-wies-wielka-dziemionna-ul-malinowa-n0u5q5) |
+| Dziemionna (2.) | 843 m² | 75 000 zł | 89 zł | MPZP; prąd, woda, kanalizacja; dopisek „Rezerwacja” | Nieruchomości Apartament | [otodom](https://otodom.pl/pl/oferta/dziemionna-843m2-dzialka-z-planem-mpzp-ID4tGZR)\* |
+| Dziemionna (2.) | 1054–1737 m² | od 105 400 zł | 100 zł | brak informacji; 14 działek po podziale | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-nowa-wies-wielka-dziemionna-1-054-m2-b8j4r0) |
+| Dąbrowa Wielka (4.) | 832 m² | 58 240 zł | 70 zł | WZ; prąd i woda w drodze | ALDEA | [otodom](https://www.otodom.pl/pl/oferta/cisza-i-las-dzialki-z-mediami-blisko-bydgoszczy-ID4A5W9)\* |
+| Januszkowo (5.) | 830 m² | 69 900 zł | 84 zł | WZ; prąd w drodze, wodociąg w projekcie | Atlantis Nieruchomości | [adresowo](https://adresowo.pl/o/dzialka-budowlana-nowa-wies-wielka-januszkowo-830-m2-v7y0x4) |
+| Januszkowo (5.) | 1309 m² | 92 000 zł | 70 zł | brak informacji; prąd, woda, kanalizacja | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-nowa-wies-wielka-januszkowo-1-309-m2-m1a5g1) |
+| Januszkowo (5.) | 1322 m² | 105 000 zł | 79 zł | brak informacji; prąd, woda, kanalizacja | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-nowa-wies-wielka-januszkowo-1-322-m2-u4l8o6) |
+| Leszyce (9.) | 3015 m² | 210 000 zł | 70 zł | WZ; prąd, woda, kanalizacja w drodze | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-nowa-wies-wielka-leszyce-3-015-m2-a0k7q0) |
+| Leszyce (9.) | 1541 m² | 140 000 zł | 91 zł | WZ; prąd | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-nowa-wies-wielka-leszyce-1-541-m2-m6v1z8) |
 
-W `dane/oferty.csv` są jeszcze oferty z Ojrzanowa, Klotyldowa, Nowego Dworu, Kobylarni, wsi Nowa
-Wieś Wielka i Olimpina (ok. 3000 m² po 100 zł/m²) oraz duża działka przy lesie w Dobromierzu
-(ok. 6070 m² za 121 tys. zł, z WZ). W miejscowości Strzelce Górne nie znalazłem ofert w budżecie
-(najtańsze ok. 138 zł/m²).
+Okolice Smerzyna (gmina Łabiszyn nie ma planu ogólnego, więc liczą się tylko wydane już WZ):
 
-* **Najciekawsza jest działka w Dziemionnie (843 m²):** jedyna z MPZP i pełnymi mediami, poniżej
-  budżetu. W ogłoszeniu jest dopisek „Rezerwacja”, więc zapytaj, czy jest jeszcze wolna, i poproś
-  o wypis z planu.
-* **Dąbrowa Wielka:** biuro ALDEA sprzedaje 16 działek pod lasem z WZ (693–832 m², ok. 70 zł/m²).
-  Sprawdź odległość od linii wysokiego napięcia: w tej wsi 15 % adresów jest bliżej niż 100 m od linii.
+| Miejscowość (miejsce w rankingu) | Działka | Cena | Za m² | Podstawa zabudowy, media | Sprzedający | Ogłoszenie |
+|---|---:|---:|---:|---|---|---|
+| Oporówek (8.) | 1040 m² | 78 000 zł | 75 zł | WZ; prąd, woda | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-labiszyn-oporowek-1-040-m2-l8l7t6) |
+| Ojrzanowo (12.) | 1200 m² | 85 000 zł | 71 zł | WZ | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-labiszyn-ojrzanowo-1-200-m2-n8v6y0) |
+| **Smerzyn (14.)** | ok. 1040 m² | 130 000 zł | 125 zł, na granicy | WZ; w lesie, 500 m od jeziora | nie ustaliłem | [otodom](https://www.otodom.pl/pl/oferta/dzialka-bud-w-lesie-jezioro-plaza-stawy-ID4x3Og)\* |
+| Klotyldowo (20.) | 1398 m² | 76 900 zł | 55 zł | WZ; media w drodze | Nieruchomości Apartament | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-klotyldowo-1398m2/155787891) |
+| Smogorzewo (30.) | 981 m² | 93 195 zł | 95 zł | WZ; media przy działce | właściciel | [adresowo](https://adresowo.pl/o/dzialka-rolno-budowlana-labiszyn-smogorzewo-981-m2-e5v6t0) |
+| Łabiszyn-Wieś (42.) | 1202 m² | 108 180 zł | 90 zł | WZ; prąd i woda w drodze, asfalt | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-labiszyn-labiszyn-wies-1-202-m2-t6v8d4) |
+| Nowe Dąbie (45.) | 912–1268 m² | 90–120 tys. zł | 90–100 zł | WZ | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-labiszyn-nowe-dabie-912-m2-a7v6x0) |
+
+\* Ogłoszenie z Otodom, znane tylko z wyników wyszukiwarki.
+
+W pliku są też oferty z Ojrzanowa (od 54 zł/m²), Nowego Dworu, Kobylarni, Jakubowa, Nowego Smolna,
+wsi Nowa Wieś Wielka, Pszczółczyna i Olimpina. W miejscowości Strzelce Górne nie znalazłem ofert
+w budżecie (najtańsze ok. 138 zł/m²).
+
+* **Najciekawsza jest działka w Dziemionnie przy ul. Malinowej (958 m²):** MPZP, kanalizacja
+  i wodociąg, 95 zł/m² i bez prowizji, bo sprzedaje właściciel. Ma też sąsiednie działki 874 i 973 m².
+  Przy tej samej ulicy Nieruchomości Apartament sprzedaje działkę 843 m² z MPZP za 75 tys. zł
+  (z dopiskiem „Rezerwacja”). Poproś o wypis i wyrys z planu.
+* **Dobromierz, ul. Solna (958 m², 91 tys. zł, ogłoszenie jest teraz wstrzymane):** działka nie ma
+  MPZP i jest gruntem rolnym klasy VI, a według ogłoszenia „do budowy domu wystarczy uzyskanie
+  warunków zabudowy”. Od 1 września 2026 r. nowe WZ wydaje się tylko w obszarze uzupełnienia zabudowy
+  z planu ogólnego (punkt 5.1), więc przed zakupem zapytaj w gminie, czy działka w nim leży.
+* **Smerzyn, działka rolna nad jeziorem (3000 m², 240 tys. zł):** to grunt rolny bez podstawy do
+  budowy domu, a gmina Łabiszyn nie wydaje teraz nowych WZ. Biuro Czas Nieruchomości oferuje
+  działkę 3000 m² z linią brzegową za 255 tys. zł (w tytule „bez 100 m”): możliwe, że to ta sama.
+  Zapytaj w gminie, czy przy jeziorze obowiązuje zakaz zabudowy w pasie 100 m od brzegu.
+* **Pszczółczyn (1000 m², 65 tys. zł):** gmina ma tylko orientacyjny plan podziału, w ogłoszeniu nie
+  ma MPZP ani WZ. Do tego spór o fermę drobiu w okolicy.
+* **„Kupujący nie płaci PCC”** w ogłoszeniach Biura Nieruchomości Magdalena Grochowska zwykle znaczy,
+  że sprzedaje firma z VAT (wliczonym w cenę), a nie że jest taniej.
+* **Oferty szybko się zmieniają:** działka 830 m² w Januszkowie potaniała z 83 do 69,9 tys. zł
+  (biuro sprzedało już 8 z 14 działek), a 1200 m² w Ojrzanowie kosztuje teraz 85 tys. zł zamiast
+  60 tys. zł. Trzy oferty z Domiporty (dwie w Dziemionnie, jedna w Leszycach) są już archiwalne;
+  w Leszycach cenę obniżono przed zdjęciem ogłoszenia ze 110 do 95 tys. zł. Na Adresowo usunięto
+  ogłoszenie działki z WZ przy ul. Bazyliowej w Dobromierzu (120 tys. zł).
 * **Oferty bez informacji o podstawie zabudowy:** zanim pojedziesz, poproś o wypis z MPZP albo kopię
   decyzji WZ. W gminie Nowa Wieś Wielka nowe WZ są możliwe już tylko w obszarze uzupełnienia
-  zabudowy z planu ogólnego, a w gminie Łabiszyn wcale (punkt 5.1).
-* **Działka z linią brzegową w Smerzynie:** w obszarach chronionego krajobrazu uchwała często zakazuje
-  budowy w pasie 100 m od brzegu jeziora. Zapytaj biuro, co znaczy „bez 100 m” w tytule ogłoszenia,
-  i sprawdź uchwałę dla tego terenu oraz WZ.
+  zabudowy, a w gminie Łabiszyn wcale (punkt 5.1).
+* **Dąbrowa Wielka i Oporówek:** sprawdź odległość od linii wysokiego napięcia (15 % i 14 % adresów
+  tych wsi jest bliżej niż 100 m od linii).
 
 ### 6.3. Kto wystawia te ogłoszenia
 
 Żadne z tych biur nie ma własnej strony www, którą znalazłbym w wyszukiwarce: wszystkie sprzedają
-przez portale. Dane poniżej pochodzą z ich profili na Otodom i Sonarhome oraz z ogłoszeń.
+przez portale. Dane poniżej pochodzą z ich profili na Otodom i Sonarhome (sprawdzanych przez
+wyszukiwarkę) oraz z ogłoszeń.
 
 | Biuro | Siedziba | Na Otodom od | Ofert w profilu | Co ustaliłem |
 |---|---|---|---:|---|
-| [Nieruchomości Apartament](https://www.otodom.pl/pl/firmy/biura-nieruchomosci/nieruchomosci-apartament-ID311311) | Bydgoszcz, ul. Marii Konopnickiej 60 (w części ogłoszeń ul. Poznańska 27/1) | 2011 | 237 | duże, długo działające biuro; ma też oddział w Chojnicach |
+| [Nieruchomości Apartament](https://www.otodom.pl/pl/firmy/biura-nieruchomosci/nieruchomosci-apartament-ID311311) | Bydgoszcz, ul. Marii Konopnickiej 60 (w części ogłoszeń ul. Poznańska 27/1) | 2011 | 237 | duże, długo działające biuro; ma też oddział w Chojnicach; oferty w Dziemionnie, Klotyldowie i Nowym Smolnie |
 | LIBERA Nieruchomości | Bydgoszcz, ul. Jana Ostroroga 13 | b.d. | b.d. | odpowiedzialna pośredniczka ma licencję zawodową nr 20122 (licencje wydawano do 2014 r.) i nagrodę „Lider Nieruchomości Otodom 2019”; biuro pomaga też w kredycie |
 | [Ostoja Nieruchomości](https://www.otodom.pl/pl/firmy/biura-nieruchomosci/ostoja-nieruchomosci-ID10333132) | Bydgoszcz, ul. Słowiańska 1 | 2024 | 40 | młode biuro, większość ofert w Osielsku, Niemczu i Fordonie |
 | [Atlantis Nieruchomości](https://www.otodom.pl/pl/firmy/biura-nieruchomosci/atlantis-nieruchomosci-ID10651005) | Bydgoszcz, ul. Seminaryjna 10/11 | 2025 | 65 | bardzo krótko na Otodom; profil także na [Sonarhome](https://sonarhome.pl/agencja-nieruchomosci/atlantis-nieruchomosci-CPa8Tp8h) |
 | [ALDEA](https://www.otodom.pl/pl/firmy/biura-nieruchomosci/aldea-ID8131365) | Bydgoszcz, ul. Kijowska 44 | 2021 | 43 | dużo działek w gminie Nowa Wieś Wielka (Olimpin, Dąbrowa Wielka) i na Pałukach; profil także na [Sonarhome](https://sonarhome.pl/agencja-nieruchomosci/aldea-q2BmBwm3) |
 | [Czas Nieruchomości](https://www.otodom.pl/pl/firmy/biura-nieruchomosci/czas-nieruchomosci-ID643210) | Kruszwica, Rynek 21 | 2013 | 81 | biuro spoza okolic Bydgoszczy, oferty z 53 miejscowości |
+| Biuro Nieruchomości Magdalena Grochowska | Bydgoszcz, ul. Sandomierska 38/2 | 2021 | 21 | w [katalogu biur Otodom](https://www.otodom.pl/bydgoszcz/firmy/biura-nieruchomosci/) oznaczone jako deweloper (oferty za 69–899 tys. zł); działki z WZ w Dobromierzu, Jakubowie i Kobylarni; w części ogłoszeń „kupujący nie płaci PCC” (sprzedaż z VAT) |
 
 Zanim podpiszesz cokolwiek z biurem:
 

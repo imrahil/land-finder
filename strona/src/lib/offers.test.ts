@@ -36,6 +36,7 @@ function row(overrides: Record<string, string>): Record<string, string> {
     portal: 'otodom.pl',
     url: 'https://otodom.pl/pl/oferta/dziemionna-843m2-dzialka-z-planem-mpzp-ID4tGZR',
     uwagi: '',
+    zrodlo: 'portal',
     ...overrides,
   }
 }
@@ -59,6 +60,7 @@ describe('toOffer', () => {
     expect(offer.budgetDiffPct).toBe(-11)
     expect(offer.place).toBe(dziemionna)
     expect(offer.planning).toBe('MPZP')
+    expect(offer.source).toBe('portal')
   })
 
   it('labels the budget by the rounded price that the site shows', () => {

@@ -77,12 +77,13 @@ w `parametry.json`), więc w pliku są tylko dane z ogłoszenia.
 | `sprawdzono` | data sprawdzenia ogłoszenia (RRRR-MM-DD) |
 | `gmina`, `miejscowosc` | jak w `ranking.csv` (strona łączy ofertę z miejscowością) |
 | `powierzchnia_m2`, `cena_zl` | z ogłoszenia; przy „ok.” w uwagach powierzchnia jest wyliczona z ceny i ceny za m² |
-| `podstawa_zabudowy` | `MPZP`, `WZ` albo `brak informacji`, według ogłoszenia (do potwierdzenia w gminie) |
+| `podstawa_zabudowy` | `MPZP`, `WZ`, `brak` (ogłoszenie podaje, że nie ma ani planu, ani WZ) albo `brak informacji`; do potwierdzenia w gminie |
 | `media` | uzbrojenie według ogłoszenia |
 | `sprzedajacy` | `biuro`, `właściciel` albo `nie ustalono` |
 | `biuro`, `biuro_profil` | nazwa biura i link do jego profilu, jeśli są znane |
 | `portal`, `url` | gdzie jest ogłoszenie |
 | `uwagi` | ważne szczegóły z ogłoszenia i rzeczy do sprawdzenia |
+| `zrodlo` | `portal` (sprawdzone na stronie ogłoszenia) albo `wyszukiwarka` (znane tylko z wyników wyszukiwania, np. z Otodom, który blokuje automatyczne sprawdzanie) |
 
 ## Licencje i atrybucja
 

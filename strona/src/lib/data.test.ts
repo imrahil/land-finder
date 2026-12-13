@@ -65,7 +65,8 @@ describe('dane/oferty.csv', () => {
   it('has a check date, a planning basis from the fixed list and links that open', () => {
     for (const offer of offers) {
       expect(offer.checked, offer.url).toMatch(/^\d{4}-\d{2}-\d{2}$/)
-      expect(['MPZP', 'WZ', 'brak informacji'], offer.url).toContain(offer.planning)
+      expect(['MPZP', 'WZ', 'brak', 'brak informacji'], offer.url).toContain(offer.planning)
+      expect(['portal', 'wyszukiwarka'], offer.url).toContain(offer.source)
       expect(['biuro', 'właściciel', 'nie ustalono'], offer.url).toContain(offer.seller)
       expect(offer.url).toMatch(/^https:\/\//)
 

@@ -33,9 +33,10 @@ export function Offers({ offers, favourites, budgetFilter, onBudgetFilterChange,
     <div>
       <BudgetFilterControl value={budgetFilter} onChange={onBudgetFilterChange} counts={counts} />
       <p className="mt-3 max-w-4xl text-sm text-slate-500">
-        Stan na {checked ? formatDate(checked) : '–'}, według wyników wyszukiwania. Ogłoszenia mogły się zmienić albo
-        zniknąć: przed kontaktem otwórz je na portalu. „Podstawa zabudowy” to MPZP albo decyzja WZ według ogłoszenia,
-        do potwierdzenia w gminie.
+        Stan na {checked ? formatDate(checked) : '–'}. Ogłoszenia z Adresowo i Domiporty sprawdziłem na portalu,
+        a z Otodom tylko w wynikach wyszukiwarki (Otodom blokuje automatyczne sprawdzanie). Przed kontaktem otwórz
+        ogłoszenie. „Podstawa zabudowy” to MPZP, decyzja WZ albo „brak” (ani planu, ani WZ) według ogłoszenia, do
+        potwierdzenia w gminie.
       </p>
       <div className="mt-2 overflow-x-auto rounded-xl border border-slate-200 bg-white">
         <table data-testid="offers-table" className="min-w-full text-sm">
@@ -93,6 +94,9 @@ export function Offers({ offers, favourites, budgetFilter, onBudgetFilterChange,
                   <a href={offer.url} target="_blank" rel="noopener noreferrer" className="text-emerald-700 hover:underline">
                     {offer.portal} ↗
                   </a>
+                  <div data-testid="offer-source" className="text-xs text-slate-500">
+                    {offer.source === 'portal' ? 'sprawdzone na portalu' : 'z wyszukiwarki'}
+                  </div>
                 </td>
               </tr>
             ))}

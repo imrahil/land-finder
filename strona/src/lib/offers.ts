@@ -43,6 +43,7 @@ export function toOffer(row: Record<string, string>, params: Params, places: Map
     portal: row.portal,
     url: row.url,
     notes: row.uwagi,
+    source: row.zrodlo ?? '',
     place: places.get(placeKey(row.gmina, row.miejscowosc)) ?? null,
   }
 }

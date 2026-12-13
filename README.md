@@ -22,8 +22,9 @@ działa po jednorazowym włączeniu GitHub Pages, zob. [Strona www](#strona-www)
 * **Smerzyn mieści się w budżecie** (ok. 105 zł/m², 8. miejsce z 30 miejscowości w budżecie): cisza,
   las i jezioro, ale 36 min do centrum poza szczytem. **Strzelce Górne** (ok. 175 zł/m²) przekraczają
   budżet o ok. 75 %. Mają lepszy dojazd (28 min) i usługi na miejscu.
-* **Aktualne oferty** (13.12.2026), np. działka 843 m² z MPZP i mediami w Dziemionnie za 75 tys. zł
-  (89 zł/m²): wybrane ogłoszenia są w [`dane/oferty.csv`](dane/oferty.csv), na stronie (sekcja „Oferty”)
+* **Aktualne oferty** (13.12.2026), np. działka 958 m² z MPZP, kanalizacją i wodociągiem w Dziemionnie
+  za 91 tys. zł od właściciela (95 zł/m²): 41 wybranych ogłoszeń jest w [`dane/oferty.csv`](dane/oferty.csv),
+  na stronie (sekcja „Oferty”)
   i w punkcie 6 raportu, razem z oceną biur i listą innych źródeł (portale, przetargi gmin i KOWR,
   licytacje). Otodom ma API tylko dla ogłoszeniodawców (wystawianie własnych ofert), więc cudzych
   ogłoszeń nie da się pobierać automatycznie.
