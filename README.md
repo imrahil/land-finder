@@ -25,7 +25,8 @@ działa po jednorazowym włączeniu GitHub Pages, zob. [Strona www](#strona-www)
 * **Aktualne oferty** (13.12.2026), np. działka 843 m² z MPZP i mediami w Dziemionnie za 75 tys. zł
   (89 zł/m²): wybrane ogłoszenia są w [`dane/oferty.csv`](dane/oferty.csv), na stronie (sekcja „Oferty”)
   i w punkcie 6 raportu, razem z oceną biur i listą innych źródeł (portale, przetargi gmin i KOWR,
-  licytacje). Otodom nie ma publicznego API, więc ogłoszeń nie da się pobierać automatycznie.
+  licytacje). Otodom ma API tylko dla ogłoszeniodawców (wystawianie własnych ofert), więc cudzych
+  ogłoszeń nie da się pobierać automatycznie.
 * **Uwaga:** w gminach bez planu ogólnego (m.in. Dobrcz i Łabiszyn) od 1.09.2026 r. nie da się uzyskać
   nowych warunków zabudowy. Kupuj tam tylko działki w MPZP albo z ważną decyzją WZ. Do ceny działki
   dolicz podatek, notariusza i przyłącza (w tym szambo lub oczyszczalnię, jeśli nie ma kanalizacji).

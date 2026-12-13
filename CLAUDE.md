@@ -47,7 +47,8 @@ pod względem:
   `dane/ranking.csv`, mapa `dane/miejscowosci.geojson`).
 * Ciekawe ogłoszenia dopisuj do `dane/oferty.csv` (link, cena, powierzchnia, podstawa zabudowy,
   sprzedający, data sprawdzenia; kolumny w `dane/README.md`). Nie pobieraj ogłoszeń z Otodom
-  automatycznie: nie ma publicznego API, a regulamin tego zabrania. Przy ogłoszeniu biura sprawdzaj
+  automatycznie: Real Estate API grupy OLX służy tylko do wystawiania własnych ogłoszeń, a regulamin
+  zabrania wykorzystywania treści serwisu. Przy ogłoszeniu biura sprawdzaj
   też biuro (siedziba, staż, umowa pośrednictwa, prowizja), jak w punkcie 6 raportu.
 * `skrypty/02_analiza.py` liczy wskaźniki przestrzenne. Potrzebuje danych Overture Maps
   (`skrypty/01_pobierz_overture.py`) i kafli Copernicus DEM GLO-30 (komendy w `README.md`).

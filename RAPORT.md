@@ -48,9 +48,10 @@ przed zakupem.*
 7. **Aktualne oferty (13.12.2026):** w budżecie są m.in. działka 843 m² z MPZP, wodą, prądem
    i kanalizacją w Dziemionnie za 75 tys. zł (89 zł/m², w ogłoszeniu dopisek „Rezerwacja”), trzy
    działki 830–1329 m² w Januszkowie za 83–120 tys. zł (90–100 zł/m²) i działka 832 m² z WZ
-   w Dąbrowie Wielkiej za 58 tys. zł (70 zł/m²). Otodomu nie da się legalnie podpiąć automatycznie
-   (nie ma publicznego API), więc wybrane oferty są w `dane/oferty.csv` i na stronie www, a nowe
-   najlepiej łapać powiadomieniami z portali (punkt 6).
+   w Dąbrowie Wielkiej za 58 tys. zł (70 zł/m²). Otodom ma API tylko dla ogłoszeniodawców (do
+   wystawiania własnych ofert), więc cudzych ogłoszeń nie da się legalnie pobierać automatycznie.
+   Wybrane oferty są w `dane/oferty.csv` i na stronie www, a nowe najlepiej łapać powiadomieniami
+   z portali (punkt 6).
 
 ## Jak to policzyłem
 
@@ -493,9 +494,19 @@ z mojego środowiska), więc mogły się zmienić albo zniknąć. Pełna lista j
 
 ### 6.1. Czy da się podpiąć Otodom?
 
-* **Nie ma publicznego API do pobierania ogłoszeń.** Otodom ma API i import XML dla biur i ich
-  programów CRM, ale służą one do wystawiania ofert, a dostęp daje dział partnerski
-  ([partner.otodom.pl](https://partner.otodom.pl)).
+* **Otodom ma API, ale tylko dla ogłoszeniodawców.** To
+  [Real Estate API grupy OLX](https://developer.olxgroup.com/docs/overview), wspólne dla Otodom,
+  portugalskiego Imovirtual i rumuńskiej Storii. Pozwala wystawiać i zmieniać własne ogłoszenia,
+  wykupywać ich promowanie i odbierać na bieżąco zapytania od kupujących. Korzystają z niego programy
+  CRM biur (np. Asari CRM, Esti CRM; lista na [partner.otodom.pl](https://partner.otodom.pl)).
+  Aplikację rejestruje firma, a każdy użytkownik Otodom musi ją osobno autoryzować (OAuth2).
+  W API nie ma wyszukiwania cudzych ogłoszeń ani pisania do sprzedających, więc kupującemu nic nie
+  daje. Starszy import XML działa już tylko dla dotychczasowych partnerów.
+* **OLX ma podobne API dla partnerów** ([developer.olx.pl](https://developer.olx.pl/api/doc)): też do
+  zarządzania własnymi ogłoszeniami, a nie do przeszukiwania cudzych.
+* **Otodom Analytics** ([analytics.otodom.pl](https://analytics.otodom.pl/)) to zestawienia danych
+  rynkowych (ceny, podaż, popyt), w większości w płatnych pakietach dla deweloperów i biur.
+  Nie znalazłem do niego publicznego API i nie ma w nim pojedynczych ogłoszeń.
 * **Regulamin chroni treści ogłoszeń.** Regulamin dla biur zabrania wykorzystywania treści bez
   pisemnej zgody uprawnionych. Istnieją nieoficjalne „scrapery” (np. gotowe skrypty na Apify), ale
   omijają regulamin i często się psują, więc ich nie podpinałem.
@@ -779,6 +790,12 @@ python3 skrypty/03_ocena.py dane
   [Prawo.pl: projekt prowizji od jednej strony](https://www.prawo.pl/biznes/prowizje-zaplaci-tylko-jedna-strona-transakcji,1559805.html)
 
 **Ogłoszenia, biura i przetargi**
+* API: [OLX Group Developer Hub: Real Estate API](https://developer.olxgroup.com/docs/overview),
+  [obsługiwane serwisy (Otodom)](https://developer.olxgroup.com/docs/supported-sites),
+  [autoryzacja OAuth2](https://developer.olxgroup.com/docs/authorization-flow),
+  [warunki korzystania z RE API](https://developer.olxgroup.com/static/terms_end_conditions/re_api-en.pdf),
+  [Otodom XML](https://developer.olxgroup.com/docs/xml-otodom-poland),
+  [API OLX dla partnerów](https://developer.olx.pl/api/doc), [Otodom Analytics](https://analytics.otodom.pl/)
 * Otodom: [partner.otodom.pl (API i XML dla biur)](https://partner.otodom.pl),
   [regulamin dla biur](https://www.otodom.pl/regulamin/biura-nieruchomosci/), [regulamin](https://www.otodom.pl/regulamin),
   [konto: powiadomienia e-mail o nowych ofertach](https://www.otodom.pl/konto/korzysci/),
