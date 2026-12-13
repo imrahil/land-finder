@@ -25,10 +25,12 @@ przed zakupem.*
    kolei w pobliżu, sklep i szkoła ok. 3–4 km dalej (w Łabiszynie). Działki przy samym jeziorze
    (220–480 zł/m²) są ponad budżet.
    **Twoje ulubione działki w Smerzynie mieszczą się w budżecie:** biuro TARA z Żnina sprzedaje dwie
-   sąsiednie działki, 1042 m² za 100 000 zł (96 zł/m²) i 974 m² za 98 000 zł (101 zł/m²). Obie mają
-   pozwolenie na budowę z projektem domu, a to w gminie bez planu ogólnego najmocniejsza podstawa
-   zakupu. Przed rezerwacją sprawdź datę i przeniesienie pozwolenia oraz prawa do projektu
-   (część „Strzelce Górne kontra Smerzyn”).
+   sąsiednie działki, 409/34 (1042 m² za 100 000 zł, 96 zł/m²) i 409/35 (974 m² za 98 000 zł,
+   101 zł/m²). Obie mają pozwolenie na budowę z projektem domu, a to w gminie bez planu ogólnego
+   najmocniejsza podstawa zakupu. Wodociąg i prąd dochodzą do granicy działek, a jezioro jest ok. 520 m
+   dalej. Ok. 50 m od działek jest jednak mokradło ze stawem, a działki leżą tylko 1–2 m nad lustrem
+   wody. Przed rezerwacją zbadaj wodę gruntową i sprawdź datę i przeniesienie pozwolenia (część
+   „Strzelce Górne kontra Smerzyn”).
    **Strzelce Górne** (51. miejsce) kosztują ok. 175 zł/m², czyli ok. 75 % więcej niż budżet, a nawet
    najtańsze oferty (ok. 138 zł/m²) przekraczają go o ok. 40 %. Wygrywają dojazdem (28 min, autobus 95
    do tramwaju w Fordonie) i usługami na miejscu, ale mają przy zabudowie linie wysokiego napięcia
@@ -547,8 +549,8 @@ i pozwolenia na budowę):
 
 | Miejscowość (miejsce w rankingu) | Działka | Cena | Za m² | Podstawa zabudowy, media | Sprzedający | Ogłoszenie |
 |---|---:|---:|---:|---|---|---|
-| **Smerzyn (14.), Twoja działka** | 1042 m² | 100 000 zł | 96 zł | pozwolenie na budowę z projektem domu; prąd | TARA Nieruchomości | [strona biura](https://nieruchomoscitara.pl/oferta/dzialka-smerzyn-5362/) |
-| **Smerzyn (14.), działka obok** | 974 m² | 98 000 zł | 101 zł | pozwolenie na budowę z projektem domu; prąd | TARA Nieruchomości | [strona biura](https://nieruchomoscitara.pl/oferta/dzialka-smerzyn-5361/) |
+| **Smerzyn (14.), Twoja działka 409/34** | 1042 m² | 100 000 zł | 96 zł | pozwolenie na budowę z projektem domu; wodociąg i prąd przy granicy | TARA Nieruchomości | [strona biura](https://nieruchomoscitara.pl/oferta/dzialka-smerzyn-5362/) |
+| **Smerzyn (14.), Twoja działka 409/35** | 974 m² | 98 000 zł | 101 zł | pozwolenie na budowę z projektem domu; wodociąg i prąd przy granicy | TARA Nieruchomości | [strona biura](https://nieruchomoscitara.pl/oferta/dzialka-smerzyn-5361/) |
 | Oporówek (8.) | 1040 m² | 78 000 zł | 75 zł | WZ; prąd, woda | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-labiszyn-oporowek-1-040-m2-l8l7t6) |
 | Ojrzanowo (12.) | 1200 m² | 85 000 zł | 71 zł | WZ | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-labiszyn-ojrzanowo-1-200-m2-n8v6y0) |
 | Smerzyn (14.) | ok. 1040 m² | 130 000 zł | 125 zł, na granicy | WZ; w lesie, 500 m od jeziora | nie ustaliłem | [otodom](https://www.otodom.pl/pl/oferta/dzialka-bud-w-lesie-jezioro-plaza-stawy-ID4x3Og)\* |
@@ -680,21 +682,26 @@ i Januszkowo (26–27 min do centrum, ok. 95–100 zł/m²) oraz tańsze oferty 
 
 ### Twoje działki w Smerzynie (biuro TARA)
 
-*Stan na 13 grudnia 2026 r., według ogłoszeń na stronie biura i zdjęć z drona. Decyzji ani numerów
-działek nie widziałem. Twoje ogłoszenie z Otodom
-([ID4v0xC](https://www.otodom.pl/pl/oferta/dzialka-budowlana-w-smerzynie-ID4v0xC)) to najpewniej jedna
-z tych dwóch ofert; Otodom blokuje automatyczne sprawdzanie, więc dane pochodzą ze strony biura.*
+*Stan na 13 grudnia 2026 r. Źródła: ogłoszenia na stronie biura; z Geoportalu granice działek,
+ewidencja gruntów, sieci uzbrojenia, model terenu i ortofotomapa; mapy zagrożenia powodziowego ISOK;
+mapa OpenStreetMap. Liczby dla każdej działki są w [`dane/dzialki.csv`](dane/dzialki.csv), a obliczenia
+w [`skrypty/04_dzialka.py`](skrypty/04_dzialka.py). Twoje ogłoszenie z Otodom
+([ID4v0xC](https://www.otodom.pl/pl/oferta/dzialka-budowlana-w-smerzynie-ID4v0xC)) to najpewniej
+jedna z tych dwóch ofert. Decyzji (pozwolenia, WZ) nie widziałem.*
 
-| | Działka 1 | Działka 2 |
+| | Działka 409/34 | Działka 409/35 |
 |---|---|---|
 | Ogłoszenie biura | [nr 5362](https://nieruchomoscitara.pl/oferta/dzialka-smerzyn-5362/) | [nr 5361](https://nieruchomoscitara.pl/oferta/dzialka-smerzyn-5361/) |
-| Powierzchnia | 1042 m² | 974 m² |
+| Identyfikator działki | 041904_5.0016.409/34 | 041904_5.0016.409/35 |
+| Powierzchnia: ogłoszenie / z granic w Geoportalu | 1042 m² / ok. 1039 m² | 974 m² / ok. 972 m² |
+| Wymiary | ok. 24 × 42–47 m | ok. 20 × 47–51 m |
 | Cena | 100 000 zł | 98 000 zł |
 | Za m² | 96 zł, mieści się w budżecie | 101 zł, mieści się w budżecie |
 | Podstawa zabudowy | pozwolenie na budowę | pozwolenie na budowę |
-| Media według ogłoszenia | prąd (złącze na granicy działki) | prąd (złącze na granicy działki) |
 
 Obie razem: 2016 m² za 198 000 zł (98 zł/m²).
+
+![Działki 409/34 i 409/35 na ortofotomapie z mapą ewidencyjną (szerokość widoku ok. 320 m)](ilustracje/dzialki_409-34_409-35_blisko.jpg)
 
 Co już wiadomo:
 
@@ -705,47 +712,66 @@ Co już wiadomo:
   najmocniejsza podstawa zakupu, lepsza niż sama decyzja WZ.
 * **Cena.** 96–101 zł/m², czyli mniej niż typowa cena w Smerzynie (ok. 105 zł/m²) i wyraźnie mniej niż
   działka ok. 1040 m² z samą WZ, w lesie 500 m od jeziora, za 130 000 zł (125 zł/m², punkt 6.2).
-* **Położenie.** Według opisu ok. 1 km od Jeziora Smerzyńskiego, „na terenie, gdzie powstają domy”.
-  Na zdjęciach z drona działki leżą przy lesie, obok kilku nowych domów i drogi gruntowej. Dojazd
-  asfaltem, ostatni odcinek drogą gruntową. Pinezka na mapie biura stoi na południowym skraju wsi,
-  ok. 300 m od jeziora, więc jest raczej przybliżona.
-* **Cisza.** Od pinezki biura: droga ekspresowa ok. 10 km, linia WN ok. 4 km, najbliższa turbina
-  wiatrowa ok. 6,6 km, korytarz lotniska ok. 16 km. Według danych dla wsi w promieniu 1,5 km nie ma
-  chlewni. Przesunięcie o kilkaset metrów tego nie zmienia. Dojazd jak dla wsi: 36 min do centrum
-  i 28 min na lotnisko (poza szczytem).
+* **Położenie.** Działki leżą na północnym skraju Smerzyna, ok. 400 m od środka wsi, na nowym osiedlu
+  ok. 30 działek z podziału działki 409. Kilka domów już stoi, najbliższy ok. 35 m od działek, a na
+  wschód od osiedla jest pole uprawne. Jezioro Smerzyńskie jest ok. 520 m dalej, czyli bliżej niż
+  „ok. 1 km” z ogłoszenia. Pinezka na mapie biura stoi ok. 1,3 km na południe od działek.
+* **Obręb i adres.** W ewidencji działki leżą w obrębie Załachowo i tak będzie w dokumentach
+  (pozwolenie, akt notarialny). Sąsiednie domy mają jednak adresy „Smerzyn 133” i „Smerzyn 138”.
+* **Media.** Wodociąg i kabel energetyczny biegną drogą dojazdową i kończą się przy granicy działek,
+  tam stoi też złącze energetyczne. Sieci kanalizacyjnej w pobliżu nie ma: najbliższy przewód
+  kanalizacyjny w GESUT (ok. 75 m) to krótki odcinek przy sąsiednim domu, a nie sieć w drodze. Potrzebne
+  będzie szambo albo przydomowa oczyszczalnia. Najbliższy gazociąg w GESUT jest ok. 165 m dalej, przy
+  głównej drodze, ale projekt domu zakłada pompę ciepła.
+* **Planowanie.** Działki nie są objęte MPZP, najbliższy plan jest ok. 2,8 km dalej. Na mapie
+  ewidencyjnej to najpewniej grunty orne klasy V (RV): przy glebach mineralnych nie trzeba ich
+  wyłączać z produkcji rolnej.
+* **Powódź.** Działki leżą poza obszarami zagrożenia powodziowego ISOK. Najbliższy, w dolinie Noteci,
+  jest ok. 2,4 km dalej.
+* **Cisza.** Droga ekspresowa ok. 9 km, linia WN ok. 4 km, najbliższa turbina wiatrowa ok. 7,6 km,
+  strefy lotniska ok. 14 km. Według danych dla wsi w promieniu 1,5 km nie ma chlewni. Dojazd jak dla
+  wsi: 36 min do centrum i 28 min na lotnisko (poza szczytem).
 * **Biuro.** TARA sprzedaje obie działki na wyłączność, więc kupujesz przez biuro (punkt 6.3).
+
+![Okolica działek: mokradła i staw na północy, Jezioro Smerzyńskie na południowym zachodzie (szerokość widoku ok. 1,4 km)](ilustracje/dzialki_409-34_409-35_okolica.jpg)
 
 Do sprawdzenia przed rezerwacją:
 
-1. **Data pozwolenia.** Pozwolenie wygasa, jeśli budowy nie rozpoczęto w ciągu 3 lat od dnia, w którym
+1. **Woda gruntowa i mokradło.** Ok. 50 m na północ od działek jest staw (ok. 0,4 ha) w szuwarach,
+   część większego kompleksu mokradeł i torfowisk. Działki leżą na 82,3–82,8 m n.p.m., czyli tylko
+   ok. 2 m nad lustrem stawu (80,7 m) i ok. 1 m nad lustrem jeziora (81,5 m). Woda gruntowa może więc
+   być płytko.
+   * Zamów badanie gruntu z pomiarem wody gruntowej, najlepiej wiosną.
+   * Projekt domu nie ma piwnicy, i dobrze.
+   * Przy płytkiej wodzie przydomowa oczyszczalnia z drenażem może nie przejść, bo zwykle wymaga
+     ok. 1,5 m od dna drenażu do najwyższego poziomu wody gruntowej. Zostałoby wtedy szambo, które
+     trzeba zakotwić w gruncie, i stały koszt wywozu (punkt 5.9).
+   * Latem przy mokradle będą komary.
+2. **Data pozwolenia.** Pozwolenie wygasa, jeśli budowy nie rozpoczęto w ciągu 3 lat od dnia, w którym
    decyzja stała się ostateczna (art. 37 Prawa budowlanego). Poproś o kopię decyzji z tą datą. Jeśli
    termin jest blisko, ustal, kto i kiedy formalnie rozpocznie budowę (wpis w dzienniku budowy).
-2. **Przeniesienie pozwolenia.** Starosta przenosi pozwolenie na nowego inwestora za zgodą obecnego
+3. **Przeniesienie pozwolenia.** Starosta przenosi pozwolenie na nowego inwestora za zgodą obecnego
    (art. 40 Prawa budowlanego). Zapisz w umowie przedwstępnej, że sprzedający tę zgodę da.
-3. **Prawa do projektu.** Kupując działkę, nie dostajesz automatycznie praw autorskich do projektu.
+4. **Prawa do projektu.** Kupując działkę, nie dostajesz automatycznie praw autorskich do projektu.
    Potrzebujesz zgody autora na budowę według projektu i na zmiany. Przed budową trzeba też zamówić
    projekt techniczny (urząd go nie zatwierdza), zwykle u tego samego projektanta. Zapytaj o koszt.
-4. **Decyzja WZ.** W Smerzynie nie znalazłem MPZP, więc pozwolenie wydano najpewniej na podstawie
-   WZ. Poproś też o nią: jeśli zechcesz inny dom, nowy projekt musi się zmieścić w tej WZ, bo nowej
-   gmina teraz nie wyda.
-5. **Obie działki naraz.** Każda ma osobne pozwolenie na osobny dom. Jeśli chcesz jeden dom i duży
+5. **Decyzja WZ.** Działki nie są objęte MPZP, więc pozwolenie wydano najpewniej na podstawie WZ.
+   Poproś też o nią: jeśli zechcesz inny dom, nowy projekt musi się zmieścić w tej WZ, bo nowej gmina
+   teraz nie wyda.
+6. **Obie działki naraz.** Każda ma osobne pozwolenie na osobny dom. Jeśli chcesz jeden dom i duży
    ogród, postaw dom na jednej działce zgodnie z jej pozwoleniem, a drugą zostaw na ogród. Dom
    w innym miejscu albo na połączonych działkach wymaga nowego pozwolenia zgodnego z WZ.
-6. **Staw obok.** Na zdjęciach z drona w pobliżu działek widać staw w niecce, być może dawne
-   wyrobisko. Sprawdź, do kogo należy i jak blisko jest granicy. Zrób badanie gruntu: lustro wody
-   w stawie podpowiada, jak płytko może być woda gruntowa (ważne przy fundamentach, szambie
-   i oczyszczalni).
-7. **Woda i ścieki.** Ogłoszenie wymienia tylko prąd. Projekt zagospodarowania z pozwolenia pokazuje,
-   skąd będzie woda i dokąd ścieki: jeśli to szambo albo przydomowa oczyszczalnia, dolicz
-   5–25 tys. zł (punkt 5.9).
-8. **Dojazd.** Sprawdź, czy gruntowy odcinek to droga gminna, czy prywatna, i czy w cenie jest udział
-   w niej albo służebność.
+7. **Las od północy.** Działki graniczą z gruntem leśnym (Ls), a dom zwykle musi stać co najmniej
+   12 m od granicy lasu (§ 271 warunków technicznych). Sprawdź na zatwierdzonym projekcie
+   zagospodarowania, czy to uwzględniono. Działki porastają młode sosny: wycinkę drzew o obwodzie pnia
+   ponad 50 cm (mierzonym 5 cm nad ziemią) trzeba zgłosić burmistrzowi Łabiszyna.
+8. **Droga dojazdowa.** To osobna działka 409/19 (ok. 0,64 ha), droga wewnętrzna i gruntowa. Gmina
+   utrzymuje taką drogę tylko wtedy, gdy jest jej właścicielem. Zapytaj, do kogo należy i czy w cenie
+   jest udział w niej albo prawo przejazdu.
 9. **Koszty zakupu.** Gdy sprzedaje osoba prywatna, dochodzi 2 % PCC (2 tys. zł za jedną działkę,
    ok. 4 tys. zł za obie), notariusz i sąd (ok. 2 tys. zł za akt) oraz ewentualna prowizja biura.
    Zanim podpiszesz protokół oględzin albo umowę z biurem, zapytaj, czy i ile płaci kupujący
    (punkt 5.9).
-10. **Położenie działki.** Poproś o numery działek i sprawdź je na Geoportalu: granice, odległość od
-    stawu i lasu oraz mapy zagrożenia powodziowego (ISOK).
 
 ## Alternatywy warte obejrzenia
 
@@ -791,6 +817,8 @@ Do sprawdzenia przed rezerwacją:
    **Dostęp do drogi publicznej**: bezpośredni albo przez służebność lub udział w drodze wewnętrznej.
 3. **Woda:** mapy zagrożenia powodziowego ([Hydroportal](https://wody.isok.gov.pl/imap_kzgw/?gpmap=gpMZP)),
    badanie geotechniczne (poziom wody gruntowej, torfy, nośność), dla działek przy skarpach baza osuwisk SOPO.
+   Na ortofotomapie i w modelu terenu sprawdź, czy obok nie ma mokradeł i oczek wodnych, i o ile działka
+   leży wyżej od nich.
 4. **Media:** woda (ciśnienie latem), kanalizacja albo szambo / przydomowa oczyszczalnia, warunki
    przyłączenia prądu i gazu. Uzbrojenie terenu sprawdzisz na geoportalu (GESUT).
 5. **Hałas:** wizyta wieczorem i wcześnie rano (pociągi towarowe, ruch na DW i DK), w dzień
@@ -821,6 +849,10 @@ Do sprawdzenia przed rezerwacją:
   i opisu linii energetycznych.
 * **Statusy planów ogólnych** pochodzą z rejestrów i serwisów zbierających dane. Przed decyzją
   potwierdź je w BIP gminy.
+* **Pomiary dla działek 409/34 i 409/35** są przybliżone. Odległości od wody, lasu i budynków
+  mierzyłem na kafelkach OSM (ok. 1,4 m na piksel), od sieci na obrazach GESUT (0,6 m na piksel), a staw
+  na północ od działek, którego nie ma w OSM, na ortofotomapie. Ewidencja i GESUT pokazują stan bazy
+  powiatu, nie terenu: przed zakupem zamów mapę do celów projektowych i wypis z ewidencji.
 
 ## Pliki i jak odtworzyć wyniki
 
@@ -832,6 +864,9 @@ Do sprawdzenia przed rezerwacją:
   też Copernicus DEM GLO-30, kafle N52/N53 × E017/E018).
 * [`skrypty/03_ocena.py`](skrypty/03_ocena.py): łączy wskaźniki z cenami i planami, liczy ranking
   i tworzy mapę. Tu zmienisz wagi kryteriów i budżet (`BUDZET_ZL_M2`).
+* [`skrypty/04_dzialka.py`](skrypty/04_dzialka.py): sprawdza konkretne działki ewidencyjne w usługach
+  Geoportalu i ISOK oraz na mapie OSM. Zapisuje [`dane/dzialki.csv`](dane/dzialki.csv) i ortofotomapy
+  w [`ilustracje/`](ilustracje/).
 * [`CLAUDE.md`](CLAUDE.md): Twoje wytyczne (kryteria, budżet, faworyci) dla kolejnych analiz.
 
 ```bash
@@ -841,6 +876,7 @@ python3 skrypty/01_pobierz_overture.py /tmp/ov
 # (https://copernicus-dem-30m.s3.amazonaws.com)
 python3 skrypty/02_analiza.py /tmp/ov /tmp/dem dane
 python3 skrypty/03_ocena.py dane
+python3 skrypty/04_dzialka.py dane ilustracje 041904_5.0016.409/34 041904_5.0016.409/35
 ```
 
 ## Źródła
@@ -917,6 +953,13 @@ python3 skrypty/03_ocena.py dane
 * Powiadomienia z wielu portali: [OnGeo: powiadomienia](https://www.blog.ongeo.pl/powiadomienia-o-nowych-ogloszeniach),
   [kb.pl: szukanie na kilku portalach naraz](https://kb.pl/prawo/kupno-sprzedaz-nieruchomosci/jak-szukac-mieszkania-na-kilku-portalach-naraz-i-nie-przegapic-ogloszen-_wp26/),
   [Antyweb: LZX](https://antyweb.pl/lzx-monitorowanie-ogloszen-na-olx-czy-aukcji-na-allegro)
+* Działki 409/34 i 409/35: Geoportal.gov.pl (GUGiK): [granice działek (ULDK)](https://uldk.gugik.gov.pl/),
+  [model terenu (NMT)](https://services.gugik.gov.pl/nmt/), [adresy PRG](https://services.gugik.gov.pl/uug/),
+  ortofotomapa oraz krajowe integracje ewidencji gruntów, sieci uzbrojenia (GESUT) i planów miejscowych;
+  ewidencja i GESUT ze Starostwa Powiatowego w Żninie (opublikowane 12.12.2026);
+  [mapy zagrożenia powodziowego ISOK](https://wody.isok.gov.pl/imap_kzgw/?gpmap=gpMZP);
+  [warunki techniczne, § 271 (odległość od lasu)](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20020750690),
+  [ustawa o ochronie przyrody, art. 83f (wycinka drzew)](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20040920880)
 * Biuro TARA: [oferty na stronie biura](https://nieruchomoscitara.pl/oferty/), [działka 1042 m²](https://nieruchomoscitara.pl/oferta/dzialka-smerzyn-5362/),
   [działka 974 m²](https://nieruchomoscitara.pl/oferta/dzialka-smerzyn-5361/), [ogłoszenie na Otodom (ID4v0xC)](https://www.otodom.pl/pl/oferta/dzialka-budowlana-w-smerzynie-ID4v0xC),
   [profil na Otodom](https://www.otodom.pl/pl/firmy/biura-nieruchomosci/biuro-posrednictwa-w-obrocie-nieruchomosciami-tara-maria-rogaczewska-ID10581016),

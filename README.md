@@ -21,8 +21,9 @@ działa po jednorazowym włączeniu GitHub Pages, zob. [Strona www](#strona-www)
   na granicy budżetu: typowo ok. 130 zł/m², oferty od ok. 87 zł/m².
 * **Smerzyn mieści się w budżecie** (ok. 105 zł/m², 8. miejsce z 30 miejscowości w budżecie): cisza,
   las i jezioro, ale 36 min do centrum poza szczytem. Twoje ulubione działki w Smerzynie (biuro TARA,
-  1042 m² za 100 000 zł i 974 m² obok za 98 000 zł) mieszczą się w budżecie i mają pozwolenie na budowę
-  z projektem domu. **Strzelce Górne** (ok. 175 zł/m²) przekraczają
+  409/34 za 100 000 zł i 409/35 obok za 98 000 zł) mieszczą się w budżecie i mają pozwolenie na budowę
+  z projektem domu. Wodociąg i prąd dochodzą do ich granicy, ale ok. 50 m dalej jest mokradło ze stawem:
+  przed zakupem zbadaj wodę gruntową. **Strzelce Górne** (ok. 175 zł/m²) przekraczają
   budżet o ok. 75 %. Mają lepszy dojazd (28 min) i usługi na miejscu.
 * **Aktualne oferty** (13.12.2026), np. działka 958 m² z MPZP, kanalizacją i wodociągiem w Dziemionnie
   za 91 tys. zł od właściciela (95 zł/m²): 44 wybrane ogłoszenia są w [`dane/oferty.csv`](dane/oferty.csv),
@@ -42,9 +43,10 @@ działa po jednorazowym włączeniu GitHub Pages, zob. [Strona www](#strona-www)
 | [`CLAUDE.md`](CLAUDE.md) | Twoje wytyczne do kolejnych analiz: kryteria, budżet, faworyci, forma wyników |
 | [`dane/`](dane/README.md) | ranking, wskaźniki dla 122 miejscowości, ceny, statusy planów ogólnych, mapy GeoJSON |
 | [`dane/oferty.csv`](dane/oferty.csv) | wybrane ogłoszenia działek (cena, powierzchnia, podstawa zabudowy, biuro, link), z datą sprawdzenia |
+| [`dane/dzialki.csv`](dane/dzialki.csv), [`ilustracje/`](ilustracje/) | sprawdzone konkretne działki (Geoportal, ISOK, OSM) i ich ortofotomapy |
 | [`dane/miejscowosci.geojson`](dane/miejscowosci.geojson) | mapa ocen (GitHub wyświetla ją interaktywnie) |
 | [`dane/warstwy.geojson`](dane/warstwy.geojson) | mapa: drogi ekspresowe, S10 w budowie, linie WN, wiatraki, korytarze lotniska |
-| [`skrypty/`](skrypty/) | pobieranie danych (Overture Maps), analiza przestrzenna i ranking (Python) |
+| [`skrypty/`](skrypty/) | pobieranie danych (Overture Maps), analiza przestrzenna, ranking i sprawdzanie działek (Python) |
 | [`strona/`](strona/README.md) | strona www raportu (React + Vite + Leaflet), publikowana na GitHub Pages |
 | [`.github/workflows/`](.github/workflows/) | CI (lint, testy, build, aktualność danych) i publikacja strony z gałęzi `main` |
 
@@ -56,6 +58,7 @@ python3 skrypty/01_pobierz_overture.py /tmp/ov          # dane Overture Maps (an
 # kafle Copernicus DEM GLO-30 (N52/N53 × E017/E018) do /tmp/dem
 python3 skrypty/02_analiza.py /tmp/ov /tmp/dem dane      # wskaźniki przestrzenne
 python3 skrypty/03_ocena.py dane                         # ranking i mapa (tu zmienisz wagi i budżet)
+python3 skrypty/04_dzialka.py dane ilustracje 041904_5.0016.409/34 041904_5.0016.409/35   # konkretne działki
 ```
 
 ## Strona www

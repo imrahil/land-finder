@@ -13,6 +13,7 @@ Stan na grudzień 2026. Opis metody i wnioski są w [`../RAPORT.md`](../RAPORT.m
 | [`plany_ogolne.csv`](plany_ogolne.csv) | Status planów ogólnych gmin (ważny dla warunków zabudowy) | zebrane ręcznie |
 | [`oferty.csv`](oferty.csv) | Wybrane ręcznie ogłoszenia działek z linkami i datą sprawdzenia (czyta je strona www) | zebrane ręcznie |
 | [`parametry.json`](parametry.json) | Budżet, progi „mieści się / na granicy”, wagi i faworyci użyte w ocenie (czyta je strona www) | `skrypty/03_ocena.py` |
+| [`dzialki.csv`](dzialki.csv) | Sprawdzone konkretne działki ewidencyjne: granice, wysokość, odległości, sieci, MPZP, powódź | `skrypty/04_dzialka.py` |
 
 Kolory na mapie `miejscowosci.geojson`: ciemnozielony ≥ 82 pkt, jasnozielony 78–81, żółty 74–77,
 pomarańczowy 70–73, czerwony < 70, szary = dzielnica Bydgoszczy lub przysiółek poza rankingiem.
@@ -94,3 +95,27 @@ z państwowego rejestru granic (PRG, GUGiK);
 Copernicus DEM GLO-30 © DLR e.V. 2010–2014 i © Airbus Defence and Space GmbH 2014–2018,
 udostępniony w ramach programu Copernicus przez Unię Europejską i ESA.
 Ceny i statusy planów pochodzą z serwisów podanych w kolumnach `zrodla`.
+
+## Kolumny `dzialki.csv`
+
+Jeden wiersz na działkę ewidencyjną sprawdzoną skryptem `skrypty/04_dzialka.py` (usługi Geoportalu
+i ISOK oraz mapa OSM). Ortofotomapy z granicami działek są w [`../ilustracje/`](../ilustracje/).
+Odległości są mierzone od granicy działki i są przybliżone (kafle OSM ok. 1,4 m na piksel, obrazy GESUT
+0,6 m na piksel). Puste pole odległości znaczy: brak w zasięgu pomiaru.
+
+| Kolumna | Znaczenie |
+|---|---|
+| `identyfikator`, `dzialka`, `obreb`, `gmina`, `powiat` | identyfikator działki z ewidencji (TERYT gminy, numer obrębu, numer działki) i jej opis z usługi ULDK |
+| `miejscowosc`, `adres_m` | miejscowość najbliższego punktu adresowego PRG i odległość od niego [m] |
+| `miejsce_w_rankingu` | miejsce tej miejscowości w `ranking.csv` |
+| `pole_m2`, `szerokosc_m`, `dlugosc_m` | powierzchnia z granic działki (może się różnić od ewidencji o ok. 0,3 %), najkrótszy i najdłuższy bok |
+| `lat`, `lon` | środek działki (WGS84) |
+| `wys_min_m`, `wys_max_m` | najniższy i najwyższy punkt (narożniki i środek) według NMT GUGiK [m n.p.m.] |
+| `jezioro_m`, `jezioro_wys_m` | odległość od największego zbiornika wodnego na mapie OSM w promieniu ok. 0,9 km i wysokość jego lustra według NMT |
+| `woda_m`, `las_m`, `budynek_m` | odległość od najbliższej wody (≥ 150 m²), lasu i budynku na mapie OSM; oczek wodnych spoza OSM tu nie ma |
+| `uzytek` | oznaczenie użytku z ewidencji, jeśli powiat udostępnia je w usłudze (dla powiatu żnińskiego puste) |
+| `wodociag_m`, `kanalizacja_m`, `energetyka_m`, `gaz_m` | odległość od najbliższego przewodu w GESUT do 300 m (przewód może być przyłączem przy sąsiednim domu, a nie siecią w drodze: sprawdź na mapie) |
+| `mpzp`, `mpzp_m` | czy działka jest objęta MPZP i odległość od najbliższej granicy planu (do 3 km) |
+| `powodz_m` | odległość od obszaru zagrożenia powodziowego z map ISOK (do 4 km) |
+| `droga_ekspresowa_km`, `linia_WN_km`, `turbina_km`, `lotnisko_km` | odległości od warstw z `warstwy.geojson` (lotnisko: pas, korytarze i strefy niskich przelotów) |
+| `sprawdzono` | data pomiaru |

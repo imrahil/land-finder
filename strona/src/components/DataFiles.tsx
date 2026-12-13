@@ -8,6 +8,7 @@ const DESCRIPTIONS: Record<string, string> = {
   'ceny_gminy.csv': 'Ceny działek w gminach, ze źródłami',
   'plany_ogolne.csv': 'Statusy planów ogólnych gmin',
   'oferty.csv': 'Wybrane ogłoszenia działek, z datą sprawdzenia i linkami',
+  'dzialki.csv': 'Sprawdzone działki ewidencyjne: granice, wysokość, odległości, sieci, MPZP, powódź',
   'miejscowosci.geojson': 'Miejscowości z oceną (GeoJSON, np. do QGIS)',
   'warstwy.geojson': 'Drogi ekspresowe, linie WN, wiatraki i korytarze lotniska (GeoJSON)',
   'parametry.json': 'Budżet, progi i wagi użyte w ocenie',
@@ -42,7 +43,8 @@ export function DataFiles({ files }: { files: DataFile[] }) {
         Dane przestrzenne: © Overture Maps Foundation, w tym © współtwórcy OpenStreetMap (ODbL) i punkty adresowe
         PRG (GUGiK); Copernicus DEM GLO-30 © DLR e.V. 2010–2014 i © Airbus Defence and Space GmbH 2014–2018
         (program Copernicus UE i ESA). Ceny: ogłoszenia (adresowo.pl, otodom.pl, domiporta.pl) i Rejestr Cen
-        Nieruchomości (przez dzialkopedia.pl); szczegółowe źródła są w raporcie.
+        Nieruchomości (przez dzialkopedia.pl). Działki: Geoportal.gov.pl (GUGiK), Starostwo Powiatowe w Żninie
+        i mapy zagrożenia powodziowego ISOK; szczegółowe źródła są w raporcie.
       </p>
     </div>
   )

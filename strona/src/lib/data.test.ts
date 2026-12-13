@@ -11,6 +11,7 @@ import type { Params } from '../types'
 
 // The real files from the repository root, so a change in what skrypty/03_ocena.py writes
 // (or in RAPORT.md) breaks the tests rather than the published site.
+const images = Object.keys(import.meta.glob('../../../ilustracje/*.{jpg,png}')).map((path) => path.replace('../../../', ''))
 const params = JSON.parse(parametersJson) as Params
 const places = parseCsvRecords(rankingCsv).map(toPlace)
 const ranked = places.filter((place) => place.ranked)
@@ -84,6 +85,16 @@ describe('RAPORT.md', () => {
 
   it('has the summary section the home page shows', () => {
     expect(extractSection(report, 'W skrócie')).toMatch(/budżet/)
+  })
+
+  it('only shows images that are in ilustracje/ (the site copies them from there)', () => {
+    const shown = [...reportMarkdown.matchAll(/!\[[^\]]*\]\(([^)\s]+)\)/g)].map((match) => match[1])
+
+    expect(shown.length).toBeGreaterThan(0)
+
+    for (const path of shown) {
+      expect(images, path).toContain(path)
+    }
   })
 
   it('has a table of contents with the favourites comparison and the sources', () => {

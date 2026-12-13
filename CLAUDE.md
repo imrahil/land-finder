@@ -30,7 +30,8 @@ pod względem:
   znakami, także w zdaniach (np. „wieś Strzelce Górne”, „w miejscowości Strzelce Górne”). Nie myl jej
   z sąsiednią wsią Strzelce Dolne.
 * **Smerzyn**: gmina Łabiszyn, powiat żniński, na południe od Bydgoszczy. Ulubione działki: dwie
-  sąsiednie działki biura TARA z Żnina (1042 m² i 974 m², z pozwoleniem na budowę; `dane/oferty.csv`).
+  sąsiednie działki biura TARA z Żnina, 409/34 (1042 m²) i 409/35 (974 m²) w obrębie Załachowo,
+  z pozwoleniem na budowę (`dane/oferty.csv`, `dane/dzialki.csv`).
 * Faworytów zawsze porównuj z najlepszymi miejscowościami w budżecie.
 
 ## Forma wyników
@@ -53,6 +54,10 @@ pod względem:
   nie obchodź tego, tylko sprawdzaj przez wyszukiwarkę i inne portale (Adresowo, Domiporta),
   a w kolumnie `zrodlo` zapisz, skąd wiesz. Przy ogłoszeniu biura sprawdzaj
   też biuro (siedziba, staż, umowa pośrednictwa, prowizja), jak w punkcie 6 raportu.
+* Konkretne działki sprawdzaj skryptem `skrypty/04_dzialka.py dane ilustracje <identyfikatory działek>`
+  (granice, wysokość, odległości, GESUT, MPZP, mapy ISOK; wyniki w `dane/dzialki.csv`, ortofotomapy
+  w `ilustracje/`). Hosty usług są w nagłówku skryptu. Overpass API nie działa przez proxy środowiska
+  w chmurze, dlatego skrypt mierzy odległości na kafelkach OSM.
 * `skrypty/02_analiza.py` liczy wskaźniki przestrzenne. Potrzebuje danych Overture Maps
   (`skrypty/01_pobierz_overture.py`) i kafli Copernicus DEM GLO-30 (komendy w `README.md`).
 * Po zmianie danych, wag albo budżetu zaktualizuj tabele i wnioski w `RAPORT.md` i `README.md`.
@@ -63,8 +68,8 @@ pod względem:
 
 * Kod strony jest w `strona/`: React + Vite + TypeScript + Tailwind 4, mapa Leaflet. Konfiguracja
   i styl jak w innych repozytoriach właściciela (np. hex-lights, dice-and-digits).
-* Strona nie ma własnej kopii danych: `strona/scripts/kopiuj-dane.mjs` kopiuje `RAPORT.md` i `dane/`
-  do `strona/public/` przed `npm run dev`, `build` i `e2e`. Strona czyta `dane/ranking.csv`
+* Strona nie ma własnej kopii danych: `strona/scripts/kopiuj-dane.mjs` kopiuje `RAPORT.md`, `dane/`
+  i `ilustracje/` (obrazki z raportu) do `strona/public/` przed `npm run dev`, `build` i `e2e`. Strona czyta `dane/ranking.csv`
   (`src/lib/places.ts`), `dane/oferty.csv` (`src/lib/offers.ts`), `dane/parametry.json`,
   `dane/warstwy.geojson` i `RAPORT.md`. Po zmianie
   kolumn albo nagłówków raportu popraw stronę: test `src/lib/data.test.ts` sprawdza prawdziwe pliki.

@@ -13,3 +13,4 @@ coverage
 # Copied from the repository root by scripts/kopiuj-dane.mjs before every dev/build/e2e run.
 public/RAPORT.md
 public/dane
+public/ilustracje
