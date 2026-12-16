@@ -48,13 +48,15 @@ pod względem:
   do `dane/plany_ogolne.csv`. Potem uruchom `python3 skrypty/03_ocena.py dane` (ranking,
   `dane/ranking.csv`, mapa `dane/miejscowosci.geojson`).
 * Ciekawe ogłoszenia dopisuj do `dane/oferty.csv` (link, cena, powierzchnia, podstawa zabudowy,
-  sprzedający, data sprawdzenia; kolumny w `dane/README.md`). Nie pobieraj ogłoszeń z Otodom
-  automatycznie: Real Estate API grupy OLX służy tylko do wystawiania własnych ogłoszeń, a regulamin
-  zabrania wykorzystywania treści serwisu. Otodom blokuje też automatyczne sprawdzanie stron (403):
-  nie obchodź tego. Ogłoszeń znanych tylko z wyników wyszukiwarki nie dopisuj, bo szybko się
-  dezaktualizują (13.12.2026 większość była już nieaktualna albo w archiwum). Ogłoszenie z Otodom
-  dopisz dopiero wtedy, gdy sprawdzisz je na innym portalu (Adresowo, Domiporta) albo na stronie biura,
-  i zapisz to w kolumnie `zrodlo`. Przy każdej aktualizacji sprawdzaj, czy ogłoszenia są jeszcze
+  sprzedający, data sprawdzenia; kolumny w `dane/README.md`). Otodom sprawdzaj w przeglądarce
+  jak zwykły odwiedzający (test 16.12.2026: wyniki i ogłoszenia wczytują się bez blokady i konta),
+  w małej skali: miejscowości faworytów i najlepsze w budżecie, bez masowego pobierania i bez
+  obchodzenia ewentualnych blokad czy wyzwań (403, CAPTCHA). Real Estate API grupy OLX służy tylko
+  do wystawiania własnych ogłoszeń. Ogłoszeń znanych tylko z wyników wyszukiwarki nie dopisuj, bo
+  szybko się dezaktualizują (13.12.2026 większość była już nieaktualna albo w archiwum). Ogłoszenie
+  znalezione na Otodom dopisz dopiero wtedy, gdy sprawdzisz je na innym portalu (Adresowo,
+  Domiporta) albo na stronie biura, i zapisz to w kolumnie `zrodlo`; jeśli nie da się go tak
+  zweryfikować, zgłoś je właścicielowi w raporcie dziennym zamiast dopisywać. Przy każdej aktualizacji sprawdzaj, czy ogłoszenia są jeszcze
   aktywne (Adresowo: „Ogłoszenie usunięte” albo „wstrzymane”, Domiporta: archiwum), a nieaktywne
   usuwaj. Przy ogłoszeniu biura sprawdzaj
   też biuro (siedziba, staż, umowa pośrednictwa, prowizja), jak w punkcie 6 raportu.
