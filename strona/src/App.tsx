@@ -1,20 +1,23 @@
-import { useCallback, useMemo, useState } from 'react'
+import { useCallback, useEffect, useMemo, useState } from 'react'
 import { DataFiles } from './components/DataFiles'
 import { Footer } from './components/Footer'
-import { Header, Nav } from './components/Header'
+import { BottomNav, Header, Nav } from './components/Header'
 import { MapLegend, MapView } from './components/MapView'
 import { Offers } from './components/Offers'
 import { RankingTable } from './components/RankingTable'
 import { Report } from './components/Report'
 import { Summary } from './components/Summary'
 import { BudgetFilterControl, Section } from './components/ui'
+import { useRoute } from './hooks/useRoute'
 import { useSiteData } from './hooks/useSiteData'
 import { matchesBudget } from './lib/places'
+import { PAGES, routeHref } from './lib/routes'
 import type { BudgetFilter, Selection } from './types'
 
 export function App() {
   const state = useSiteData()
   const data = state.status === 'ready' ? state.data : null
+  const route = useRoute()
   const [budgetFilter, setBudgetFilter] = useState<BudgetFilter>('all')
   const [selection, setSelection] = useState<Selection | null>(null)
   const ranked = useMemo(() => data?.places.filter((place) => place.ranked) ?? [], [data])
@@ -24,7 +27,27 @@ export function App() {
     upToBorderline: ranked.filter((place) => matchesBudget(place, 'upToBorderline')).length,
   }), [ranked])
 
-  // From the ranking or the summary: show the place on the map, widening the filter if it hides it.
+  // A new subpage starts at the top; a report heading link lands on that heading.
+  useEffect(() => {
+    const label = PAGES.find((page) => page.id === route.page)?.label
+
+    document.title = route.page === 'podsumowanie'
+      ? 'Działka pod Bydgoszczą: gdzie szukać?'
+      : `${label} · Działka pod Bydgoszczą`
+
+    if (!data) {
+      return
+    }
+
+    if (route.anchor) {
+      document.getElementById(route.anchor)?.scrollIntoView({ block: 'start' })
+    } else {
+      window.scrollTo({ top: 0 })
+    }
+  }, [route, data])
+
+  // From the ranking, offers or summary: open the map subpage on that place,
+  // widening the filter if it would hide it.
   const selectFromList = useCallback((key: string) => {
     const place = data?.places.find((candidate) => candidate.key === key)
 
@@ -33,7 +56,7 @@ export function App() {
     }
 
     setSelection({ key, from: 'list' })
-    document.getElementById('mapa')?.scrollIntoView({ block: 'start' })
+    window.location.hash = routeHref('mapa')
   }, [data, budgetFilter])
 
   const selectFromMap = useCallback((key: string) => {
@@ -46,76 +69,106 @@ export function App() {
         params={data?.params ?? null}
         rankedCount={data ? ranked.length : null}
         gminaCount={data ? new Set(ranked.map((place) => place.gmina)).size : null}
+        compact={route.page !== 'podsumowanie'}
       />
-      <Nav />
-      <main className="mx-auto max-w-7xl px-4 pb-16 sm:px-6">
+      <Nav page={route.page} />
+      <main className="mx-auto max-w-7xl px-4 pb-24 sm:px-6 sm:pb-16">
         {state.status === 'loading' && <p className="py-16 text-center text-slate-500">Wczytuję dane…</p>}
         {state.status === 'error' && (
           <p role="alert" className="my-10 rounded-xl border border-rose-200 bg-rose-50 p-4 text-rose-800">
             Nie udało się wczytać danych: {state.message}
           </p>
         )}
-        {data && (
+        {data && route.page === 'podsumowanie' && (
           <>
-            <Section id="podsumowanie" title="Podsumowanie" description="Najlepsze miejscowości w budżecie i Twoi faworyci. Kliknij miejscowość, żeby zobaczyć ją na mapie.">
+            <Section id="podsumowanie" title="Podsumowanie" description="Najlepsze miejscowości w budżecie i Twoi faworyci. Dotknij miejscowości, żeby zobaczyć ją na mapie.">
               <Summary places={data.places} params={data.params} report={data.report} onSelect={selectFromList} />
             </Section>
-            <Section
-              id="mapa"
-              title="Mapa"
-              description="Kolor kropki to ocena łączna, obwódka pokazuje cenę wobec budżetu. Kliknij kropkę, żeby zobaczyć szczegóły."
-            >
-              <div className="mb-3">
-                <BudgetFilterControl value={budgetFilter} onChange={setBudgetFilter} counts={counts} />
-              </div>
-              <MapView
-                places={data.places}
-                layers={data.layers}
-                favourites={data.params.ulubione}
-                budgetFilter={budgetFilter}
-                selection={selection}
-                onSelect={selectFromMap}
-              />
-              <MapLegend params={data.params} />
-            </Section>
-            <Section
-              id="ranking"
-              title="Ranking"
-              description="Ocena łączna 0–100: cena 25 %, hałas 25 %, dojazd 25 %, woda i teren 15 %, inne uciążliwości 10 %. Kliknij nagłówek kolumny, żeby posortować."
-            >
-              <RankingTable
-                places={data.places}
-                favourites={data.params.ulubione}
-                budgetFilter={budgetFilter}
-                onBudgetFilterChange={setBudgetFilter}
-                counts={counts}
-                selectedKey={selection?.key ?? null}
-                onSelect={selectFromList}
-              />
-            </Section>
-            <Section
-              id="oferty"
-              title="Oferty"
-              description="Wybrane ogłoszenia działek w miejscowościach z czołówki rankingu i w okolicy Twoich faworytów. Cena za m² liczona z ceny i powierzchni z ogłoszenia. Kliknij miejscowość, żeby zobaczyć ją na mapie."
-            >
-              <Offers
-                offers={data.offers}
-                favourites={data.params.ulubione}
-                budgetFilter={budgetFilter}
-                onBudgetFilterChange={setBudgetFilter}
-                onSelectPlace={selectFromList}
-              />
-            </Section>
-            <Section id="raport" title="Raport">
-              <Report markdown={data.report} />
-            </Section>
-            <Section id="dane" title="Dane do pobrania" description="Pliki, z których zbudowano tę stronę, w wersji z gałęzi main.">
-              <DataFiles files={data.files} />
-            </Section>
+            <nav aria-label="Przejdź do" className="grid grid-cols-2 gap-3 pb-4 lg:grid-cols-4">
+              <PageCard page="mapa" title="Mapa" hint="Miejscowości w kolorach oceny" />
+              <PageCard page="ranking" title="Ranking" hint={`${ranked.length} miejscowości, filtry i sortowanie`} />
+              <PageCard page="oferty" title="Oferty" hint={`${data.offers.length} sprawdzonych ogłoszeń`} />
+              <PageCard page="raport" title="Raport" hint="Cała analiza ze spisem treści" />
+            </nav>
           </>
+        )}
+        {data && route.page === 'mapa' && (
+          <Section
+            id="mapa"
+            title="Mapa"
+            description="Kolor kropki to ocena łączna, obwódka pokazuje cenę wobec budżetu. Dotknij kropki, żeby zobaczyć szczegóły."
+          >
+            <div className="mb-3">
+              <BudgetFilterControl value={budgetFilter} onChange={setBudgetFilter} counts={counts} />
+            </div>
+            <MapView
+              places={data.places}
+              layers={data.layers}
+              favourites={data.params.ulubione}
+              budgetFilter={budgetFilter}
+              selection={selection}
+              onSelect={selectFromMap}
+            />
+            <MapLegend params={data.params} />
+          </Section>
+        )}
+        {data && route.page === 'ranking' && (
+          <Section
+            id="ranking"
+            title="Ranking"
+            description="Ocena łączna 0–100: cena 25 %, hałas 25 %, dojazd 25 %, woda i teren 15 %, inne uciążliwości 10 %. Dotknij miejscowości, żeby zobaczyć ją na mapie."
+          >
+            <RankingTable
+              places={data.places}
+              favourites={data.params.ulubione}
+              budgetFilter={budgetFilter}
+              onBudgetFilterChange={setBudgetFilter}
+              counts={counts}
+              selectedKey={selection?.key ?? null}
+              onSelect={selectFromList}
+            />
+          </Section>
+        )}
+        {data && route.page === 'oferty' && (
+          <Section
+            id="oferty"
+            title="Oferty"
+            description="Wybrane ogłoszenia działek w miejscowościach z czołówki rankingu i w okolicy Twoich faworytów. Cena za m² liczona z ceny i powierzchni z ogłoszenia. Dotknij miejscowości, żeby zobaczyć ją na mapie."
+          >
+            <Offers
+              offers={data.offers}
+              favourites={data.params.ulubione}
+              budgetFilter={budgetFilter}
+              onBudgetFilterChange={setBudgetFilter}
+              onSelectPlace={selectFromList}
+            />
+          </Section>
+        )}
+        {data && route.page === 'raport' && (
+          <Section id="raport" title="Raport">
+            <Report markdown={data.report} />
+          </Section>
+        )}
+        {data && route.page === 'dane' && (
+          <Section id="dane" title="Dane do pobrania" description="Pliki, z których zbudowano tę stronę, w wersji z gałęzi main.">
+            <DataFiles files={data.files} />
+          </Section>
         )}
       </main>
       <Footer />
+      <BottomNav page={route.page} />
     </div>
+  )
+}
+
+function PageCard({ page, title, hint }: { page: 'mapa' | 'ranking' | 'oferty' | 'raport', title: string, hint: string }) {
+  return (
+    <a
+      href={routeHref(page)}
+      className="rounded-xl border border-slate-200 bg-white p-4 hover:border-emerald-500 active:bg-emerald-50"
+    >
+      <span className="font-semibold text-slate-900">{title} →</span>
+      <span className="mt-1 block text-sm text-slate-500">{hint}</span>
+    </a>
   )
 }

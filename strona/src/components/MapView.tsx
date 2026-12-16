@@ -116,7 +116,7 @@ export function MapView({ places, layers, favourites, budgetFilter, selection, o
         dashArray: outline.dash,
       })
 
-      marker.bindPopup(popupHtml(place, favourite, rankedTotal), { maxWidth: 320 })
+      marker.bindPopup(popupHtml(place, favourite, rankedTotal), { maxWidth: 280 })
       marker.on('click', () => onSelectRef.current(place.key))
 
       if (favourite) {
@@ -153,7 +153,7 @@ export function MapView({ places, layers, favourites, budgetFilter, selection, o
       data-testid="map"
       role="region"
       aria-label="Mapa miejscowości"
-      className="h-[70vh] min-h-[420px] w-full rounded-xl border border-slate-200 bg-slate-100"
+      className="h-[62svh] min-h-[360px] w-full rounded-xl border border-slate-200 bg-slate-100 sm:h-[70vh] sm:min-h-[420px]"
     />
   )
 }

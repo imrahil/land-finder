@@ -2,8 +2,19 @@
 @plugin '@tailwindcss/typography';
 
 html {
-  /* Anchor links land below the sticky section bar. */
-  scroll-padding-top: 3.75rem;
+  /* Report heading links land below the sticky subpage bar. */
+  scroll-padding-top: 1rem;
+}
+
+@media (min-width: 40rem) {
+  html {
+    scroll-padding-top: 3.75rem;
+  }
+}
+
+body {
+  overflow-x: clip;
+  -webkit-tap-highlight-color: transparent;
 }
 
 body {
@@ -14,6 +25,11 @@ body {
 .prose .table-wrap {
   overflow-x: auto;
   margin-block: 1.25em;
+  -webkit-overflow-scrolling: touch;
+}
+
+.prose pre {
+  overflow-x: auto;
 }
 
 .prose .table-wrap table {

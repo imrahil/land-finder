@@ -24,10 +24,10 @@ describe('rewriteHref', () => {
     expect(rewriteHref('dane/')).toEqual({ href: `${REPO_URL}/tree/main/dane/`, external: true })
   })
 
-  it('turns links to report sections into anchors on the page', () => {
-    expect(rewriteHref('RAPORT.md#źródła')).toEqual({ href: '#zrodla', external: false })
-    expect(rewriteHref('RAPORT.md')).toEqual({ href: '#raport', external: false })
-    expect(rewriteHref('#Źródła')).toEqual({ href: '#zrodla', external: false })
+  it('turns links to report sections into report subpage addresses', () => {
+    expect(rewriteHref('RAPORT.md#źródła')).toEqual({ href: '#/raport/zrodla', external: false })
+    expect(rewriteHref('RAPORT.md')).toEqual({ href: '#/raport', external: false })
+    expect(rewriteHref('#Źródła')).toEqual({ href: '#/raport/zrodla', external: false })
   })
 })
 

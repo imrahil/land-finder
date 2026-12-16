@@ -2,7 +2,7 @@ import { expect, test } from '@playwright/test'
 
 test.beforeEach(async ({ page }) => {
   await page.goto('./')
-  await expect(page.getByTestId('ranking-table')).toBeVisible()
+  await expect(page.getByTestId('summary-favourites')).toBeVisible()
 })
 
 test('podsumowanie pokazuje budżet, najlepsze miejscowości w budżecie i obu faworytów', async ({ page }) => {
@@ -15,7 +15,24 @@ test('podsumowanie pokazuje budżet, najlepsze miejscowości w budżecie i obu f
   await expect(favourites).toContainText('Smerzyn')
 })
 
+test('podstrony mają własne adresy, a stare linki dalej działają', async ({ page }) => {
+  await page.getByRole('link', { name: 'Oferty', exact: true }).click()
+  await expect(page).toHaveURL(/#\/oferty$/)
+  await expect(page.getByTestId('offers-table')).toBeVisible()
+  await expect(page.getByTestId('ranking-table')).toHaveCount(0)
+
+  await page.goto('./#ranking')
+  await expect(page.getByTestId('ranking-table')).toBeVisible()
+
+  await page.goto('./#zrodla')
+  await expect(page.getByTestId('report')).toBeVisible()
+  await expect(page.locator('#zrodla')).toBeInViewport()
+})
+
 test('filtr „W budżecie” zostawia w rankingu tylko miejscowości w budżecie', async ({ page }) => {
+  await page.goto('./#/ranking')
+  await expect(page.getByTestId('ranking-table')).toBeVisible()
+
   const rows = page.getByTestId('ranking-row')
   const all = await rows.count()
 
@@ -29,6 +46,7 @@ test('filtr „W budżecie” zostawia w rankingu tylko miejscowości w budżeci
 })
 
 test('wyszukiwanie i sortowanie rankingu', async ({ page }) => {
+  await page.goto('./#/ranking')
   await page.getByPlaceholder('np. Smerzyn').fill('gorne')
   await expect(page.getByTestId('ranking-row')).toHaveCount(1)
   await expect(page.getByTestId('ranking-row')).toContainText('Strzelce Górne')
@@ -41,19 +59,24 @@ test('wyszukiwanie i sortowanie rankingu', async ({ page }) => {
   expect(prices).toEqual([...prices].sort((a, b) => a - b))
 })
 
-test('wybór miejscowości w rankingu pokazuje ją na mapie', async ({ page }) => {
+test('wybór miejscowości w rankingu otwiera podstronę mapy z dymkiem', async ({ page }) => {
+  await page.goto('./#/ranking')
   await page.getByTestId('ranking-row').filter({ hasText: 'Smerzyn' }).first().click()
+  await expect(page).toHaveURL(/#\/mapa$/)
   await expect(page.locator('.leaflet-popup-content')).toContainText('Smerzyn')
   await expect(page.locator('.leaflet-popup-content')).toContainText('mieści się w budżecie')
 })
 
 test('spis treści raportu prowadzi do rozdziału o faworytach', async ({ page }) => {
+  await page.goto('./#/raport')
   await page.getByTestId('report-toc').getByRole('link', { name: 'Strzelce Górne kontra Smerzyn' }).click()
-  await expect(page).toHaveURL(/#strzelce-gorne-kontra-smerzyn$/)
+  await expect(page).toHaveURL(/#\/raport\/strzelce-gorne-kontra-smerzyn$/)
   await expect(page.locator('#strzelce-gorne-kontra-smerzyn')).toBeInViewport()
 })
 
 test('pliki danych można pobrać', async ({ page, request }) => {
+  await page.goto('./#/dane')
+
   const href = await page.getByTestId('data-files').getByRole('link', { name: /ranking\.csv/ }).getAttribute('href')
   const response = await request.get(href ?? '')
 
@@ -62,6 +85,8 @@ test('pliki danych można pobrać', async ({ page, request }) => {
 })
 
 test('oferty pokazują cenę za m² i filtr budżetu działa także na nie', async ({ page }) => {
+  await page.goto('./#/oferty')
+
   const offers = page.getByTestId('offer-row')
   const all = await offers.count()
 
@@ -74,4 +99,27 @@ test('oferty pokazują cenę za m² i filtr budżetu działa także na nie', asy
   const budgets = await page.getByTestId('offer-budget').allInnerTexts()
 
   expect(budgets.every((text) => text.trim() === 'mieści się')).toBe(true)
+})
+
+test.describe('telefon', () => {
+  test.use({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true })
+
+  test('ranking i oferty jako karty, nawigacja na dole, bez przewijania w bok', async ({ page }) => {
+    await page.goto('./#/ranking')
+    await expect(page.getByTestId('ranking-card').first()).toBeVisible()
+    await expect(page.getByTestId('ranking-table')).toBeHidden()
+    await expect(page.getByTestId('bottom-nav')).toBeVisible()
+
+    const sideways = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)
+
+    expect(sideways).toBeLessThanOrEqual(1)
+
+    await page.getByTestId('bottom-nav').getByRole('link', { name: 'Oferty' }).click()
+    await expect(page).toHaveURL(/#\/oferty$/)
+    await expect(page.getByTestId('offer-card').first()).toBeVisible()
+    await expect(page.getByTestId('offers-table')).toBeHidden()
+
+    await page.getByTestId('bottom-nav').getByRole('link', { name: 'Mapa' }).click()
+    await expect(page.getByTestId('map')).toBeVisible()
+  })
 })

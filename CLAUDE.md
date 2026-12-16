@@ -71,7 +71,10 @@ pod względem:
 ## Strona www
 
 * Kod strony jest w `strona/`: React + Vite + TypeScript + Tailwind 4, mapa Leaflet. Konfiguracja
-  i styl jak w innych repozytoriach właściciela (np. hex-lights, dice-and-digits).
+  i styl jak w innych repozytoriach właściciela (np. hex-lights, dice-and-digits). Strona ma
+  podstrony pod adresami z `#` (`#/`, `#/mapa`, `#/ranking`, `#/oferty`, `#/raport`, `#/dane`;
+  nagłówki raportu jako `#/raport/<nagłówek>`), na telefonie z paskiem nawigacji na dole ekranu
+  i kartami zamiast tabel w rankingu i ofertach.
 * Strona nie ma własnej kopii danych: `strona/scripts/kopiuj-dane.mjs` kopiuje `RAPORT.md`, `dane/`
   i `ilustracje/` (obrazki z raportu) do `strona/public/` przed `npm run dev`, `build` i `e2e`. Strona czyta `dane/ranking.csv`
   (`src/lib/places.ts`), `dane/oferty.csv` (`src/lib/offers.ts`), `dane/parametry.json`,

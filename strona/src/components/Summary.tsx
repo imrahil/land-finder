@@ -18,7 +18,7 @@ export function Summary({ places, params, report, onSelect }: SummaryProps) {
   const keyPoints = useMemo(() => renderMarkdown(extractSection(report, 'W skrócie'), []).html, [report])
 
   return (
-    <div className="space-y-8">
+    <div className="space-y-4 sm:space-y-8">
       <div className="grid gap-4 lg:grid-cols-3">
         <Card
           title="Najlepsze w budżecie"
@@ -46,9 +46,9 @@ export function Summary({ places, params, report, onSelect }: SummaryProps) {
         />
       </div>
       {keyPoints && (
-        <div className="rounded-xl border border-slate-200 bg-white p-6">
+        <div className="rounded-xl border border-slate-200 bg-white p-4 sm:p-6">
           <h3 className="text-lg font-semibold text-slate-900">W skrócie</h3>
-          <div className="prose prose-slate mt-3 max-w-none prose-a:text-emerald-700" dangerouslySetInnerHTML={{ __html: keyPoints }} />
+          <div className="prose prose-sm prose-slate mt-3 max-w-none break-words sm:prose-base prose-a:text-emerald-700" dangerouslySetInnerHTML={{ __html: keyPoints }} />
         </div>
       )}
     </div>
@@ -75,7 +75,7 @@ function Card({ title, hint, testId, places, rankedTotal, onSelect }: CardProps)
             <button
               type="button"
               onClick={() => onSelect(place.key)}
-              className="w-full rounded-lg p-2 text-left hover:bg-slate-50"
+              className="min-h-11 w-full rounded-lg p-2 text-left hover:bg-slate-50 active:bg-emerald-50"
               title="Pokaż na mapie"
             >
               <div className="flex items-baseline justify-between gap-2">

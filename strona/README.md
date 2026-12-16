@@ -1,16 +1,19 @@
 # Strona www raportu
 
-Statyczna strona z wynikami analizy:
+Statyczna strona z wynikami analizy, podzielona na podstrony (adresy z `#`, np. `#/oferty`,
+`#/raport/zrodla`, więc GitHub Pages nie potrzebuje przekierowań; stare linki w rodzaju `#ranking`
+i `#zrodla` dalej działają). Na telefonie podstrony przełącza pasek na dole ekranu, a ranking
+i oferty pokazują się jako karty zamiast szerokich tabel:
 
-- **podsumowanie**: najlepsze miejscowości w budżecie, te na granicy budżetu i Twoi faworyci, plus
+- **podsumowanie** (`#/`): najlepsze miejscowości w budżecie, te na granicy budżetu i Twoi faworyci, plus
   „W skrócie” z raportu,
-- **mapa** (Leaflet i OpenStreetMap): miejscowości w kolorach oceny, z obwódką pokazującą cenę wobec
+- **mapa** (`#/mapa`, Leaflet i OpenStreetMap): miejscowości w kolorach oceny, z obwódką pokazującą cenę wobec
   budżetu, oraz warstwy: drogi ekspresowe (także w budowie), linie WN, wiatraki i korytarze lotniska,
-- **ranking** z filtrem budżetu, wyborem gminy, wyszukiwaniem i sortowaniem po każdej kolumnie,
-- **oferty**: wybrane ogłoszenia z `dane/oferty.csv` z ceną za m², oceną wobec budżetu, podstawą
+- **ranking** (`#/ranking`) z filtrem budżetu, wyborem gminy, wyszukiwaniem i sortowaniem po każdej kolumnie,
+- **oferty** (`#/oferty`): wybrane ogłoszenia z `dane/oferty.csv` z ceną za m², oceną wobec budżetu, podstawą
   zabudowy, biurem i linkiem do ogłoszenia,
-- **cały raport** ze spisem treści,
-- **pliki danych** do pobrania.
+- **cały raport** (`#/raport`) ze spisem treści,
+- **pliki danych** (`#/dane`) do pobrania.
 
 **Adres:** https://imrahil.github.io/land-finder/. Strona działa po jednorazowym włączeniu GitHub Pages
 w repozytorium: *Settings → Pages → Build and deployment → Source: GitHub Actions*.
@@ -51,7 +54,8 @@ npm run e2e        # Playwright na buildzie produkcyjnym (raz wcześniej: npx pl
 
 ## Budowa
 
-- `src/hooks/useSiteData.ts` wczytuje raport i dane.
+- `src/hooks/useSiteData.ts` wczytuje raport i dane, `src/hooks/useRoute.ts` czyta podstronę
+  z adresu (`#/...`), a `src/lib/routes.ts` opisuje podstrony i ich adresy.
 - `src/lib/` to logika z testami: CSV (`csv.ts`), miejscowości, filtry i sortowanie (`places.ts`),
   oferty z ceną za m² i budżetem (`offers.ts`),
   raport z Markdownu z identyfikatorami nagłówków i spisem treści (`report.ts`), formaty liczb

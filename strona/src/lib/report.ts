@@ -35,8 +35,9 @@ export function decodeEntities(text: string): string {
 }
 
 /**
- * Where a link from RAPORT.md points on the site: anchors stay on the page, files from
- * dane/ are copied next to it, and everything else in the repository opens on GitHub.
+ * Where a link from RAPORT.md points on the site: report anchors open the report subpage
+ * at that heading, files from dane/ are copied next to it, and everything else in the
+ * repository opens on GitHub.
  */
 export function rewriteHref(href: string): { href: string, external: boolean } {
   if (/^[a-z][a-z0-9+.-]*:/i.test(href)) {
@@ -44,14 +45,14 @@ export function rewriteHref(href: string): { href: string, external: boolean } {
   }
 
   if (href.startsWith('#')) {
-    return { href: `#${slugify(decodeURIComponent(href.slice(1)))}`, external: false }
+    return { href: `#/raport/${slugify(decodeURIComponent(href.slice(1)))}`, external: false }
   }
 
   const path = href.replace(/^\.\//, '')
   const [file, anchor] = path.split('#')
 
   if (file === 'RAPORT.md') {
-    return { href: anchor ? `#${slugify(decodeURIComponent(anchor))}` : '#raport', external: false }
+    return { href: anchor ? `#/raport/${slugify(decodeURIComponent(anchor))}` : '#/raport', external: false }
   }
 
   if (file.startsWith('dane/') && !file.endsWith('/')) {

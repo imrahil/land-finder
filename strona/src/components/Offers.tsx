@@ -39,7 +39,66 @@ export function Offers({ offers, favourites, budgetFilter, onBudgetFilterChange,
         zabudowy” to MPZP, decyzja WZ, pozwolenie na budowę albo „brak” (ani planu, ani WZ) według ogłoszenia,
         do potwierdzenia w gminie.
       </p>
-      <div className="mt-2 overflow-x-auto rounded-xl border border-slate-200 bg-white">
+      <ul className="mt-3 space-y-2 md:hidden">
+        {rows.map((offer) => (
+          <li key={offer.url} data-testid="offer-card" className="rounded-xl border border-slate-200 bg-white p-3">
+            <div className="flex items-start justify-between gap-2">
+              <button
+                type="button"
+                disabled={!offer.place}
+                onClick={() => offer.place && onSelectPlace(offer.place.key)}
+                className="min-h-11 min-w-0 text-left disabled:no-underline"
+                title="Pokaż miejscowość na mapie"
+              >
+                <span className="font-semibold text-slate-900">
+                  {favourites.includes(offer.village) && <span title="Twój faworyt" className="mr-1 text-amber-500">★</span>}
+                  {offer.village}
+                </span>
+                <span className="block text-xs text-slate-500">
+                  gmina {offer.gmina}
+                  {offer.place?.rank != null && ` · ${offer.place.rank}. w rankingu`}
+                </span>
+              </button>
+              <span className="shrink-0 text-right">
+                <span className="block font-semibold whitespace-nowrap text-slate-900">{formatZloty(offer.price)}</span>
+                <span className="block text-xs whitespace-nowrap text-slate-500">
+                  {formatNumber(offer.area)} m² · {formatPrice(offer.pricePerM2)}
+                </span>
+              </span>
+            </div>
+            <div className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1">
+              <span data-testid="offer-card-budget">
+                <BudgetBadge status={offer.budget} />
+              </span>
+              <span className={`inline-flex rounded-full px-2 py-0.5 text-xs font-medium whitespace-nowrap ring-1 ring-inset ${planningBadge(offer.planning)}`}>
+                {offer.planning}
+              </span>
+            </div>
+            {offer.utilities !== 'brak informacji' && <p className="mt-1.5 text-xs text-slate-500">{offer.utilities}</p>}
+            {offer.notes && <p className="mt-1.5 text-xs text-slate-500">{offer.notes}</p>}
+            <div className="mt-2 flex items-center justify-between gap-2 border-t border-slate-100 pt-2">
+              <span className="min-w-0 truncate text-xs text-slate-500">
+                {offer.agency || offer.seller}
+                {offer.agency && ' · biuro nieruchomości'}
+              </span>
+              <a
+                href={offer.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-11 shrink-0 items-center rounded-lg bg-emerald-50 px-3 font-medium text-emerald-800 ring-1 ring-emerald-600/20"
+              >
+                {offer.portal} ↗
+              </a>
+            </div>
+          </li>
+        ))}
+        {rows.length === 0 && (
+          <li className="rounded-xl border border-slate-200 bg-white p-6 text-center text-slate-500">
+            Żadna oferta nie pasuje do filtra.
+          </li>
+        )}
+      </ul>
+      <div className="mt-2 hidden overflow-x-auto rounded-xl border border-slate-200 bg-white md:block">
         <table data-testid="offers-table" className="min-w-full text-sm">
           <thead className="bg-slate-50 text-left text-xs tracking-wide text-slate-500 uppercase">
             <tr>

@@ -12,10 +12,10 @@ interface SectionProps {
 
 export function Section({ id, title, description, children }: SectionProps) {
   return (
-    <section id={id} className="py-10 first:pt-8">
-      <h2 className="text-2xl font-bold tracking-tight text-slate-900">{title}</h2>
-      {description && <div className="mt-1 max-w-3xl text-slate-600">{description}</div>}
-      <div className="mt-5">{children}</div>
+    <section id={id} className="py-6 first:pt-6 sm:py-10 sm:first:pt-8">
+      <h2 className="text-xl font-bold tracking-tight text-slate-900 sm:text-2xl">{title}</h2>
+      {description && <div className="mt-1 max-w-3xl text-[15px] text-slate-600 sm:text-base">{description}</div>}
+      <div className="mt-4 sm:mt-5">{children}</div>
     </section>
   )
 }
@@ -47,7 +47,7 @@ interface BudgetFilterControlProps {
 /** Shared by the map and the ranking, so both always show the same places. */
 export function BudgetFilterControl({ value, onChange, counts }: BudgetFilterControlProps) {
   return (
-    <div role="radiogroup" aria-label="Pokaż miejscowości" className="inline-flex flex-wrap gap-1 rounded-lg bg-slate-100 p-1">
+    <div role="radiogroup" aria-label="Pokaż miejscowości" className="col-span-2 grid w-full grid-cols-3 gap-1 rounded-lg bg-slate-100 p-1 sm:inline-flex sm:w-auto">
       {FILTER_OPTIONS.map((option) => (
         <button
           key={option.value}
@@ -55,7 +55,7 @@ export function BudgetFilterControl({ value, onChange, counts }: BudgetFilterCon
           role="radio"
           aria-checked={value === option.value}
           onClick={() => onChange(option.value)}
-          className={`rounded-md px-3 py-1.5 text-sm font-medium transition ${value === option.value
+          className={`min-h-11 rounded-md px-2 py-2 text-[13px] leading-tight font-medium transition sm:min-h-0 sm:px-3 sm:py-1.5 sm:text-sm ${value === option.value
             ? 'bg-white text-slate-900 shadow-sm'
             : 'text-slate-600 hover:text-slate-900'}`}
         >
