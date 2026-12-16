@@ -1,7 +1,7 @@
 {
   "name": "land-finder-strona",
   "private": true,
-  "version": "0.3.2",
+  "version": "0.3.3",
   "type": "module",
   "scripts": {
     "dane": "node scripts/kopiuj-dane.mjs",

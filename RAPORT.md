@@ -52,11 +52,12 @@ przed zakupem.*
    Nowe Smolno) oraz studni w zasięgu skażenia po Zachemie (Łęgnowo, Otorowo, Plątnowo).
    Osielsko i Niemcz są świetne pod każdym względem poza ceną: ok. 280–320 zł/m², czyli ok. 3 razy
    więcej niż budżet.
-7. **Aktualne oferty (13.12.2026):** w budżecie są m.in. działka 958 m² z MPZP, kanalizacją
+7. **Aktualne oferty (16.12.2026):** w budżecie są m.in. działka 958 m² z MPZP, kanalizacją
    i wodociągiem w Dziemionnie za 91 tys. zł od właściciela (95 zł/m²), działki 830–1322 m²
    w Januszkowie za 70–105 tys. zł (70–84 zł/m²), działka 1000 m² z WZ w Prądocinie (7. w rankingu)
    za 98 tys. zł i działka 3015 m² z WZ i pełnymi mediami w drodze w Leszycach za 210 tys. zł
-   (70 zł/m²). Otodom ma API tylko dla ogłoszeniodawców i blokuje
+   (70 zł/m²). Od 13.12. doszły m.in. trzy działki z WZ we Władysławowie (74–80 zł/m²), a działka
+   1040 m² z WZ w Oporówku potaniała do 65 tys. zł (63 zł/m²). Otodom ma API tylko dla ogłoszeniodawców i blokuje
    automatyczne sprawdzanie ofert, więc listę prowadzę ręcznie w `dane/oferty.csv` i na stronie www,
    a nowe oferty najlepiej łapać powiadomieniami z portali (punkt 6).
 
@@ -495,10 +496,11 @@ za 90 zł/m² albo mniej, zwłaszcza że szambo trzeba potem regularnie opróżn
 
 ## 6. Ogłoszenia: co jest teraz w ofercie i gdzie szukać
 
-*Stan na 13 grudnia 2026 r. Każde ogłoszenie z listy sprawdziłem na stronie ogłoszenia: na Adresowo,
-Domiporcie albo na stronie biura (dwie działki biura TARA). Otodom blokuje automatyczne sprawdzanie
+*Stan na 16 grudnia 2026 r. Każde ogłoszenie z listy sprawdziłem na stronie ogłoszenia: na Adresowo,
+Domiporcie albo na stronie biura (dwie działki biura TARA). 16.12. wszystkie 48 ogłoszeń z 13.12. były
+nadal aktywne; doszły 4 nowe. Otodom blokuje automatyczne sprawdzanie
 (zwraca błąd 403), a tej blokady nie obchodzę. Ogłoszenia z Otodom znane tylko z wyników wyszukiwarki
-usunąłem z listy, bo większość była już nieaktualna albo w archiwum. Pełna lista (48 ofert) jest
+usunąłem z listy, bo większość była już nieaktualna albo w archiwum. Pełna lista (52 oferty) jest
 w [`dane/oferty.csv`](dane/oferty.csv), a na stronie www w sekcji „Oferty”.*
 
 ### 6.1. Czy da się podpiąć Otodom?
@@ -555,7 +557,7 @@ i pozwolenia na budowę):
 |---|---:|---:|---:|---|---|---|
 | **Smerzyn (14.), Twoja działka 409/34** | 1042 m² | 100 000 zł | 96 zł | pozwolenie na budowę z projektem domu; wodociąg i prąd przy granicy | TARA Nieruchomości | [strona biura](https://nieruchomoscitara.pl/oferta/dzialka-smerzyn-5362/) |
 | **Smerzyn (14.), Twoja działka 409/35** | 974 m² | 98 000 zł | 101 zł | pozwolenie na budowę z projektem domu; wodociąg i prąd przy granicy | TARA Nieruchomości | [strona biura](https://nieruchomoscitara.pl/oferta/dzialka-smerzyn-5361/) |
-| Oporówek (8.) | 1040 m² | 78 000 zł | 75 zł | WZ; prąd, woda | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-labiszyn-oporowek-1-040-m2-l8l7t6) |
+| Oporówek (8.) | 1040 m² | 65 000 zł | 63 zł | WZ; prąd, woda; cena obniżona z 78 tys. zł | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-labiszyn-oporowek-1-040-m2-l8l7t6) |
 | Ojrzanowo (12.) | 1200 m² | 85 000 zł | 71 zł | WZ | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-labiszyn-ojrzanowo-1-200-m2-n8v6y0) |
 | Klotyldowo (20.) | 1398 m² | 76 900 zł | 55 zł | WZ; media w drodze | Nieruchomości Apartament | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-klotyldowo-1398m2/155787891) |
 | Smogorzewo (30.) | 981 m² | 93 195 zł | 95 zł | WZ; media przy działce | właściciel | [adresowo](https://adresowo.pl/o/dzialka-rolno-budowlana-labiszyn-smogorzewo-981-m2-e5v6t0) |
@@ -566,6 +568,9 @@ i pozwolenia na budowę):
 | Łabiszyn-Wieś (42.) | 926 m² | 83 000 zł | 90 zł | WZ (12 działek przy lesie); wodociąg | Nieruchomości Apartament | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-labiszyn-wies-926m2/155088415) |
 | Władysławowo (65.) | 1105 m² | 83 000 zł | 75 zł | WZ; prąd na działce | Sfera Nieruchomości | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-wladyslawowo-1105m2/154936225) |
 | Władysławowo (65.) | 940–1060 m² | ok. 80 000 zł | 80 zł | WZ bezterminowe; prąd i woda w drodze | Home Estate | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-annowo-1000m2/156817653) |
+| Władysławowo (65.), **nowa** | 1000 m² | 75 000 zł | 75 zł | WZ; prąd i woda w drodze | Ojczenasz Nieruchomości | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-wladyslawowo-1000m2/157036855) |
+| Władysławowo (65.), **nowa** | 1000 m² | 80 000 zł | 80 zł | WZ; prąd i woda w drodze | Ojczenasz Nieruchomości | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-wladyslawowo-1000m2/157036856) |
+| Władysławowo (65.), **nowa** | 1200 m² | 89 000 zł | 74 zł | WZ; prąd w drodze, wodociąg ok. 120 m | Mazaro Nieruchomości | [adresowo](https://adresowo.pl/o/dzialka-budowlana-labiszyn-wladyslawowo-1-200-m2-y4z2b4) |
 
 Inne gminy:
 
@@ -586,6 +591,28 @@ Smolna, Dobromierza, Dąbrowy Wielkiej, Pszczółczyna i Olimpina. W miejscowoś
 wszystkie ponad budżet: najtańsza to 4499 m² z MPZP przy ul. Kasztanowej za 629 860 zł (140 zł/m²),
 pozostałe kosztują 248 i 335 zł/m².
 
+* **Nowe od 13.12.2026:** trzy działki z WZ we Władysławowie (tabela wyżej) i działka 860 m²
+  w Kobylarni (Ojczenasz, 88 zł/m²). Działki Ojczenasz we Władysławowie leżą, jak oferta Home Estate,
+  ok. 600 m od jeziora Bagno: zapytaj o numery działek, bo to mogą być te same grunty. Wieś leży nisko
+  w dolinie Noteci (punkt 3), więc sprawdź mapy powodziowe.
+* **Kobylarnia i Nowe Smolno, te same działki?** Ojczenasz wystawia 7 działek 860–2250 m² na granicy
+  Kobylarni i Nowego Dąbia i pisze, że WZ są dopiero „w trakcie ustalania”. Home Estate ma w Nowym
+  Smolnie też 7 działek 860–2250 m² i podaje wydane WZ. Zanim pojedziesz, poproś obu o numer decyzji WZ:
+  w gminie Nowa Wieś Wielka nowe WZ są możliwe już tylko w obszarze uzupełnienia zabudowy.
+* **Blisko Smerzyna, ale poza rankingiem (Załachowo):** biuro Nieruchomości Apartament sprzedaje ok. 40
+  działek 959–1675 m² z WZ ok. 1 km od Łabiszyna, przy lesie, z prądem i wodą, np.
+  [1020 m² za 86 700 zł](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-zalachowo-1020m2/155088088)
+  (85 zł/m²). Właściciel sprzedaje działkę 418/3
+  ([828 m² za 95 000 zł](https://adresowo.pl/o/dzialka-budowlana-labiszyn-zalachowo-828-m2-c3v4t9),
+  115 zł/m², na granicy budżetu) z WZ (zabudowa do 250 m²); obok jest 418/4 (988 m²). Wsi Załachowo
+  nie ma w rankingu (nie ma dla niej wskaźników), dlatego tych ofert nie ma w `dane/oferty.csv`.
+  W obrębie Załachowo leżą też Twoje działki 409/34 i 409/35.
+* **Tarkowo Dolne (gmina Nowa Wieś Wielka, poza rankingiem):**
+  [1042 m² z WZ za 98 000 zł](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-tarkowo-dolne-1042m2/157023085)
+  (94 zł/m², Nieruchomości Apartament) i od właściciela
+  [1623 m² z WZ za 115 000 zł](https://adresowo.pl/o/dzialka-budowlana-nowa-wies-wielka-tarkowo-dolne-1-623-m2-h3v4u3)
+  (71 zł/m²; dawne pozwolenie na budowę wygasło). Ta druga jest według ogłoszenia ok. 1 km od DK25:
+  sprawdź hałas na miejscu. Wsi nie ma w rankingu, więc te oferty też są tylko tutaj.
 * **Najciekawsza jest działka w Dziemionnie przy ul. Malinowej (958 m²):** MPZP, kanalizacja
   i wodociąg, 95 zł/m² i bez prowizji, bo sprzedaje właściciel. Ma też sąsiednie działki 874 i 973 m².
   Poproś o wypis i wyrys z planu.
@@ -608,7 +635,8 @@ pozostałe kosztują 248 i 335 zł/m².
   ma MPZP ani WZ. Do tego spór o fermę drobiu w okolicy.
 * **„Kupujący nie płaci PCC”** w ogłoszeniach Biura Nieruchomości Magdalena Grochowska zwykle znaczy,
   że sprzedaje firma z VAT (wliczonym w cenę), a nie że jest taniej.
-* **Oferty szybko się zmieniają:** działka 830 m² w Januszkowie potaniała z 83 do 69,9 tys. zł
+* **Oferty szybko się zmieniają:** 16.12. działka 1040 m² w Oporówku potaniała z 78 do 65 tys. zł.
+  Działka 830 m² w Januszkowie potaniała z 83 do 69,9 tys. zł
   (biuro sprzedało już 8 z 14 działek), a 1200 m² w Ojrzanowie kosztuje teraz 85 tys. zł zamiast
   60 tys. zł. Większość ofert z Otodom znanych tylko z wyszukiwarki była już nieaktualna albo
   w archiwum. Trzy oferty z Domiporty (dwie w Dziemionnie, jedna w Leszycach) są już archiwalne;
@@ -623,16 +651,18 @@ pozostałe kosztują 248 i 335 zł/m².
 ### 6.3. Kto wystawia te ogłoszenia
 
 Własne strony www z ofertami mają biura TARA, Ojczenasz i Sfera; pozostałe sprzedają przez portale. Dane poniżej
-pochodzą z profili biur na Otodom i Sonarhome (sprawdzanych przez wyszukiwarkę) oraz z ogłoszeń.
+pochodzą z profili biur na Otodom i Sonarhome (sprawdzanych przez wyszukiwarkę) oraz z ogłoszeń
+(Mazaro: stan na 16.12.2026).
 
 | Biuro | Siedziba | Na Otodom od | Ofert w profilu | Co ustaliłem |
 |---|---|---|---:|---|
 | [Nieruchomości Apartament](https://www.otodom.pl/pl/firmy/biura-nieruchomosci/nieruchomosci-apartament-ID311311) | Bydgoszcz, ul. Marii Konopnickiej 60 (w części ogłoszeń ul. Poznańska 27/1) | 2011 | 237 | duże, długo działające biuro; ma też oddział w Chojnicach; oferty w Klotyldowie i Nowym Smolnie |
 | [Atlantis Nieruchomości](https://www.otodom.pl/pl/firmy/biura-nieruchomosci/atlantis-nieruchomosci-ID10651005) | Bydgoszcz, ul. Seminaryjna 10/11 | 2025 | 65 | bardzo krótko na Otodom; profil także na [Sonarhome](https://sonarhome.pl/agencja-nieruchomosci/atlantis-nieruchomosci-CPa8Tp8h) |
-| [Nieruchomości Ojczenasz](https://www.otodom.pl/pl/firmy/biura-nieruchomosci/nieruchomosci-ojczenasz-ID93963) | Bydgoszcz, ul. Gdańska 1 | 2008 | ok. 97 (81 na sprzedaż, 16 na wynajem) | długo działające biuro z własną stroną (www.ojczenasz.com, według ogłoszeń); wiele działek w gminach Łabiszyn, Nowa Wieś Wielka, Dąbrowa Chełmińska i Sicienko; profil także na [Sonarhome](https://sonarhome.pl/agencja-nieruchomosci/biuro-nieruchomosciami-ojczenasz-1Yx1473s) |
+| [Nieruchomości Ojczenasz](https://www.otodom.pl/pl/firmy/biura-nieruchomosci/nieruchomosci-ojczenasz-ID93963) | Bydgoszcz, ul. Gdańska 1 | 2008 | ok. 97 (81 na sprzedaż, 16 na wynajem) | długo działające biuro z własną stroną (www.ojczenasz.com, według ogłoszeń); wiele działek w gminach Łabiszyn, Nowa Wieś Wielka, Dąbrowa Chełmińska i Sicienko, od 16.12. także we Władysławowie i Kobylarni; profil także na [Sonarhome](https://sonarhome.pl/agencja-nieruchomosci/biuro-nieruchomosciami-ojczenasz-1Yx1473s) |
 | Home Estate (oddział Bydgoszcz) | Bydgoszcz | b.d. | b.d. | sieć biur; profilu biura na Otodom nie znalazłem, są profile agentów; działki w Nowym Smolnie i Władysławowie (w ogłoszeniu podano Annowo) |
 | [Sfera Nieruchomości s.c.](https://www.otodom.pl/pl/firmy/biura-nieruchomosci/sfera-nieruchomosci-s-c-ID702869) | Bydgoszcz, ul. Gdańska 68 | 2014 | ok. 208 | duże biuro z własną stroną (sfera-nieruchomosci.pl, według ogłoszenia); działka we Władysławowie |
 | [TARA Nieruchomości](https://www.otodom.pl/pl/firmy/biura-nieruchomosci/biuro-posrednictwa-w-obrocie-nieruchomosciami-tara-maria-rogaczewska-ID10581016) (Biuro Pośrednictwa w Obrocie Nieruchomościami Tara Maria Rogaczewska) | Żnin, ul. Czarnieckiego 5 | 2025 | 20 | własna strona [nieruchomoscitara.pl](https://nieruchomoscitara.pl/oferty/) z 45 ofertami (25 działek, prawie wszystkie na Pałukach, poza obszarem tej analizy); pośrednik z państwową licencją nr 5308 (takie licencje wydawano do 2014 r.); według ogłoszeń członek stowarzyszenia pośredników SPONPiK w Bydgoszczy, Maria Rogaczewska jest na [liście członków](https://sponpk.kip.pl/czlonkowie/maria-rogaczewska/); działki w Smerzynie sprzedaje na wyłączność |
+| [Mazaro Nieruchomości](https://www.otodom.pl/pl/firmy/biura-nieruchomosci/mazaro-nieruchomosci-ID9191962) | Bydgoszcz, ul. Inowrocławska 56 | 2023 | 66 | głównie mieszkania w Bydgoszczy; na [Sonarhome](https://sonarhome.pl/agencja-nieruchomosci/mazaro-nieruchomosci-vUtRKwKN) 19 transakcji i jedna opinia; działka we Władysławowie (sprzedaż na zlecenie właściciela) |
 | Biuro Nieruchomości Magdalena Grochowska | Bydgoszcz, ul. Sandomierska 38/2 | 2021 | 21 | w [katalogu biur Otodom](https://www.otodom.pl/bydgoszcz/firmy/biura-nieruchomosci/) oznaczone jako deweloper (oferty za 69–899 tys. zł); działki z WZ w Dobromierzu, Jakubowie i Kobylarni; w części ogłoszeń „kupujący nie płaci PCC” (sprzedaż z VAT) |
 
 Zanim podpiszesz cokolwiek z biurem:
@@ -986,7 +1016,7 @@ python3 skrypty/04_dzialka.py dane ilustracje 041904_5.0016.409/34 041904_5.0016
   [mapy zagrożenia powodziowego ISOK](https://wody.isok.gov.pl/imap_kzgw/?gpmap=gpMZP);
   [warunki techniczne, § 271 (odległość od lasu)](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20020750690),
   [ustawa o ochronie przyrody, art. 83f (wycinka drzew)](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20040920880)
-* Domiporta, wyszukiwanie w promieniu (13.12.2026):
+* Domiporta, wyszukiwanie w promieniu (13.12.2026, ponownie 16.12.2026):
   [10 km od Nowej Wsi Wielkiej](https://www.domiporta.pl/dzialke/sprzedam/kujawsko-pomorskie/nowa-wies-wielka?Distance=10),
   [10 km od Łabiszyna](https://www.domiporta.pl/dzialke/sprzedam/kujawsko-pomorskie/labiszyn?Distance=10),
   [10 km od Dąbrowy Chełmińskiej](https://www.domiporta.pl/dzialke/sprzedam/kujawsko-pomorskie/dabrowa-chelminska?Distance=10),
@@ -994,7 +1024,9 @@ python3 skrypty/04_dzialka.py dane ilustracje 041904_5.0016.409/34 041904_5.0016
   [5 km od Rynarzewa](https://www.domiporta.pl/dzialke/sprzedam/kujawsko-pomorskie/rynarzewo?Distance=5)
 * Biura: [Nieruchomości Ojczenasz na Otodom](https://www.otodom.pl/pl/firmy/biura-nieruchomosci/nieruchomosci-ojczenasz-ID93963)
   i [na Sonarhome](https://sonarhome.pl/agencja-nieruchomosci/biuro-nieruchomosciami-ojczenasz-1Yx1473s),
-  [Sfera Nieruchomości na Otodom](https://www.otodom.pl/pl/firmy/biura-nieruchomosci/sfera-nieruchomosci-s-c-ID702869)
+  [Sfera Nieruchomości na Otodom](https://www.otodom.pl/pl/firmy/biura-nieruchomosci/sfera-nieruchomosci-s-c-ID702869),
+  [Mazaro Nieruchomości na Otodom](https://www.otodom.pl/pl/firmy/biura-nieruchomosci/mazaro-nieruchomosci-ID9191962)
+  i [na Sonarhome](https://sonarhome.pl/agencja-nieruchomosci/mazaro-nieruchomosci-vUtRKwKN)
 * Biuro TARA: [oferty na stronie biura](https://nieruchomoscitara.pl/oferty/), [działka 1042 m²](https://nieruchomoscitara.pl/oferta/dzialka-smerzyn-5362/),
   [działka 974 m²](https://nieruchomoscitara.pl/oferta/dzialka-smerzyn-5361/), [ogłoszenie na Otodom (ID4v0xC)](https://www.otodom.pl/pl/oferta/dzialka-budowlana-w-smerzynie-ID4v0xC),
   [profil na Otodom](https://www.otodom.pl/pl/firmy/biura-nieruchomosci/biuro-posrednictwa-w-obrocie-nieruchomosciami-tara-maria-rogaczewska-ID10581016),
