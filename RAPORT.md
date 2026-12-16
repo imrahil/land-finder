@@ -55,8 +55,7 @@ przed zakupem.*
 7. **Aktualne oferty (16.12.2026):** w budżecie są m.in. działka 958 m² z MPZP, kanalizacją
    i wodociągiem w Dziemionnie za 91 tys. zł od właściciela (95 zł/m²), działki 830–1322 m²
    w Januszkowie za 70–105 tys. zł (70–84 zł/m²), działka 1000 m² z WZ w Prądocinie (7. w rankingu)
-   za 98 tys. zł i działka 3015 m² z WZ i pełnymi mediami w drodze w Leszycach za 210 tys. zł
-   (70 zł/m²). Od 13.12. doszły m.in. trzy działki z WZ we Władysławowie (74–80 zł/m²), a działka
+   za 98 tys. zł. Od 13.12. doszły m.in. trzy działki z WZ we Władysławowie (74–80 zł/m²), a działka
    1040 m² z WZ w Oporówku potaniała do 65 tys. zł (63 zł/m²). Otodom ma API tylko dla ogłoszeniodawców i blokuje
    automatyczne sprawdzanie ofert, więc listę prowadzę ręcznie w `dane/oferty.csv` i na stronie www,
    a nowe oferty najlepiej łapać powiadomieniami z portali (punkt 6).
@@ -500,7 +499,7 @@ za 90 zł/m² albo mniej, zwłaszcza że szambo trzeba potem regularnie opróżn
 Domiporcie albo na stronie biura (dwie działki biura TARA). 16.12. wszystkie 48 ogłoszeń z 13.12. były
 nadal aktywne; doszły 4 nowe. Otodom blokuje automatyczne sprawdzanie
 (zwraca błąd 403), a tej blokady nie obchodzę. Ogłoszenia z Otodom znane tylko z wyników wyszukiwarki
-usunąłem z listy, bo większość była już nieaktualna albo w archiwum. Pełna lista (52 oferty) jest
+usunąłem z listy, bo większość była już nieaktualna albo w archiwum. Pełna lista (43 oferty, tylko działki ok. 800–1500 m²; 16.12.2026 usunięto 9 większych) jest
 w [`dane/oferty.csv`](dane/oferty.csv), a na stronie www w sekcji „Oferty”.*
 
 ### 6.1. Czy da się podpiąć Otodom?
@@ -544,8 +543,6 @@ Gmina Nowa Wieś Wielka (plan ogólny uchwalony):
 | Januszkowo (5.) | 830 m² | 69 900 zł | 84 zł | WZ; prąd w drodze, wodociąg w projekcie | Atlantis Nieruchomości | [adresowo](https://adresowo.pl/o/dzialka-budowlana-nowa-wies-wielka-januszkowo-830-m2-v7y0x4) |
 | Januszkowo (5.) | 1309 m² | 92 000 zł | 70 zł | brak informacji; prąd, woda, kanalizacja | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-nowa-wies-wielka-januszkowo-1-309-m2-m1a5g1) |
 | Januszkowo (5.) | 1322 m² | 105 000 zł | 79 zł | brak informacji; prąd, woda, kanalizacja | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-nowa-wies-wielka-januszkowo-1-322-m2-u4l8o6) |
-| Leszyce (9.) | 3015 m² | 210 000 zł | 70 zł | WZ; prąd, woda, kanalizacja w drodze | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-nowa-wies-wielka-leszyce-3-015-m2-a0k7q0) |
-| Leszyce (9.) | 1541 m² | 140 000 zł | 91 zł | WZ; prąd | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-nowa-wies-wielka-leszyce-1-541-m2-m6v1z8) |
 | Dobromierz (3.) | 922 m² | 91 278 zł | 99 zł | WZ bezterminowe; prąd i woda w drodze | Ojczenasz Nieruchomości | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-dobromierz-922m2/156981421) |
 | Prądocin (7.) | 1000 m² | 98 000 zł | 98 zł | WZ (15 działek); prąd w drodze | Nieruchomości Apartament | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-pradocin-1000m2/155087994) |
 | Nowe Smolno (15.) | 1000 m² | 88 000 zł | 88 zł | WZ; prąd (umowa zawarta) | Home Estate | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-nowe-smolno-1000m2/156817654) |
@@ -577,19 +574,17 @@ Inne gminy:
 | Miejscowość, gmina (miejsce w rankingu) | Działka | Cena | Za m² | Podstawa zabudowy, media | Sprzedający | Ogłoszenie |
 |---|---:|---:|---:|---|---|---|
 | Przyłęki, Białe Błota (10.) | 984 m² | 110 000 zł | 112 zł, na granicy | WZ; prąd w drodze, woda ze studni | Nieruchomości Apartament | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-przyleki-984m2/155087728) |
-| Strzelewo, Sicienko (36.) | 1928 m² | 158 000 zł | 82 zł | WZ; prąd, woda i gaz przy działce | Ojczenasz Nieruchomości | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-strzelewo-1928m2/156942783) |
 | Wałdowo Królewskie, Dąbrowa Chełmińska (47.) | 1006 m² | 85 510 zł | 85 zł | WZ; wodociąg, prąd, asfalt | Nieruchomości Apartament | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-waldowo-krolewskie-zacisze-1006m2/155280225) |
 | Ślesin, Nakło nad Notecią (48.) | 802 m² | 85 000 zł | 106 zł | WZ; prąd, wodociąg, kanalizacja | Atlantis Nieruchomości | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-slesin-dworcowa-802m2/156877459) |
-| Dąbrowa Chełmińska (63.) | 1852 m² | 99 000 zł | 53 zł | MPZP; prąd i woda w drodze | Ojczenasz Nieruchomości | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-dabrowa-chelminska-1852m2/155133628) |
-| Czarże, Dąbrowa Chełmińska (84.) | 1530 m² | 88 000 zł | 58 zł | WZ; dojazd polny | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-dabrowa-chelminska-czarze-ul-szlachecka-d2c8m0) |
 
-Przyłęki, Prądocin i Strzelewo mają typową cenę ponad budżetem, ale te oferty się w nim mieszczą
+Przyłęki i Prądocin mają typową cenę ponad budżetem, ale te oferty się w nim mieszczą
 (Przyłęki na granicy).
 
 W pliku są też oferty z Ojrzanowa (od 54 zł/m²), Oporówka, Nowego Dworu, Kobylarni, Jakubowa, Nowego
-Smolna, Dobromierza, Dąbrowy Wielkiej, Pszczółczyna i Olimpina. W miejscowości Strzelce Górne Adresowo ma 3 oferty,
-wszystkie ponad budżet: najtańsza to 4499 m² z MPZP przy ul. Kasztanowej za 629 860 zł (140 zł/m²),
-pozostałe kosztują 248 i 335 zł/m².
+Smolna, Dobromierza, Pszczółczyna i Olimpina. W miejscowości Strzelce Górne nie ma teraz na liście
+żadnej oferty w zakresie ok. 800–1500 m²: jedyną śledzoną (4499 m² z MPZP przy ul. Kasztanowej,
+629 860 zł, 140 zł/m²) usunięto 16.12.2026 jako za dużą, a pozostałe znane oferty kosztują 248
+i 335 zł/m².
 
 * **Nowe od 13.12.2026:** trzy działki z WZ we Władysławowie (tabela wyżej) i działka 860 m²
   w Kobylarni (Ojczenasz, 88 zł/m²). Działki Ojczenasz we Władysławowie leżą, jak oferta Home Estate,
@@ -609,16 +604,12 @@ pozostałe kosztują 248 i 335 zł/m².
   W obrębie Załachowo leżą też Twoje działki 409/34 i 409/35.
 * **Tarkowo Dolne (gmina Nowa Wieś Wielka, poza rankingiem):**
   [1042 m² z WZ za 98 000 zł](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-tarkowo-dolne-1042m2/157023085)
-  (94 zł/m², Nieruchomości Apartament) i od właściciela
-  [1623 m² z WZ za 115 000 zł](https://adresowo.pl/o/dzialka-budowlana-nowa-wies-wielka-tarkowo-dolne-1-623-m2-h3v4u3)
-  (71 zł/m²; dawne pozwolenie na budowę wygasło). Ta druga jest według ogłoszenia ok. 1 km od DK25:
-  sprawdź hałas na miejscu. Wsi nie ma w rankingu, więc te oferty też są tylko tutaj.
+  (94 zł/m², Nieruchomości Apartament). Wsi nie ma w rankingu, więc ta oferta jest tylko tutaj.
 * **Najciekawsza jest działka w Dziemionnie przy ul. Malinowej (958 m²):** MPZP, kanalizacja
   i wodociąg, 95 zł/m² i bez prowizji, bo sprzedaje właściciel. Ma też sąsiednie działki 874 i 973 m².
   Poproś o wypis i wyrys z planu.
 * **Plan miejscowy za niewielkie pieniądze:** w Wielkim Sosnowcu (934 m², 96 zł/m², od właściciela)
-  i w Dąbrowie Chełmińskiej (1852 m², 53 zł/m²) działki są według ogłoszeń w MPZP, czyli bez ryzyka
-  związanego z WZ. Poproś o wypis i wyrys.
+  działka jest według ogłoszenia w MPZP, czyli bez ryzyka związanego z WZ. Poproś o wypis i wyrys.
 * **„Brak MPZP” w gminie Łabiszyn** (np. Oporówek 900 m² za 63 tys. zł, Ojrzanowo 900 m² za 54 tys. zł):
   bez ważnej decyzji WZ domu tam teraz nie postawisz, bo gmina nie ma planu ogólnego (punkt 5.1).
   Zapytaj biuro o decyzję WZ, zanim pojedziesz.
@@ -628,9 +619,6 @@ pozostałe kosztują 248 i 335 zł/m².
   MPZP i jest gruntem rolnym klasy VI, a według ogłoszenia „do budowy domu wystarczy uzyskanie
   warunków zabudowy”. Od 1 września 2026 r. nowe WZ wydaje się tylko w obszarze uzupełnienia zabudowy
   z planu ogólnego (punkt 5.1), więc przed zakupem zapytaj w gminie, czy działka w nim leży.
-* **Smerzyn, działka rolna nad jeziorem (3000 m², 240 tys. zł):** to grunt rolny bez podstawy do
-  budowy domu, a gmina Łabiszyn nie wydaje teraz nowych WZ. Zapytaj też w gminie, czy przy jeziorze
-  obowiązuje zakaz zabudowy w pasie 100 m od brzegu.
 * **Pszczółczyn (1000 m², 65 tys. zł):** gmina ma tylko orientacyjny plan podziału, w ogłoszeniu nie
   ma MPZP ani WZ. Do tego spór o fermę drobiu w okolicy.
 * **„Kupujący nie płaci PCC”** w ogłoszeniach Biura Nieruchomości Magdalena Grochowska zwykle znaczy,

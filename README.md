@@ -3,7 +3,7 @@
 Gdzie kupić działkę budowlaną w okolicach Bydgoszczy? Analiza ceny, hałasu (drogi, kolej, lotnisko),
 ryzyka powodzi i osuwisk, dojazdu do centrum i na lotnisko oraz „rzeczy, o których łatwo nie wiedzieć”
 (plan ogólny gminy i warunki zabudowy, linie wysokiego napięcia, nowe drogi, fermy, skażenie po Zachemie,
-woda). Budżet: ok. 100 zł/m². Stan na grudzień 2026.
+woda). Budżet: ok. 100 zł/m², działki ok. 800–1500 m². Stan na grudzień 2026.
 
 **➡ Pełny raport: [RAPORT.md](RAPORT.md)**
 
@@ -27,7 +27,7 @@ działa po jednorazowym włączeniu GitHub Pages, zob. [Strona www](#strona-www)
   budżet o ok. 75 %. Mają lepszy dojazd (28 min) i usługi na miejscu.
 * **Aktualne oferty** (16.12.2026), np. działka 958 m² z MPZP, kanalizacją i wodociągiem w Dziemionnie
   za 91 tys. zł od właściciela (95 zł/m²), nowe działki z WZ we Władysławowie (74–80 zł/m²) i tańsza
-  działka z WZ w Oporówku (65 tys. zł, 63 zł/m²): 52 sprawdzone ogłoszenia są w [`dane/oferty.csv`](dane/oferty.csv),
+  działka z WZ w Oporówku (65 tys. zł, 63 zł/m²): 43 sprawdzone ogłoszenia (tylko działki ok. 800–1500 m²) są w [`dane/oferty.csv`](dane/oferty.csv),
   na stronie (sekcja „Oferty”)
   i w punkcie 6 raportu, razem z oceną biur i listą innych źródeł (portale, przetargi gmin i KOWR,
   licytacje). Otodom ma API tylko dla ogłoszeniodawców (wystawianie własnych ofert), więc cudzych
