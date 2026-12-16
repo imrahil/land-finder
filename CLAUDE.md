@@ -15,9 +15,12 @@ pod względem:
 5. **rzeczy, o których jeszcze nie wiem**: ryzyk planistycznych, prawnych, środowiskowych i kosztowych,
    które łatwo przeoczyć przed zakupem. Wskazuj je z własnej inicjatywy.
 
-## Budżet
+## Budżet i powierzchnia
 
 * Ok. **100 zł za m²** działki (stan na grudzień 2026).
+* Interesują mnie tylko działki o powierzchni **ok. 800–1500 m²**. Ogłoszeń spoza tego zakresu
+  nie dopisuj do `dane/oferty.csv` i nie zgłaszaj w raporcie dziennym, chyba że większą działkę da
+  się kupić w części mieszczącej się w zakresie (wtedy podaj powierzchnię i cenę tej części).
 * Przy każdej polecanej miejscowości podawaj cenę w zł/m² i to, czy mieści się w budżecie. Droższe
   miejsca pokazuj tylko z wyraźną informacją, o ile przekraczają budżet.
 * W `skrypty/03_ocena.py` budżet to `BUDZET_ZL_M2`: typowa cena do 110 zł/m² „mieści się”,
