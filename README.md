@@ -25,10 +25,11 @@ działa po jednorazowym włączeniu GitHub Pages, zob. [Strona www](#strona-www)
   z projektem domu. Wodociąg i prąd dochodzą do ich granicy, ale ok. 50 m dalej jest mokradło ze stawem:
   przed zakupem zbadaj wodę gruntową. **Strzelce Górne** (ok. 175 zł/m²) przekraczają
   budżet o ok. 75 %. Mają lepszy dojazd (28 min) i usługi na miejscu.
-* **Aktualne oferty** (17.12.2026), np. działka 958 m² z MPZP, kanalizacją i wodociągiem w Dziemionnie
+* **Aktualne oferty** (18.12.2026), np. działka 958 m² z MPZP, kanalizacją i wodociągiem w Dziemionnie
   za 91 tys. zł od właściciela (95 zł/m²), działki z WZ we Władysławowie (74–80 zł/m²), tańsza
-  działka z WZ w Oporówku (65 tys. zł, 63 zł/m²) i nowa działka 1064 m² z MPZP w Gorzeniu (115 tys. zł,
-  108 zł/m²): 49 sprawdzonych ogłoszeń (tylko działki ok. 800–1500 m²) jest w [`dane/oferty.csv`](dane/oferty.csv),
+  działka z WZ w Oporówku (65 tys. zł, 63 zł/m²), działka 1064 m² z MPZP w Gorzeniu (115 tys. zł,
+  108 zł/m²), a od 18.12. dwie działki z MPZP w Czarżach (72 i 95 zł/m²) i działka 995 m² z WZ
+  w Stronnie, gmina Dobrcz (93 zł/m²): 55 sprawdzonych ogłoszeń (tylko działki ok. 800–1500 m²) jest w [`dane/oferty.csv`](dane/oferty.csv),
   na stronie (sekcja „Oferty”)
   i w punkcie 6 raportu, razem z oceną biur i listą innych źródeł (portale, przetargi gmin i KOWR,
   licytacje). Otodom ma API tylko dla ogłoszeniodawców (wystawianie własnych ofert), więc cudzych

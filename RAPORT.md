@@ -52,12 +52,15 @@ przed zakupem.*
    Nowe Smolno) oraz studni w zasięgu skażenia po Zachemie (Łęgnowo, Otorowo, Plątnowo).
    Osielsko i Niemcz są świetne pod każdym względem poza ceną: ok. 280–320 zł/m², czyli ok. 3 razy
    więcej niż budżet.
-7. **Aktualne oferty (17.12.2026):** w budżecie są m.in. działka 958 m² z MPZP, kanalizacją
+7. **Aktualne oferty (18.12.2026):** w budżecie są m.in. działka 958 m² z MPZP, kanalizacją
    i wodociągiem w Dziemionnie za 91 tys. zł od właściciela (95 zł/m²), działki 830–1322 m²
    w Januszkowie za 70–105 tys. zł (70–84 zł/m²), działka 1000 m² z WZ w Prądocinie (7. w rankingu)
    za 98 tys. zł. Od 13.12. doszły m.in. trzy działki z WZ we Władysławowie (74–80 zł/m²), a działka
    1040 m² z WZ w Oporówku potaniała do 65 tys. zł (63 zł/m²). 17.12. doszła działka 1064 m² z MPZP
-   w Gorzeniu (23. w rankingu) za 115 tys. zł (108 zł/m²) i pięć ofert na granicy budżetu (113–130 zł/m²). Otodom ma API tylko dla ogłoszeniodawców i blokuje
+   w Gorzeniu (23. w rankingu) za 115 tys. zł (108 zł/m²) i pięć ofert na granicy budżetu (113–130 zł/m²).
+   18.12. doszły dwie działki z MPZP w Czarżach (gmina Dąbrowa Chełmińska, 1001 m² za 72 tys. zł
+   i 1000 m² za 95 tys. zł), działka 995 m² z WZ w Stronnie (gmina Dobrcz, 93 zł/m²) i dwie działki
+   z WZ w Nowym Dąbiu (96 i 110 zł/m²). Otodom ma API tylko dla ogłoszeniodawców i blokuje
    automatyczne sprawdzanie ofert, więc listę prowadzę ręcznie w `dane/oferty.csv` i na stronie www,
    a nowe oferty najlepiej łapać powiadomieniami z portali (punkt 6).
 
@@ -496,12 +499,13 @@ za 90 zł/m² albo mniej, zwłaszcza że szambo trzeba potem regularnie opróżn
 
 ## 6. Ogłoszenia: co jest teraz w ofercie i gdzie szukać
 
-*Stan na 17 grudnia 2026 r. Każde ogłoszenie z listy sprawdziłem na stronie ogłoszenia: na Adresowo,
-Domiporcie albo na stronie biura (dwie działki biura TARA). 17.12. wszystkie 43 ogłoszenia z 16.12. były
-nadal aktywne i bez zmian cen (trzy strony, w tym działki 409/34 biura TARA, były dostępne tylko w kopii
-z 16.12., więc mają w pliku datę 16.12.); doszło 6 nowych, wszystkie z Domiporty. Otodom blokuje automatyczne sprawdzanie
+*Stan na 18 grudnia 2026 r. Ogłoszenia z listy sprawdzam na stronie ogłoszenia (Adresowo, Domiporta,
+strona biura TARA) albo na liście wyników portalu. 18.12. potwierdziłem 38 z 49 ogłoszeń: wszystkie
+aktywne i bez zmian cen, w tym obie działki biura TARA w Smerzynie. 11 ogłoszeń (9 z Adresowo, 2 z Domiporty)
+nie udało się dziś otworzyć ani znaleźć na listach wyników, więc zostawiłem je z wcześniejszą datą
+sprawdzenia (16–17.12.). Doszło 6 nowych ofert (4 z Domiporty, 2 z Adresowo). Otodom blokuje automatyczne sprawdzanie
 (zwraca błąd 403), a tej blokady nie obchodzę. Ogłoszenia z Otodom znane tylko z wyników wyszukiwarki
-usunąłem z listy, bo większość była już nieaktualna albo w archiwum. Pełna lista (49 ofert, tylko działki ok. 800–1500 m²; 16.12.2026 usunięto 9 większych) jest
+usunąłem z listy, bo większość była już nieaktualna albo w archiwum. Pełna lista (55 ofert, tylko działki ok. 800–1500 m²; 16.12.2026 usunięto 9 większych) jest
 w [`dane/oferty.csv`](dane/oferty.csv), a na stronie www w sekcji „Oferty”.*
 
 ### 6.1. Czy da się podpiąć Otodom?
@@ -564,6 +568,8 @@ i pozwolenia na budowę):
 | Łabiszyn (86.), **nowa** | 800 m² (w opisie 813 m²) | 90 000 zł | 113 zł, na granicy | WZ; woda, prąd, szambo | Simple | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-labiszyn-800m2/156800537) |
 | Nowe Dąbie (45.) | 912–1268 m² | 90–120 tys. zł | 90–100 zł | WZ | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-labiszyn-nowe-dabie-912-m2-a7v6x0) |
 | Nowe Dąbie (45.) | 1100 m² | 71 500 zł | 65 zł | WZ; dojazd utwardzony | Ojczenasz Nieruchomości | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-nowe-dabie-1100m2/156369426) |
+| Nowe Dąbie (45.), **nowa** | 1200 m² | 115 000 zł | 96 zł | WZ bezterminowe; prąd, wodociąg w drodze | Nieruchomości Apartament | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-nowe-dabie-1200m2/156952258) |
+| Nowe Dąbie (45.), **nowa** | 1000 m² | 110 000 zł | 110 zł | WZ; woda i prąd przy działce, asfalt | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-labiszyn-nowe-dabie-1-000-m2-k1q5d6) |
 | Wielki Sosnowiec (38.) | 934 m² | 90 000 zł | 96 zł | MPZP; prąd w drodze, woda ok. 100 m | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-labiszyn-wielki-sosnowiec-934-m2-a7i1z1) |
 | Łabiszyn-Wieś (42.) | 926 m² | 83 000 zł | 90 zł | WZ (12 działek przy lesie); wodociąg | Nieruchomości Apartament | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-labiszyn-wies-926m2/155088415) |
 | Władysławowo (65.) | 1105 m² | 83 000 zł | 75 zł | WZ; prąd na działce | Sfera Nieruchomości | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-wladyslawowo-1105m2/154936225) |
@@ -584,9 +590,13 @@ Inne gminy:
 | Prądki, Białe Błota (59.), **nowa** | 1176 m² | 152 880 zł | 130 zł, na granicy | WZ | Ojczenasz Nieruchomości | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-pradki-1176m2/157036869) |
 | Dąbrowa Chełmińska (63.), **nowa** | 1146 m² | 140 000 zł | 122 zł, na granicy | MPZP (MN/U); prąd, woda w ulicy | Ojczenasz Nieruchomości | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-dabrowa-chelminska-1146m2/156987006) |
 | Rynarzewo, Szubin (66.), **nowa** | 911 m² | 110 900 zł | 122 zł, na granicy | pozwolenie na budowę; prąd, woda w drodze | Nesto Nieruchomości | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-rynarzewo-rynarzewo-911m2/157028075) |
+| Czarże, Dąbrowa Chełmińska (84.), **nowa** | 1001 m² | 72 000 zł | 72 zł | MPZP (według ogłoszenia); media bez informacji | Nieruchomości Apartament | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-czarze-1001m2/156996744) |
+| Czarże, Dąbrowa Chełmińska (84.), **nowa** | 1000 m² | 95 000 zł | 95 zł | MPZP (według ogłoszenia); media bez informacji | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-dabrowa-chelminska-czarze-1-000-m2-v6d9i3) |
+| Stronno, Dobrcz (103.), **nowa** | 995 m² | 92 535 zł | 93 zł | WZ (4 działki 995–1048 m²); woda w drodze, prąd, szambo | VENDI | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-stronno-995m2/156607813) |
+| Małe Rudy, Szubin (74.), **nowa** | 908 m² | 104 420 zł | 115 zł, na granicy | WZ; prąd, wodociąg, dojazd utwardzony | Atlantis Nieruchomości | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-male-rudy-sloneczna-908m2/156877466) |
 
-Przyłęki, Prądocin, Prądki, Kruszyn Krajeński i Łabiszyn mają typową cenę ponad budżetem, ale te
-oferty się w nim mieszczą albo są na granicy. Gorzeń ma typową cenę na granicy budżetu, a ta oferta
+Przyłęki, Prądocin, Prądki, Kruszyn Krajeński, Łabiszyn, Stronno i Małe Rudy mają typową cenę ponad
+budżetem, ale te oferty się w nim mieszczą albo są na granicy. Gorzeń ma typową cenę na granicy budżetu, a ta oferta
 się w nim mieści.
 
 W pliku są też oferty z Ojrzanowa (od 54 zł/m²), Oporówka, Nowego Dworu, Kobylarni, Jakubowa, Nowego
@@ -595,6 +605,15 @@ Smolna, Dobromierza, Pszczółczyna i Olimpina. W miejscowości Strzelce Górne 
 629 860 zł, 140 zł/m²) usunięto 16.12.2026 jako za dużą, a pozostałe znane oferty kosztują 248
 i 335 zł/m².
 
+* **Nowe 18.12.2026 (6 ofert):** najciekawsze są **dwie działki z MPZP w Czarżach** (gmina Dąbrowa
+  Chełmińska z uchwalonym planem ogólnym, 84. w rankingu): 1001 m² za 72 tys. zł (72 zł/m², Nieruchomości
+  Apartament) i 1000 m² za 95 tys. zł od właściciela (95 zł/m²). Żadne z ogłoszeń nie podaje mediów ani
+  numeru planu: poproś o wypis i wyrys. W gminie Dobrcz (tej samej co Strzelce Górne) jest **działka
+  995 m² z WZ w Stronnie** za 92 535 zł (93 zł/m², VENDI; cztery działki 995–1048 m², woda w drodze,
+  szambo); gmina nie ma planu ogólnego, więc poproś o kopię decyzji WZ. Blisko Smerzyna doszły dwie
+  działki z WZ w **Nowym Dąbiu**: 1200 m² za 115 tys. zł (96 zł/m², Nieruchomości Apartament, od
+  południa i zachodu stawy) i 1000 m² za 110 tys. zł od właściciela (110 zł/m², woda i prąd przy działce).
+  Na granicy budżetu: **Małe Rudy** (908 m² z WZ, 115 zł/m², Atlantis; wieś nisko w dolinie Noteci).
 * **Nowe 17.12.2026 (6 ofert z Domiporty):** najciekawsza jest działka **1064 m² z MPZP w Gorzeniu**
   (gmina Nakło nad Notecią, 23. w rankingu) za 115 tys. zł (108 zł/m², mieści się w budżecie),
   ale ogłoszenie podaje tylko prąd przy działce, a w opisie pisze o „Kaźmierowie – Gorzeniu”: zapytaj
@@ -615,9 +634,13 @@ i 335 zł/m².
   [1097 m² z aktualnymi WZ za 60 335 zł](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-smolniki-1097m2/156226656)
   (55 zł/m², biuro Nieruchomości Twój Dom), ok. 800 m od Szubina, prąd w drodze, woda z własnego
   ujęcia. Wsi nie ma w rankingu, a do Bydgoszczy jest stąd ok. 30 km.
-* **Strzelce Górne, 17.12.2026:** wyszukiwarka pokazuje tylko ogłoszenia z Otodom (np. działki 836 m²
-  i 1373 m²), bez ceny w wynikach. Nie znalazłem ich na Adresowo ani Domiporcie, więc ich nie dopisałem.
-  Sprawdź je sam na Otodom.
+* **Strzelce Górne, 18.12.2026:** na Domiporcie biuro Ojczenasz wystawia działki 1373 m²
+  ([347 369 zł, 253 zł/m²](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-strzelce-gorne-1373m2/154485374);
+  prąd, woda i kanalizacja, przy drodze gminnej), 1474 m² (299 222 zł) i 1527 m² (309 981 zł), obie po
+  203 zł/m². Wszystkie są ok. 2–2,5 raza droższe niż budżet, więc ich nie dopisałem. Wyszukiwarka
+  pokazuje też ogłoszenia z Otodom (m.in. 836 m², 1373 m², ul. Wilcza, nowe osiedle działek), bez ceny
+  w wynikach i bez potwierdzenia na innym portalu: sprawdź je sam na Otodom. Najtańsza oferta w gminie
+  Dobrcz z listy to Stronno (93 zł/m², wyżej).
 * **Nowe od 13.12.2026:** trzy działki z WZ we Władysławowie (tabela wyżej) i działka 860 m²
   w Kobylarni (Ojczenasz, 88 zł/m²). Działki Ojczenasz we Władysławowie leżą, jak oferta Home Estate,
   ok. 600 m od jeziora Bagno: zapytaj o numery działek, bo to mogą być te same grunty. Wieś leży nisko
@@ -634,6 +657,8 @@ i 335 zł/m².
   115 zł/m², na granicy budżetu) z WZ (zabudowa do 250 m²); obok jest 418/4 (988 m²). Wsi Załachowo
   nie ma w rankingu (nie ma dla niej wskaźników), dlatego tych ofert nie ma w `dane/oferty.csv`.
   W obrębie Załachowo leżą też Twoje działki 409/34 i 409/35.
+* **Nowa Wioska (gmina Nowa Wieś Wielka, poza rankingiem):** na Domiporcie działka 1119 m² za 95 115 zł
+  (85 zł/m²); ogłoszenia nie otworzyłem, więc nie znam podstawy zabudowy.
 * **Tarkowo Dolne (gmina Nowa Wieś Wielka, poza rankingiem):**
   [1042 m² z WZ za 98 000 zł](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-tarkowo-dolne-1042m2/157023085)
   (94 zł/m², Nieruchomości Apartament). Wsi nie ma w rankingu, więc ta oferta jest tylko tutaj.
@@ -655,7 +680,12 @@ i 335 zł/m².
   ma MPZP ani WZ. Do tego spór o fermę drobiu w okolicy.
 * **„Kupujący nie płaci PCC”** w ogłoszeniach Biura Nieruchomości Magdalena Grochowska zwykle znaczy,
   że sprzedaje firma z VAT (wliczonym w cenę), a nie że jest taniej.
-* **Oferty szybko się zmieniają:** 17.12. żadne ogłoszenie z listy nie zniknęło i żadne nie zmieniło
+* **Oferty szybko się zmieniają:** 18.12. żadne z 38 potwierdzonych ogłoszeń nie zniknęło i żadne nie
+  zmieniło ceny. Poza listą zniknęły: na Adresowo działki w Nowym Dąbiu (947 m² za 89 965 zł i 1000 m²
+  po 85 zł/m²), w Wielkim Sosnowcu (1075 m² za 117 175 zł), w Łabiszynie-Wsi (1032 m² za 98 040 zł),
+  we Władysławowie (967 m² za 87 030 zł) i w Kobylarni przy ul. Dąbrowa (1234 m²), a na Domiporcie
+  działki z WZ w Dobromierzu (972 m² za 99 tys. zł) i w Stronnie (1224 m² za 95 tys. zł) są już
+  nieaktualne. 17.12. żadne ogłoszenie z listy nie zniknęło i żadne nie zmieniło
   ceny, ale na Adresowo usunięto ogłoszenie działki 930 m² z MPZP przy ul. Prostej w Prądocinie
   (109 tys. zł, od właściciela; nie było na liście). 16.12. działka 1040 m² w Oporówku potaniała z 78 do 65 tys. zł.
   Działka 830 m² w Januszkowie potaniała z 83 do 69,9 tys. zł
@@ -679,15 +709,15 @@ wyszukiwarki, bez szczegółów).
 
 | Biuro | Siedziba | Na Otodom od | Ofert w profilu | Co ustaliłem |
 |---|---|---|---:|---|
-| [Nieruchomości Apartament](https://www.otodom.pl/pl/firmy/biura-nieruchomosci/nieruchomosci-apartament-ID311311) | Bydgoszcz, ul. Marii Konopnickiej 60 (w części ogłoszeń ul. Poznańska 27/1) | 2011 | 237 | duże, długo działające biuro; ma też oddział w Chojnicach; oferty w Klotyldowie i Nowym Smolnie, od 17.12. także w Gorzeniu |
-| [Atlantis Nieruchomości](https://www.otodom.pl/pl/firmy/biura-nieruchomosci/atlantis-nieruchomosci-ID10651005) | Bydgoszcz, ul. Seminaryjna 10/11 | 2025 | 65 | bardzo krótko na Otodom; profil także na [Sonarhome](https://sonarhome.pl/agencja-nieruchomosci/atlantis-nieruchomosci-CPa8Tp8h) |
+| [Nieruchomości Apartament](https://www.otodom.pl/pl/firmy/biura-nieruchomosci/nieruchomosci-apartament-ID311311) | Bydgoszcz, ul. Marii Konopnickiej 60 (w części ogłoszeń ul. Poznańska 27/1) | 2011 | 237 | duże, długo działające biuro; ma też oddział w Chojnicach; oferty w Klotyldowie i Nowym Smolnie, od 17.12. także w Gorzeniu, od 18.12. w Nowym Dąbiu i Czarżach |
+| [Atlantis Nieruchomości](https://www.otodom.pl/pl/firmy/biura-nieruchomosci/atlantis-nieruchomosci-ID10651005) | Bydgoszcz, ul. Seminaryjna 10/11 | 2025 | 65 | bardzo krótko na Otodom; profil także na [Sonarhome](https://sonarhome.pl/agencja-nieruchomosci/atlantis-nieruchomosci-CPa8Tp8h); w ogłoszeniu z Małych Rud adres ul. Marii Curie-Skłodowskiej 19A |
 | [Nieruchomości Ojczenasz](https://www.otodom.pl/pl/firmy/biura-nieruchomosci/nieruchomosci-ojczenasz-ID93963) | Bydgoszcz, ul. Gdańska 1 | 2008 | ok. 97 (81 na sprzedaż, 16 na wynajem) | długo działające biuro z własną stroną (www.ojczenasz.com, według ogłoszeń); wiele działek w gminach Łabiszyn, Nowa Wieś Wielka, Dąbrowa Chełmińska i Sicienko, od 16.12. także we Władysławowie i Kobylarni, od 17.12. w Prądkach i Dąbrowie Chełmińskiej; profil także na [Sonarhome](https://sonarhome.pl/agencja-nieruchomosci/biuro-nieruchomosciami-ojczenasz-1Yx1473s) |
 | Home Estate (oddział Bydgoszcz) | Bydgoszcz | b.d. | b.d. | sieć biur; profilu biura na Otodom nie znalazłem, są profile agentów; działki w Nowym Smolnie i Władysławowie (w ogłoszeniu podano Annowo) |
 | [Sfera Nieruchomości s.c.](https://www.otodom.pl/pl/firmy/biura-nieruchomosci/sfera-nieruchomosci-s-c-ID702869) | Bydgoszcz, ul. Gdańska 68 | 2014 | ok. 208 | duże biuro z własną stroną (sfera-nieruchomosci.pl, według ogłoszenia); działka we Władysławowie |
 | [TARA Nieruchomości](https://www.otodom.pl/pl/firmy/biura-nieruchomosci/biuro-posrednictwa-w-obrocie-nieruchomosciami-tara-maria-rogaczewska-ID10581016) (Biuro Pośrednictwa w Obrocie Nieruchomościami Tara Maria Rogaczewska) | Żnin, ul. Czarnieckiego 5 | 2025 | 20 | własna strona [nieruchomoscitara.pl](https://nieruchomoscitara.pl/oferty/) z 45 ofertami (25 działek, prawie wszystkie na Pałukach, poza obszarem tej analizy); pośrednik z państwową licencją nr 5308 (takie licencje wydawano do 2014 r.); według ogłoszeń członek stowarzyszenia pośredników SPONPiK w Bydgoszczy, Maria Rogaczewska jest na [liście członków](https://sponpk.kip.pl/czlonkowie/maria-rogaczewska/); działki w Smerzynie sprzedaje na wyłączność |
 | [Mazaro Nieruchomości](https://www.otodom.pl/pl/firmy/biura-nieruchomosci/mazaro-nieruchomosci-ID9191962) | Bydgoszcz, ul. Inowrocławska 56 | 2023 | 66 | głównie mieszkania w Bydgoszczy; na [Sonarhome](https://sonarhome.pl/agencja-nieruchomosci/mazaro-nieruchomosci-vUtRKwKN) 19 transakcji i jedna opinia; działka we Władysławowie (sprzedaż na zlecenie właściciela) |
 | [Simple](https://sonarhome.pl/agencja-nieruchomosci/simple-CMXZNGwF) | Bydgoszcz, ul. Gdańska 160 | b.d. | 302 (Sonarhome) | na Sonarhome 3 opinie (5/5), brak danych o transakcjach; na Otodom kilka profili „Simple” / „Grupa Simple” (głównie mieszkania i lokale w Bydgoszczy); działka w Łabiszynie (ogłoszenie z niedokończonym opisem) |
-| VENDI Sp. z o.o. ([Otodom](https://www.otodom.pl/pl/firmy/biura-nieruchomosci/vendi-ID11365852)) | Bydgoszcz, ul. Graniczna 6/U4 | b.d. | b.d. | spółka; na Otodom głównie mieszkania w Bydgoszczy; działki w Kruszynie Krajeńskim i Kanii (gmina Barcin) |
+| VENDI Sp. z o.o. ([Otodom](https://www.otodom.pl/pl/firmy/biura-nieruchomosci/vendi-ID11365852)) | Bydgoszcz, ul. Graniczna 6/U4 | b.d. | b.d. | spółka; na Otodom głównie mieszkania w Bydgoszczy; działki w Kruszynie Krajeńskim, Kanii (gmina Barcin) i od 18.12. w Stronnie (gmina Dobrcz) |
 | Nesto Nieruchomości Sp. z o.o. ([Otodom](https://www.otodom.pl/pl/firmy/biura-nieruchomosci/nesto-nieruchomosci-ID11512268)) | Bydgoszcz, ul. Gołębia 85/2 | b.d. | 50 na [Domiporcie](https://www.domiporta.pl/katalog-firm/biura-nieruchomosci/nesto-nieruchomosci-sp-z-o-o-53916) | spółka bez własnej strony; głównie mieszkania w Bydgoszczy, także działki w Rynarzewie, Białych Błotach, Szubinie, Sicienku i Dobrczu; nowe osiedle działek w Rynarzewie (z WZ i pozwoleniami) |
 | Biuro Nieruchomości Magdalena Grochowska | Bydgoszcz, ul. Sandomierska 38/2 | 2021 | 21 | w [katalogu biur Otodom](https://www.otodom.pl/bydgoszcz/firmy/biura-nieruchomosci/) oznaczone jako deweloper (oferty za 69–899 tys. zł); działki z WZ w Dobromierzu, Jakubowie i Kobylarni; w części ogłoszeń „kupujący nie płaci PCC” (sprzedaż z VAT) |
 
