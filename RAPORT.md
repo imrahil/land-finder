@@ -52,7 +52,7 @@ przed zakupem.*
    Nowe Smolno) oraz studni w zasięgu skażenia po Zachemie (Łęgnowo, Otorowo, Plątnowo).
    Osielsko i Niemcz są świetne pod każdym względem poza ceną: ok. 280–320 zł/m², czyli ok. 3 razy
    więcej niż budżet.
-7. **Aktualne oferty (20.12.2026):** w budżecie są m.in. działka 958 m² z MPZP, kanalizacją
+7. **Aktualne oferty (21.12.2026):** w budżecie są m.in. działka 958 m² z MPZP, kanalizacją
    i wodociągiem w Dziemionnie za 91 tys. zł od właściciela (95 zł/m²), działki 830–1322 m²
    w Januszkowie za 70–105 tys. zł (70–84 zł/m²), działka 1000 m² z WZ w Prądocinie (7. w rankingu)
    za 98 tys. zł. Od 13.12. doszły m.in. trzy działki z WZ we Władysławowie (74–80 zł/m²), a działka
@@ -60,10 +60,12 @@ przed zakupem.*
    w Gorzeniu (23. w rankingu) za 115 tys. zł (108 zł/m²) i pięć ofert na granicy budżetu (113–130 zł/m²).
    18.12. doszły dwie działki z MPZP w Czarżach (gmina Dąbrowa Chełmińska, 1001 m² za 72 tys. zł
    i 1000 m² za 95 tys. zł), działka 995 m² z WZ w Stronnie (gmina Dobrcz, 93 zł/m²) i dwie działki
-   z WZ w Nowym Dąbiu (96 i 110 zł/m²). 20.12. potwierdziłem 48 z 55 ogłoszeń bez zmian cen, usunąłem
-   2 zarchiwizowane (Władysławowo 75 tys. zł i Prądki) i dopisałem działkę 808 m² w Łabiszynie-Wsi
-   (90 zł/m², od właściciela, bez informacji o WZ) oraz 1000 m² we Władysławowie z WZ tylko na dom
-   z płaskim dachem (79 zł/m²). Na Otodom najtańsza działka w miejscowości Strzelce Górne w zakresie
+   z WZ w Nowym Dąbiu (96 i 110 zł/m²). 20.12. usunąłem 2 zarchiwizowane ogłoszenia (Władysławowo
+   75 tys. zł i Prądki) i dopisałem działkę 808 m² w Łabiszynie-Wsi (90 zł/m², od właściciela, bez
+   informacji o WZ) oraz 1000 m² we Władysławowie z WZ tylko na dom z płaskim dachem (79 zł/m²).
+   21.12. dopisałem działkę 993 m² z WZ w Stronnie (gmina Dobrcz, 95 tys. zł, 96 zł/m²) i 839 m² z WZ
+   we Władysławowie od właściciela (101 tys. zł, 120 zł/m², na granicy); żadne sprawdzone ogłoszenie nie
+   zniknęło ani nie zmieniło ceny. Na Otodom najtańsza działka w miejscowości Strzelce Górne w zakresie
    800–1500 m² kosztuje 130 zł/m² (1373 m² z WZ, biuro Novator); nie dopisałem jej, bo nie udało się
    jej zweryfikować poza Otodom. Otodom ma API tylko dla ogłoszeniodawców i blokuje
    automatyczne sprawdzanie ofert, więc listę prowadzę ręcznie w `dane/oferty.csv` i na stronie www,
@@ -504,14 +506,16 @@ za 90 zł/m² albo mniej, zwłaszcza że szambo trzeba potem regularnie opróżn
 
 ## 6. Ogłoszenia: co jest teraz w ofercie i gdzie szukać
 
-*Stan na 20 grudnia 2026 r. Ogłoszenia z listy sprawdzam na stronie ogłoszenia (Adresowo, Domiporta,
-strona biura TARA). 20.12. potwierdziłem 48 z 55 ogłoszeń: wszystkie aktywne i bez zmian cen, w tym obie
-działki biura TARA w Smerzynie. Dwa ogłoszenia z Domiporty były już w archiwum (Władysławowo 1000 m²
-za 75 tys. zł i Prądki 1176 m² za 152 880 zł), więc je usunąłem. Pięciu ogłoszeń z Adresowo nie udało się
-potwierdzić (strona bez treści ogłoszenia i bez informacji o usunięciu), więc zostawiłem je z wcześniejszą
-datą sprawdzenia (17–18.12.). Doszły 2 nowe oferty. Otodom sprawdziłem w przeglądarce jak zwykły
+*Stan na 21 grudnia 2026 r. Ogłoszenia z listy sprawdzam na stronie ogłoszenia (Adresowo, Domiporta,
+strona biura TARA). 21.12. narzędzie do pobierania stron otwierało tylko strony znalezione przez
+wyszukiwarkę, więc na bieżąco sprawdziłem 10 z 55 ogłoszeń: wszystkie aktywne i bez zmian cen. Kilka
+kolejnych było dostępnych tylko w kopii z 17–18.12. (też aktywne, bez zmian), a reszty, w tym strony
+biura TARA ze Smerzynem, nie dało się dziś otworzyć. Te ogłoszenia mają wcześniejszą datę sprawdzenia
+(17–20.12.). Doszły 2 nowe oferty (Stronno i Władysławowo). 20.12. potwierdziłem 48 z 55 ogłoszeń, w tym obie
+działki biura TARA w Smerzynie, i usunąłem dwa zarchiwizowane (Władysławowo 1000 m² za 75 tys. zł
+i Prądki 1176 m² za 152 880 zł). Otodom sprawdziłem w przeglądarce jak zwykły
 odwiedzający (bez blokady): najciekawsze oferty tylko z Otodom opisuję niżej, do listy ich nie dopisuję
-bez weryfikacji na innym portalu albo stronie biura. Pełna lista (55 ofert, tylko działki ok. 800–1500 m²; 16.12.2026 usunięto 9 większych) jest
+bez weryfikacji na innym portalu albo stronie biura. Pełna lista (57 ofert, tylko działki ok. 800–1500 m²; 16.12.2026 usunięto 9 większych) jest
 w [`dane/oferty.csv`](dane/oferty.csv), a na stronie www w sekcji „Oferty”.*
 
 ### 6.1. Czy da się podpiąć Otodom?
@@ -584,6 +588,7 @@ i pozwolenia na budowę):
 | Władysławowo (65.), **nowa** | 1000 m² | 79 000 zł | 79 zł | WZ tylko na dom z płaskim dachem; prąd i wodociąg w pobliżu | Jagła Nieruchomości | [nspot](https://nspot.pl/oferta/show/sprzedam/Dzialka/kujawsko-pomorskie/18458128.html) |
 | Władysławowo (65.), **nowa** | 1000 m² | 80 000 zł | 80 zł | WZ; prąd i woda w drodze | Ojczenasz Nieruchomości | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-wladyslawowo-1000m2/157036856) |
 | Władysławowo (65.), **nowa** | 1200 m² | 89 000 zł | 74 zł | WZ; prąd w drodze, wodociąg ok. 120 m | Mazaro Nieruchomości | [adresowo](https://adresowo.pl/o/dzialka-budowlana-labiszyn-wladyslawowo-1-200-m2-y4z2b4) |
+| Władysławowo (65.), **nowa 21.12.** | 839 m² | 101 000 zł | 120 zł, na granicy | WZ; prąd i woda podłączone, droga wewnętrzna | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-labiszyn-wladyslawowo-839-m2-s4w3p5) |
 
 Inne gminy:
 
@@ -599,6 +604,7 @@ Inne gminy:
 | Czarże, Dąbrowa Chełmińska (84.), **nowa** | 1001 m² | 72 000 zł | 72 zł | MPZP (według ogłoszenia); media bez informacji | Nieruchomości Apartament | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-czarze-1001m2/156996744) |
 | Czarże, Dąbrowa Chełmińska (84.), **nowa** | 1000 m² | 95 000 zł | 95 zł | MPZP (według ogłoszenia); media bez informacji | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-dabrowa-chelminska-czarze-1-000-m2-v6d9i3) |
 | Stronno, Dobrcz (103.), **nowa** | 995 m² | 92 535 zł | 93 zł | WZ (4 działki 995–1048 m²); woda w drodze, prąd, szambo | VENDI | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-stronno-995m2/156607813) |
+| Stronno, Dobrcz (103.), **nowa 21.12.** | 993 m² | 95 000 zł | 96 zł | WZ; prąd przy działce, woda w drodze, dojazd utwardzony | Nieruchomości Apartament | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-stronno-993m2/155088410) |
 | Małe Rudy, Szubin (74.), **nowa** | 908 m² | 104 420 zł | 115 zł, na granicy | WZ; prąd, wodociąg, dojazd utwardzony | Atlantis Nieruchomości | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-male-rudy-sloneczna-908m2/156877466) |
 
 Przyłęki, Prądocin, Kruszyn Krajeński, Łabiszyn, Stronno i Małe Rudy mają typową cenę ponad
@@ -611,6 +617,23 @@ Smolna, Dobromierza, Pszczółczyna i Olimpina. W miejscowości Strzelce Górne 
 629 860 zł, 140 zł/m²) usunięto 16.12.2026 jako za dużą, a pozostałe znane oferty kosztują 248
 i 335 zł/m².
 
+* **Nowe 21.12.2026 (2 oferty):** w **Stronnie** (gmina Dobrcz, ta sama co Strzelce Górne) Nieruchomości
+  Apartament wystawia działkę 993 m² z wydanymi WZ za 95 tys. zł (96 zł/m², mieści się w budżecie; prąd
+  przy działce, woda w drodze, dojazd utwardzony). Gmina nie ma planu ogólnego, więc poproś o kopię
+  decyzji WZ. Sąsiednia działka tego biura (1002 m² za 99 tys. zł) ma WZ tylko na działkę obok. Biuro
+  homfi wystawia w Stronnie cztery sąsiednie działki 995 m² z WZ po 110 tys. zł (111 zł/m²); to mogą być
+  te same działki co w ofercie VENDI (995–1048 m² za 93 zł/m²), więc porównaj numery działek. We
+  **Władysławowie** właściciel sprzedaje działkę 169/22 (839 m², WZ, prąd i woda podłączone) za 101 tys. zł
+  (120 zł/m², na granicy budżetu, do negocjacji), z dojazdem drogą wewnętrzną. Tam też właściciel
+  wystawia 1087 m² za 150 tys. zł (138 zł/m², ponad budżetem; według ogłoszenia pozwolenie na budowę
+  i fundamenty), a biuro Magdalena Grochowska 846 m² z WZ za 139 tys. zł (164 zł/m²); tych nie dopisuję.
+  W **Gorzeniu** na Adresowo było (już usunięte) ogłoszenie właściciela działki 1064 m², nr 210/19,
+  obręb 0003, za 140 tys. zł. To najpewniej ta sama działka, którą Nieruchomości Apartament sprzedaje za
+  115 tys. zł: z numerem sprawdzisz MPZP w geoportalu gminy. W **Prądocinie** biuro Capital Home
+  wystawia działki 950–1200 m² po 50 zł/m², ale tylko z przeznaczeniem w studium, bez MPZP i WZ: w gminie
+  Nowa Wieś Wielka nowe WZ są możliwe już tylko w obszarze uzupełnienia zabudowy (punkt 5.1), więc tej
+  oferty nie dopisuję. Do sprawdzenia: w **Nowym Dąbiu** Nieruchomości Apartament ma też działki
+  1000–1200 m² z WZ po 110 zł/m² (Domiporta, widoczne tylko w kopii z 18.12.).
 * **Nowe 20.12.2026 (2 oferty) i usunięte (2):** w **Łabiszynie-Wsi** właściciel sprzedaje działki przy
   drodze gminnej, przykładowa 808 m² za 72 720 zł (90 zł/m², woda i prąd w drodze), ale ogłoszenie nie
   podaje MPZP ani WZ, a gmina Łabiszyn nie ma planu ogólnego: zapytaj o decyzję WZ. We **Władysławowie**
@@ -708,7 +731,11 @@ i 335 zł/m².
   ma MPZP ani WZ. Do tego spór o fermę drobiu w okolicy.
 * **„Kupujący nie płaci PCC”** w ogłoszeniach Biura Nieruchomości Magdalena Grochowska zwykle znaczy,
   że sprzedaje firma z VAT (wliczonym w cenę), a nie że jest taniej.
-* **Oferty szybko się zmieniają:** 20.12. żadne z 48 potwierdzonych ogłoszeń nie zmieniło ceny; 2 ogłoszenia
+* **Oferty szybko się zmieniają:** 21.12. żadne z 10 sprawdzonych na bieżąco ogłoszeń nie zniknęło
+  i nie zmieniło ceny; poza listą usunięto na Adresowo działki we Władysławowie (998 m² za 104 790 zł,
+  WZ), w Nowym Dąbiu (1000 m², 85 zł/m²), w Rynarzewie (1017 m² za 145 tys. zł i 939 m²) i w Gorzeniu
+  (1064 m², ogłoszenie właściciela), a na Domiporcie działkę 1059 m² z MPZP w Czarżach (95 310 zł).
+  20.12. żadne z 48 potwierdzonych ogłoszeń nie zmieniło ceny; 2 ogłoszenia
   z Domiporty były w archiwum (wyżej), a 5 z Adresowo nie dało się potwierdzić. 18.12. żadne z 38 potwierdzonych ogłoszeń nie zniknęło i żadne nie
   zmieniło ceny. Poza listą zniknęły: na Adresowo działki w Nowym Dąbiu (947 m² za 89 965 zł i 1000 m²
   po 85 zł/m²), w Wielkim Sosnowcu (1075 m² za 117 175 zł), w Łabiszynie-Wsi (1032 m² za 98 040 zł),
