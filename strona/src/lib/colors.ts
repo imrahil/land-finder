@@ -71,5 +71,5 @@ export function planningBadge(planning: string): string {
     return 'bg-rose-100 text-rose-800 ring-rose-600/30'
   }
 
-  return 'bg-slate-100 text-slate-600 ring-slate-400/30'
+  return 'bg-moss-100 text-moss-600 ring-moss-400/30'
 }

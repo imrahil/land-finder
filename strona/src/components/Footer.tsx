@@ -1,18 +1,20 @@
 import { REPO_URL } from '../lib/report'
+import type { Params } from '../types'
 
-export function Footer() {
+export function Footer({ params }: { params: Params | null }) {
   const built = new Date(__BUILD_DATE__).toLocaleDateString('pl-PL', { day: 'numeric', month: 'long', year: 'numeric' })
 
   return (
-    <footer className="border-t border-slate-200 bg-white">
-      <div className="mx-auto max-w-7xl space-y-1 px-4 pt-6 pb-24 text-sm text-slate-500 sm:px-6 sm:pb-6">
+    <footer className="bg-pine-900 text-pine-200">
+      <div className="mx-auto max-w-7xl grid gap-x-10 gap-y-3 px-4 pt-8 pb-28 text-sm sm:px-6 sm:pb-10 md:grid-cols-[2fr_1fr]">
         <p>
           To analiza pomocnicza, nie wycena ani porada prawna. Przed zakupem sprawdź konkretną działkę w gminie
           (MPZP, warunki zabudowy, plan ogólny), w księdze wieczystej i na mapach zagrożenia powodziowego.
         </p>
         <p>
-          Wersja {__APP_VERSION__} · zbudowano {built} ·{' '}
-          <a href={REPO_URL} className="underline hover:text-slate-700">kod i dane na GitHubie</a>
+          {params && <>Stan danych: {params.stan_na} · </>}
+          wersja {__APP_VERSION__} · zbudowano {built} ·{' '}
+          <a href={REPO_URL} className="underline hover:text-white">kod i dane na GitHubie</a>
         </p>
       </div>
     </footer>

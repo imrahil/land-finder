@@ -15,6 +15,13 @@ test('podsumowanie pokazuje budżet, najlepsze miejscowości w budżecie i obu f
   await expect(favourites).toContainText('Smerzyn')
 })
 
+test('kropka na mapie startowej otwiera miejscowość na podstronie mapy', async ({ page }) => {
+  // Favourites are drawn last, on top of the others.
+  await page.getByTestId('hero-dot').last().click()
+  await expect(page).toHaveURL(/#\/mapa$/)
+  await expect(page.locator('.leaflet-popup-content')).toContainText(/Smerzyn|Strzelce Górne/)
+})
+
 test('podstrony mają własne adresy, a stare linki dalej działają', async ({ page }) => {
   await page.getByRole('link', { name: 'Oferty', exact: true }).click()
   await expect(page).toHaveURL(/#\/oferty$/)
@@ -121,5 +128,16 @@ test.describe('telefon', () => {
 
     await page.getByTestId('bottom-nav').getByRole('link', { name: 'Mapa' }).click()
     await expect(page.getByTestId('map')).toBeVisible()
+  })
+
+  test('żadna podstrona nie przewija się w bok', async ({ page }) => {
+    for (const [hash, id] of [['', 'podsumowanie'], ['mapa', 'mapa'], ['ranking', 'ranking'], ['oferty', 'oferty'], ['raport', 'raport'], ['dane', 'dane']]) {
+      await page.goto(`./#/${hash}`)
+      await expect(page.locator(`section#${id}`)).toBeVisible()
+
+      const sideways = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)
+
+      expect(sideways, id).toBeLessThanOrEqual(1)
+    }
   })
 })
