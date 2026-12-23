@@ -3,7 +3,7 @@ import { formatMinutes, formatPrice } from '../lib/format'
 import { summarize } from '../lib/places'
 import { extractSection, renderMarkdown } from '../lib/report'
 import type { Params, Place } from '../types'
-import { BudgetBadge } from './ui'
+import { BudgetBadge, ScoreRing } from './ui'
 
 interface SummaryProps {
   places: Place[]
@@ -18,86 +18,129 @@ export function Summary({ places, params, report, onSelect }: SummaryProps) {
   const keyPoints = useMemo(() => renderMarkdown(extractSection(report, 'W skrócie'), []).html, [report])
 
   return (
-    <div className="space-y-4 sm:space-y-8">
-      <div className="grid gap-4 lg:grid-cols-3">
-        <Card
-          title="Najlepsze w budżecie"
-          hint={`typowa cena do ${params.miesci_sie_do_zl_m2} zł/m²`}
-          testId="summary-in-budget"
-          places={summary.inBudget}
-          rankedTotal={rankedTotal}
-          onSelect={onSelect}
-        />
-        <Card
-          title="Na granicy budżetu"
-          hint={`typowo do ${params.na_granicy_do_zl_m2} zł/m², tańsze oferty się zdarzają`}
-          testId="summary-borderline"
-          places={summary.borderline}
-          rankedTotal={rankedTotal}
-          onSelect={onSelect}
-        />
-        <Card
+    <div className="space-y-4 sm:space-y-6">
+      <Panel
+        title="Najlepsze w budżecie"
+        hint={`typowa cena do ${params.miesci_sie_do_zl_m2} zł/m²`}
+        testId="summary-in-budget"
+        className="bg-canola-400 text-pine-950"
+        columns="md:grid-cols-3"
+        places={summary.inBudget}
+        rankedTotal={rankedTotal}
+        onSelect={onSelect}
+      />
+      <div className="grid gap-4 sm:gap-6 lg:grid-cols-2">
+        <Panel
           title="Twoi faworyci"
           hint="porównaj z najlepszymi w budżecie"
           testId="summary-favourites"
+          className="bg-pine-900 text-white"
+          columns="sm:grid-cols-2"
           places={summary.favourites}
+          rankedTotal={rankedTotal}
+          onSelect={onSelect}
+        />
+        <Panel
+          title="Na granicy budżetu"
+          hint={`typowo do ${params.na_granicy_do_zl_m2} zł/m², tańsze oferty się zdarzają`}
+          testId="summary-borderline"
+          className="bg-moss-100 text-pine-950"
+          columns="sm:grid-cols-2"
+          places={summary.borderline}
           rankedTotal={rankedTotal}
           onSelect={onSelect}
         />
       </div>
       {keyPoints && (
-        <div className="rounded-xl border border-slate-200 bg-white p-4 sm:p-6">
-          <h3 className="text-lg font-semibold text-slate-900">W skrócie</h3>
-          <div className="prose prose-sm prose-slate mt-3 max-w-none break-words sm:prose-base prose-a:text-emerald-700" dangerouslySetInnerHTML={{ __html: keyPoints }} />
+        <div className="grid gap-x-10 gap-y-3 py-6 sm:py-10 lg:grid-cols-[14rem_minmax(0,1fr)]">
+          <h3 className="self-start text-2xl font-extrabold tracking-tight text-pine-900 font-stretch-expanded sm:text-3xl lg:sticky lg:top-24">W skrócie</h3>
+          <div className="prose prose-sm max-w-none break-words sm:prose-base" dangerouslySetInnerHTML={{ __html: keyPoints }} />
         </div>
       )}
     </div>
   )
 }
 
-interface CardProps {
+interface PanelProps {
   title: string
   hint: string
   testId: string
+  /** Ground and text colour; the score bars inside follow the text colour. */
+  className: string
+  columns: string
   places: Place[]
   rankedTotal: number
   onSelect: (key: string) => void
 }
 
-function Card({ title, hint, testId, places, rankedTotal, onSelect }: CardProps) {
+function Panel({ title, hint, testId, className, columns, places, rankedTotal, onSelect }: PanelProps) {
   return (
-    <div data-testid={testId} className="rounded-xl border border-slate-200 bg-white p-4">
-      <h3 className="px-2 text-base font-semibold text-slate-900">{title}</h3>
-      <p className="px-2 text-sm text-slate-500">{hint}</p>
-      <ul className="mt-2 divide-y divide-slate-100">
+    <div data-testid={testId} className={`rounded-3xl p-2 sm:p-4 ${className}`}>
+      <div className="px-3 pt-3 sm:px-4">
+        <h3 className="text-xl font-extrabold tracking-tight font-stretch-expanded sm:text-2xl">{title}</h3>
+        <p className="mt-0.5 text-sm opacity-80">{hint}</p>
+      </div>
+      <ul className={`mt-2 grid ${columns}`}>
         {places.map((place) => (
-          <li key={place.key}>
+          <li key={place.key} className="min-w-0">
             <button
               type="button"
               onClick={() => onSelect(place.key)}
-              className="min-h-11 w-full rounded-lg p-2 text-left hover:bg-slate-50 active:bg-emerald-50"
+              className="flex h-full w-full cursor-pointer flex-col rounded-2xl p-3 text-left transition-colors hover:bg-white/20 active:bg-white/30 sm:p-4"
               title="Pokaż na mapie"
             >
-              <div className="flex items-baseline justify-between gap-2">
-                <span className="font-semibold text-slate-900">{place.name}</span>
-                <span className="text-sm whitespace-nowrap text-slate-500">ocena {place.score}</span>
-              </div>
-              <div className="text-sm text-slate-500">
-                gmina {place.gmina}
-                {place.rank != null && ` · ${place.rank}. z ${rankedTotal}`}
-                {place.budgetRank != null && ` (${place.budgetRank}. w budżecie)`}
-              </div>
-              <div className="mt-1.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm">
-                <span className="font-medium text-slate-800">{formatPrice(place.price)}</span>
+              <span className="flex w-full items-start justify-between gap-3">
+                <span className="min-w-0">
+                  <span className="block text-xl leading-tight font-bold">{place.name}</span>
+                  <span className="mt-1 block text-sm opacity-80">
+                    gmina {place.gmina}
+                    {place.rank != null && (
+                      <span className="block">
+                        {place.rank}. z {rankedTotal}
+                        {place.budgetRank != null && ` (${place.budgetRank}. w budżecie)`}
+                      </span>
+                    )}
+                  </span>
+                </span>
+                <ScoreRing score={place.score} />
+              </span>
+              <span className="mt-3 flex flex-wrap items-center gap-x-2.5 gap-y-1">
+                <span className="text-lg font-bold whitespace-nowrap">{formatPrice(place.price)}</span>
                 <BudgetBadge status={place.budget} pct={place.budgetDiffPct} />
-              </div>
-              <div className="mt-1 text-sm text-slate-600">
+              </span>
+              <span className="mt-1 mb-4 block text-sm">
                 {formatMinutes(place.minToCentre)} do centrum · {formatMinutes(place.minToAirport)} na lotnisko
-              </div>
+              </span>
+              <ScoreBars scores={place.scores} />
             </button>
           </li>
         ))}
       </ul>
     </div>
+  )
+}
+
+const CRITERIA: { key: keyof Place['scores'], label: string }[] = [
+  { key: 'price', label: 'cena' },
+  { key: 'noise', label: 'hałas' },
+  { key: 'commute', label: 'dojazd' },
+  { key: 'water', label: 'woda' },
+  { key: 'other', label: 'inne' },
+]
+
+/** The five partial scores (0–100, more is better), so places can be compared at a glance. */
+function ScoreBars({ scores }: { scores: Place['scores'] }) {
+  return (
+    <span className="mt-auto grid w-full max-w-sm grid-cols-5 gap-1.5 text-center text-[13px]">
+      {CRITERIA.map(({ key, label }) => (
+        <span key={key} className="min-w-0">
+          <span className="block font-semibold">{scores[key]}</span>
+          <span className="relative my-1 block h-10 overflow-hidden rounded-md bg-current/15">
+            <span className="absolute inset-x-0 bottom-0 bg-current" style={{ height: `${scores[key]}%` }} />
+          </span>
+          {label}
+        </span>
+      ))}
+    </span>
   )
 }

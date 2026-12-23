@@ -5,7 +5,8 @@ Statyczna strona z wynikami analizy, podzielona na podstrony (adresy z `#`, np. 
 i `#zrodla` dalej działają). Na telefonie podstrony przełącza pasek na dole ekranu, a ranking
 i oferty pokazują się jako karty zamiast szerokich tabel:
 
-- **podsumowanie** (`#/`): najlepsze miejscowości w budżecie, te na granicy budżetu i Twoi faworyci, plus
+- **podsumowanie** (`#/`): schemat okolicy narysowany z danych (miejscowości według budżetu, drogi ekspresowe,
+  lotnisko; kropka otwiera miejscowość na mapie), najlepsze miejscowości w budżecie, te na granicy budżetu i Twoi faworyci, plus
   „W skrócie” z raportu,
 - **mapa** (`#/mapa`, Leaflet i OpenStreetMap): miejscowości w kolorach oceny, z obwódką pokazującą cenę wobec
   budżetu, oraz warstwy: drogi ekspresowe (także w budowie), linie WN, wiatraki i korytarze lotniska,
@@ -54,6 +55,12 @@ npm run e2e        # Playwright na buildzie produkcyjnym (raz wcześniej: npx pl
 
 ## Budowa
 
+- Wygląd: kolory i krój pisma są w `@theme` w `src/index.css`. `pine` (ciemna zieleń) to tło, `canola` (żółty
+  rzepak) oznacza „w budżecie” i elementy aktywne, `poppy` (czerwień maku) faworytów, a `moss` to odcienie
+  neutralne. Krój Mona Sans jest w paczce npm, więc strona nie pobiera czcionek z zewnątrz. Kolory oceny
+  (`src/lib/colors.ts`) są takie same jak na mapie GitHuba. Animacje wyłącza ustawienie „ogranicz ruch”.
+- `src/lib/schematic.ts` przelicza współrzędne i warstwy na schemat ze strony startowej
+  (`src/components/HeroMap.tsx`).
 - `src/hooks/useSiteData.ts` wczytuje raport i dane, `src/hooks/useRoute.ts` czyta podstronę
   z adresu (`#/...`), a `src/lib/routes.ts` opisuje podstrony i ich adresy.
 - `src/lib/` to logika z testami: CSV (`csv.ts`), miejscowości, filtry i sortowanie (`places.ts`),

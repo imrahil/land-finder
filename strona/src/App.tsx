@@ -1,7 +1,8 @@
 import { useCallback, useEffect, useMemo, useState } from 'react'
 import { DataFiles } from './components/DataFiles'
 import { Footer } from './components/Footer'
-import { BottomNav, Header, Nav } from './components/Header'
+import { BottomNav, Hero, TopBar } from './components/Header'
+import { PageIcon } from './components/icons'
 import { MapLegend, MapView } from './components/MapView'
 import { Offers } from './components/Offers'
 import { RankingTable } from './components/RankingTable'
@@ -65,26 +66,33 @@ export function App() {
 
   return (
     <div className="min-h-screen">
-      <Header
-        params={data?.params ?? null}
-        rankedCount={data ? ranked.length : null}
-        gminaCount={data ? new Set(ranked.map((place) => place.gmina)).size : null}
-        compact={route.page !== 'podsumowanie'}
-      />
-      <Nav page={route.page} />
-      <main className="mx-auto max-w-7xl px-4 pb-24 sm:px-6 sm:pb-16">
-        {state.status === 'loading' && <p className="py-16 text-center text-slate-500">Wczytuję dane…</p>}
+      <TopBar page={route.page} params={data?.params ?? null} />
+      <main className="min-h-[70vh]">
+        {state.status === 'loading' && <p className="py-16 text-center text-moss-500">Wczytuję dane…</p>}
         {state.status === 'error' && (
-          <p role="alert" className="my-10 rounded-xl border border-rose-200 bg-rose-50 p-4 text-rose-800">
+          <p role="alert" className="mx-auto my-10 max-w-3xl rounded-2xl bg-rose-50 p-4 text-rose-800">
             Nie udało się wczytać danych: {state.message}
           </p>
         )}
         {data && route.page === 'podsumowanie' && (
           <>
-            <Section id="podsumowanie" title="Podsumowanie" description="Najlepsze miejscowości w budżecie i Twoi faworyci. Dotknij miejscowości, żeby zobaczyć ją na mapie.">
+            <Hero
+              params={data.params}
+              places={data.places}
+              layers={data.layers}
+              counts={counts}
+              gminaCount={new Set(ranked.map((place) => place.gmina)).size}
+              onSelect={selectFromList}
+            />
+            <section id="podsumowanie" className="mx-auto max-w-7xl px-4 pt-8 sm:px-6 sm:pt-12">
+              <h2 className="text-3xl font-extrabold tracking-tight text-pine-900 font-stretch-expanded sm:text-4xl">Podsumowanie</h2>
+              <p className="mt-2 mb-5 max-w-3xl text-moss-600 sm:mb-6">
+                Najlepsze miejscowości w budżecie i Twoi faworyci. Słupki to oceny cząstkowe 0–100, więcej znaczy lepiej.
+                Dotknij miejscowości, żeby zobaczyć ją na mapie.
+              </p>
               <Summary places={data.places} params={data.params} report={data.report} onSelect={selectFromList} />
-            </Section>
-            <nav aria-label="Przejdź do" className="grid grid-cols-2 gap-3 pb-4 lg:grid-cols-4">
+            </section>
+            <nav aria-label="Przejdź do" className="mx-auto grid max-w-7xl grid-cols-2 gap-3 px-4 pb-10 sm:gap-4 sm:px-6 sm:pb-16 lg:grid-cols-4">
               <PageCard page="mapa" title="Mapa" hint="Miejscowości w kolorach oceny" />
               <PageCard page="ranking" title="Ranking" hint={`${ranked.length} miejscowości, filtry i sortowanie`} />
               <PageCard page="oferty" title="Oferty" hint={`${data.offers.length} sprawdzonych ogłoszeń`} />
@@ -155,7 +163,7 @@ export function App() {
           </Section>
         )}
       </main>
-      <Footer />
+      <Footer params={data?.params ?? null} />
       <BottomNav page={route.page} />
     </div>
   )
@@ -165,10 +173,11 @@ function PageCard({ page, title, hint }: { page: 'mapa' | 'ranking' | 'oferty' |
   return (
     <a
       href={routeHref(page)}
-      className="rounded-xl border border-slate-200 bg-white p-4 hover:border-emerald-500 active:bg-emerald-50"
+      className="group rounded-3xl bg-moss-100 p-4 text-pine-950 transition-colors hover:bg-canola-400 active:bg-canola-400 sm:p-5"
     >
-      <span className="font-semibold text-slate-900">{title} →</span>
-      <span className="mt-1 block text-sm text-slate-500">{hint}</span>
+      <PageIcon page={page} className="mb-6 size-9 text-pine-700 group-hover:text-pine-950" />
+      <span className="block text-lg font-extrabold font-stretch-expanded">{title} →</span>
+      <span className="mt-1 block text-sm text-moss-600 group-hover:text-pine-950">{hint}</span>
     </a>
   )
 }

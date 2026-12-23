@@ -153,7 +153,7 @@ export function MapView({ places, layers, favourites, budgetFilter, selection, o
       data-testid="map"
       role="region"
       aria-label="Mapa miejscowości"
-      className="h-[62svh] min-h-[360px] w-full rounded-xl border border-slate-200 bg-slate-100 sm:h-[70vh] sm:min-h-[420px]"
+      className="h-[62svh] min-h-[360px] w-full rounded-3xl bg-moss-100 sm:h-[70vh] sm:min-h-[420px]"
     />
   )
 }
@@ -169,9 +169,9 @@ function Swatch({ fill, outline, dashed, size = 14 }: { fill: string, outline: s
 
 export function MapLegend({ params }: { params: Params }) {
   return (
-    <div className="mt-3 space-y-2 text-sm text-slate-600">
+    <div className="mt-3 space-y-2 text-sm text-moss-600">
       <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
-        <span className="font-medium text-slate-700">Ocena łączna:</span>
+        <span className="font-medium text-moss-700">Ocena łączna:</span>
         {SCORE_LEGEND.map((item) => (
           <span key={item.label} className="inline-flex items-center gap-1.5">
             <Swatch fill={item.color} outline="#ffffff" />
@@ -180,7 +180,7 @@ export function MapLegend({ params }: { params: Params }) {
         ))}
       </div>
       <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
-        <span className="font-medium text-slate-700">Obwódka:</span>
+        <span className="font-medium text-moss-700">Obwódka:</span>
         <span className="inline-flex items-center gap-1.5">
           <Swatch fill="#ffffff" outline={BUDGET_STYLES['mieści się'].stroke} />
           w budżecie (do {params.miesci_sie_do_zl_m2} zł/m²)
