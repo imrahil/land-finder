@@ -52,7 +52,7 @@ przed zakupem.*
    Nowe Smolno) oraz studni w zasięgu skażenia po Zachemie (Łęgnowo, Otorowo, Plątnowo).
    Osielsko i Niemcz są świetne pod każdym względem poza ceną: ok. 280–320 zł/m², czyli ok. 3 razy
    więcej niż budżet.
-7. **Aktualne oferty (21.12.2026):** w budżecie są m.in. działka 958 m² z MPZP, kanalizacją
+7. **Aktualne oferty (27.12.2026):** w budżecie są m.in. działka 958 m² z MPZP, kanalizacją
    i wodociągiem w Dziemionnie za 91 tys. zł od właściciela (95 zł/m²), działki 830–1322 m²
    w Januszkowie za 70–105 tys. zł (70–84 zł/m²), działka 1000 m² z WZ w Prądocinie (7. w rankingu)
    za 98 tys. zł. Od 13.12. doszły m.in. trzy działki z WZ we Władysławowie (74–80 zł/m²), a działka
@@ -67,7 +67,16 @@ przed zakupem.*
    we Władysławowie od właściciela (101 tys. zł, 120 zł/m², na granicy); żadne sprawdzone ogłoszenie nie
    zniknęło ani nie zmieniło ceny. Na Otodom najtańsza działka w miejscowości Strzelce Górne w zakresie
    800–1500 m² kosztuje 130 zł/m² (1373 m² z WZ, biuro Novator); nie dopisałem jej, bo nie udało się
-   jej zweryfikować poza Otodom. Otodom ma API tylko dla ogłoszeniodawców i blokuje
+   jej zweryfikować poza Otodom. 27.12. potwierdziłem 52 z 57 ogłoszeń (w tym obie działki TARA
+   w Smerzynie, bez zmian cen), usunąłem 2 nieaktywne (Ojrzanowo 1200 m², ogłoszenie usunięte na Adresowo;
+   Władysławowo 1000 m² biura Ojczenasz, archiwum Domiporty), a 3 ogłoszeń z Adresowo nie udało się
+   potwierdzić. Działka 1000 m² w Czarżach potaniała z 95 do 85 tys. zł (85 zł/m²), a 1054 m²
+   w Dziemionnie podrożała ze 105 400 do 110 670 zł (105 zł/m²). Dopisałem 5 ofert: w Stronnie (gmina
+   Dobrcz, ta sama co Strzelce Górne) 931 m² z bezterminowymi WZ za 84 tys. zł (90 zł/m²), 1075 m² z WZ
+   za 99 tys. zł (92 zł/m²), 1400 m² z WZ za 119 tys. zł (85 zł/m², bez wodociągu) oraz 1273 m² za
+   87 837 zł (69 zł/m²), ale ta ma tylko projekt decyzji WZ, nie wydaną decyzję; w Czarżach 894 m² z WZ
+   od właściciela za 88 506 zł (99 zł/m²). Na Otodom działka w miejscowości Strzelce Górne (1373 m², Novator)
+   nadal kosztuje 179 tys. zł (130 zł/m²). Otodom ma API tylko dla ogłoszeniodawców i blokuje
    automatyczne sprawdzanie ofert, więc listę prowadzę ręcznie w `dane/oferty.csv` i na stronie www,
    a nowe oferty najlepiej łapać powiadomieniami z portali (punkt 6).
 
@@ -506,16 +515,18 @@ za 90 zł/m² albo mniej, zwłaszcza że szambo trzeba potem regularnie opróżn
 
 ## 6. Ogłoszenia: co jest teraz w ofercie i gdzie szukać
 
-*Stan na 21 grudnia 2026 r. Ogłoszenia z listy sprawdzam na stronie ogłoszenia (Adresowo, Domiporta,
-strona biura TARA). 21.12. narzędzie do pobierania stron otwierało tylko strony znalezione przez
-wyszukiwarkę, więc na bieżąco sprawdziłem 10 z 55 ogłoszeń: wszystkie aktywne i bez zmian cen. Kilka
-kolejnych było dostępnych tylko w kopii z 17–18.12. (też aktywne, bez zmian), a reszty, w tym strony
-biura TARA ze Smerzynem, nie dało się dziś otworzyć. Te ogłoszenia mają wcześniejszą datę sprawdzenia
-(17–20.12.). Doszły 2 nowe oferty (Stronno i Władysławowo). 20.12. potwierdziłem 48 z 55 ogłoszeń, w tym obie
-działki biura TARA w Smerzynie, i usunąłem dwa zarchiwizowane (Władysławowo 1000 m² za 75 tys. zł
-i Prądki 1176 m² za 152 880 zł). Otodom sprawdziłem w przeglądarce jak zwykły
-odwiedzający (bez blokady): najciekawsze oferty tylko z Otodom opisuję niżej, do listy ich nie dopisuję
-bez weryfikacji na innym portalu albo stronie biura. Pełna lista (57 ofert, tylko działki ok. 800–1500 m²; 16.12.2026 usunięto 9 większych) jest
+*Stan na 27 grudnia 2026 r. Ogłoszenia z listy sprawdzam na stronie ogłoszenia (Adresowo, Domiporta,
+strona biura TARA). 27.12. potwierdziłem 52 z 57 ogłoszeń, w tym obie działki biura TARA w Smerzynie
+(409/34 za 100 tys. zł i 409/35 za 98 tys. zł, bez zmian). Usunąłem 2 potwierdzone nieaktywne:
+Ojrzanowo 1200 m² za 85 tys. zł („Ogłoszenie usunięte” na Adresowo) i Władysławowo 1000 m² za 80 tys. zł
+biura Ojczenasz (archiwum Domiporty). Trzech ogłoszeń z Adresowo nie udało się potwierdzić (strona bez
+treści ogłoszenia, bez komunikatu o usunięciu): Januszkowo 1322 m², Łabiszyn-Wieś 1000 m² i Nowy Dwór
+1000 m²; mają wcześniejszą datę sprawdzenia i zostają na liście. Dwie ceny się zmieniły (Czarże w dół,
+Dziemionna w górę, niżej), a doszło 5 ofert (Stronno ×4 i Czarże). 21.12. sprawdziłem na bieżąco 10 z 55
+ogłoszeń i dopisałem 2 (Stronno i Władysławowo), a 20.12. potwierdziłem 48 z 55 i usunąłem dwa
+zarchiwizowane. Otodom sprawdziłem w przeglądarce jak zwykły odwiedzający (bez blokady): najciekawsze
+oferty tylko z Otodom opisuję niżej, do listy ich nie dopisuję bez weryfikacji na innym portalu albo
+stronie biura. Pełna lista (60 ofert, tylko działki ok. 800–1500 m²; 16.12.2026 usunięto 9 większych) jest
 w [`dane/oferty.csv`](dane/oferty.csv), a na stronie www w sekcji „Oferty”.*
 
 ### 6.1. Czy da się podpiąć Otodom?
@@ -555,7 +566,7 @@ Gmina Nowa Wieś Wielka (plan ogólny uchwalony):
 | Miejscowość (miejsce w rankingu) | Działka | Cena | Za m² | Podstawa zabudowy, media | Sprzedający | Ogłoszenie |
 |---|---:|---:|---:|---|---|---|
 | Dziemionna (2.) | 958 m² | 91 010 zł | 95 zł | MPZP; kanalizacja, wodociąg | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-nowa-wies-wielka-dziemionna-ul-malinowa-n0u5q5) |
-| Dziemionna (2.) | 1054–1737 m² | od 105 400 zł | 100 zł | brak informacji; 14 działek po podziale | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-nowa-wies-wielka-dziemionna-1-054-m2-b8j4r0) |
+| Dziemionna (2.) | 1054–1737 m² | od 110 670 zł | 105 zł | brak informacji; 14 działek po podziale | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-nowa-wies-wielka-dziemionna-1-054-m2-b8j4r0) |
 | Januszkowo (5.) | 830 m² | 69 900 zł | 84 zł | WZ; prąd w drodze, wodociąg w projekcie | Atlantis Nieruchomości | [adresowo](https://adresowo.pl/o/dzialka-budowlana-nowa-wies-wielka-januszkowo-830-m2-v7y0x4) |
 | Januszkowo (5.) | 1309 m² | 92 000 zł | 70 zł | brak informacji; prąd, woda, kanalizacja | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-nowa-wies-wielka-januszkowo-1-309-m2-m1a5g1) |
 | Januszkowo (5.) | 1322 m² | 105 000 zł | 79 zł | brak informacji; prąd, woda, kanalizacja | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-nowa-wies-wielka-januszkowo-1-322-m2-u4l8o6) |
@@ -571,7 +582,6 @@ i pozwolenia na budowę):
 | **Smerzyn (14.), Twoja działka 409/34** | 1042 m² | 100 000 zł | 96 zł | pozwolenie na budowę z projektem domu; wodociąg i prąd przy granicy | TARA Nieruchomości | [strona biura](https://nieruchomoscitara.pl/oferta/dzialka-smerzyn-5362/) |
 | **Smerzyn (14.), Twoja działka 409/35** | 974 m² | 98 000 zł | 101 zł | pozwolenie na budowę z projektem domu; wodociąg i prąd przy granicy | TARA Nieruchomości | [strona biura](https://nieruchomoscitara.pl/oferta/dzialka-smerzyn-5361/) |
 | Oporówek (8.) | 1040 m² | 65 000 zł | 63 zł | WZ; prąd, woda; cena obniżona z 78 tys. zł | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-labiszyn-oporowek-1-040-m2-l8l7t6) |
-| Ojrzanowo (12.) | 1200 m² | 85 000 zł | 71 zł | WZ | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-labiszyn-ojrzanowo-1-200-m2-n8v6y0) |
 | Klotyldowo (20.) | 1398 m² | 76 900 zł | 55 zł | WZ; media w drodze | Nieruchomości Apartament | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-klotyldowo-1398m2/155787891) |
 | Smogorzewo (30.) | 981 m² | 93 195 zł | 95 zł | WZ; media przy działce | właściciel | [adresowo](https://adresowo.pl/o/dzialka-rolno-budowlana-labiszyn-smogorzewo-981-m2-e5v6t0) |
 | Łabiszyn-Wieś (42.) | 1202 m² | 108 180 zł | 90 zł | WZ; prąd i woda w drodze, asfalt | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-labiszyn-labiszyn-wies-1-202-m2-t6v8d4) |
@@ -586,7 +596,6 @@ i pozwolenia na budowę):
 | Władysławowo (65.) | 1105 m² | 83 000 zł | 75 zł | WZ; prąd na działce | Sfera Nieruchomości | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-wladyslawowo-1105m2/154936225) |
 | Władysławowo (65.) | 940–1060 m² | ok. 80 000 zł | 80 zł | WZ bezterminowe; prąd i woda w drodze | Home Estate | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-annowo-1000m2/156817653) |
 | Władysławowo (65.), **nowa** | 1000 m² | 79 000 zł | 79 zł | WZ tylko na dom z płaskim dachem; prąd i wodociąg w pobliżu | Jagła Nieruchomości | [nspot](https://nspot.pl/oferta/show/sprzedam/Dzialka/kujawsko-pomorskie/18458128.html) |
-| Władysławowo (65.), **nowa** | 1000 m² | 80 000 zł | 80 zł | WZ; prąd i woda w drodze | Ojczenasz Nieruchomości | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-wladyslawowo-1000m2/157036856) |
 | Władysławowo (65.), **nowa** | 1200 m² | 89 000 zł | 74 zł | WZ; prąd w drodze, wodociąg ok. 120 m | Mazaro Nieruchomości | [adresowo](https://adresowo.pl/o/dzialka-budowlana-labiszyn-wladyslawowo-1-200-m2-y4z2b4) |
 | Władysławowo (65.), **nowa 21.12.** | 839 m² | 101 000 zł | 120 zł, na granicy | WZ; prąd i woda podłączone, droga wewnętrzna | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-labiszyn-wladyslawowo-839-m2-s4w3p5) |
 
@@ -602,10 +611,15 @@ Inne gminy:
 | Dąbrowa Chełmińska (63.), **nowa** | 1146 m² | 140 000 zł | 122 zł, na granicy | MPZP (MN/U); prąd, woda w ulicy | Ojczenasz Nieruchomości | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-dabrowa-chelminska-1146m2/156987006) |
 | Rynarzewo, Szubin (66.), **nowa** | 911 m² | 110 900 zł | 122 zł, na granicy | pozwolenie na budowę; prąd, woda w drodze | Nesto Nieruchomości | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-rynarzewo-rynarzewo-911m2/157028075) |
 | Czarże, Dąbrowa Chełmińska (84.), **nowa** | 1001 m² | 72 000 zł | 72 zł | MPZP (według ogłoszenia); media bez informacji | Nieruchomości Apartament | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-czarze-1001m2/156996744) |
-| Czarże, Dąbrowa Chełmińska (84.), **nowa** | 1000 m² | 95 000 zł | 95 zł | MPZP (według ogłoszenia); media bez informacji | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-dabrowa-chelminska-czarze-1-000-m2-v6d9i3) |
+| Czarże, Dąbrowa Chełmińska (84.) | 1000 m² | 85 000 zł | 85 zł | MPZP (według ogłoszenia); media bez informacji | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-dabrowa-chelminska-czarze-1-000-m2-v6d9i3) |
 | Stronno, Dobrcz (103.), **nowa** | 995 m² | 92 535 zł | 93 zł | WZ (4 działki 995–1048 m²); woda w drodze, prąd, szambo | VENDI | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-stronno-995m2/156607813) |
 | Stronno, Dobrcz (103.), **nowa 21.12.** | 993 m² | 95 000 zł | 96 zł | WZ; prąd przy działce, woda w drodze, dojazd utwardzony | Nieruchomości Apartament | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-stronno-993m2/155088410) |
 | Małe Rudy, Szubin (74.), **nowa** | 908 m² | 104 420 zł | 115 zł, na granicy | WZ; prąd, wodociąg, dojazd utwardzony | Atlantis Nieruchomości | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-male-rudy-sloneczna-908m2/156877466) |
+| Stronno, Dobrcz (103.), **nowa 27.12.** | 931 m² | 84 000 zł | 90 zł | WZ bezterminowe; media bez informacji, dojazd utwardzony | nie ustalono | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-stronno-931m2/157019755) |
+| Stronno, Dobrcz (103.), **nowa 27.12.** | 1075 m² | 99 000 zł | 92 zł | WZ; woda i prąd w drodze, ul. Swobodna | Nieruchomości Apartament | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-stronno-swobodna-1075m2/155796692) |
+| Stronno, Dobrcz (103.), **nowa 27.12.** | 1400 m² | 119 000 zł | 85 zł | WZ; prąd w drodze, brak wodociągu (studnia) | Ojczenasz Nieruchomości | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-stronno-1400m2/154907988) |
+| Stronno, Dobrcz (103.), **nowa 27.12.** | 1273 m² | 87 837 zł | 69 zł | **tylko projekt decyzji WZ**; media do przyłączenia | biuro (nazwa nieustalona) | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-stronno-1273m2/157052249) |
+| Czarże, Dąbrowa Chełmińska (84.), **nowa 27.12.** | 894 m² | 88 506 zł | 99 zł | WZ; przyłącze wody, prąd niepodłączony, ul. Leśna | właściciel | [adresowo](https://adresowo.pl/o/dzialka-budowlana-dabrowa-chelminska-czarze-ul-lesna-m1k5u9) |
 
 Przyłęki, Prądocin, Kruszyn Krajeński, Łabiszyn, Stronno i Małe Rudy mają typową cenę ponad
 budżetem, ale te oferty się w nim mieszczą albo są na granicy. Gorzeń ma typową cenę na granicy budżetu, a ta oferta
@@ -617,6 +631,34 @@ Smolna, Dobromierza, Pszczółczyna i Olimpina. W miejscowości Strzelce Górne 
 629 860 zł, 140 zł/m²) usunięto 16.12.2026 jako za dużą, a pozostałe znane oferty kosztują 248
 i 335 zł/m².
 
+* **Nowe 27.12.2026 (5 ofert), usunięte (2) i zmiany cen (2):** w **Stronnie** (gmina Dobrcz) dopisałem
+  cztery działki, bo to najtańsza alternatywa w gminie miejscowości Strzelce Górne: 931 m² z bezterminowymi
+  WZ za 84 tys. zł (90 zł/m²; ogłoszenie nie podaje mediów ani nazwy biura), 1075 m² z WZ przy ul. Swobodnej
+  za 99 tys. zł (92 zł/m², Nieruchomości Apartament, ogłoszenie z maja 2025 r.), 1400 m² z WZ za 119 tys. zł
+  (85 zł/m², Ojczenasz, ale bez wodociągu i ogłoszenie ze stycznia 2024 r.) oraz 1273 m² za 87 837 zł
+  (69 zł/m², ogłoszenie z 21.12.2026), która ma **tylko przygotowany projekt decyzji WZ**, a nie wydaną
+  decyzję; na Otodom to samo ogłoszenie podaje biuro Vendi i wspomina WZ/MPZP, więc przed porównaniem
+  z działkami z wydanymi WZ wyjaśnij podstawę zabudowy i status postępowania w gminie bez planu ogólnego.
+  W **Czarżach** właściciel sprzedaje 894 m² z WZ przy ul. Leśnej za 88 506 zł (99 zł/m², przyłącze wody,
+  prąd niepodłączony). Z listy zniknęły Ojrzanowo 1200 m² za 85 tys. zł (usunięte na Adresowo) i Władysławowo
+  1000 m² za 80 tys. zł biura Ojczenasz (archiwum Domiporty); we Władysławowie zostają m.in. oferty Home
+  Estate, Sfery, Mazaro i Jagły (74–80 zł/m²), więc to nie koniec podaży w tej wsi. Ceny: Czarże 1000 m²
+  potaniały z 95 do 85 tys. zł (85 zł/m², teraz najtańsza z trzech działek w Czarżach na liście poza
+  1001 m² za 72 tys. zł), a Dziemionna 1054 m² podrożała ze 105 400 do 110 670 zł (105 zł/m², nadal
+  w budżecie). Obie działki TARA w Smerzynie (409/34 i 409/35) są nadal aktywne bez zmian cen.
+* **Otodom 27.12.2026 (tylko do wglądu, bez weryfikacji poza Otodom nie dopisuję):** w miejscowości
+  **Strzelce Górne** działka 1373 m² z WZ biura Novator nadal kosztuje 179 tys. zł (130 zł/m²,
+  zaktualizowana 9.12.2026) i jest najtańsza w zakresie 800–1500 m²; kolejna kosztuje już ok. 173 zł/m².
+  W **Smerzynie** poza działkami TARA najtańsza jest 848 m² za 104 728 zł (124 zł/m², efhouse), droższa
+  za m² niż 409/34 i 409/35. W **Dobromierzu** są m.in. 1040 m² z WZ za 99 tys. zł (95 zł/m², JG
+  Nieruchomości) i 956 m² z bezterminowymi WZ za 95 600 zł (100 zł/m², Homa; w opisie dodatkowe 10 tys. zł
+  kosztów, czyli efektywnie ok. 110 zł/m²). W **Januszkowie** właściciel wystawia 1309 m² za 91 630 zł
+  (70 zł/m²) i 1322 m² za 99 150 zł (75 zł/m²) bez podanej podstawy zabudowy; to prawdopodobnie te same
+  działki co na Adresowo (92 i 105 tys. zł), więc porównaj ceny przed kontaktem. W **Dziemionnie** jedyna
+  oferta w zakresie to 1313 m² z WZ za 150 995 zł (115 zł/m², na granicy, Idea Nieruchomości). W **Stronnie**
+  Otodom pokazuje m.in. tę samą działkę 1273 m² za 87 837 zł (69 zł/m², Vendi; wyżej) oraz 995 m² z WZ za
+  89 tys. zł (89 zł/m², Forma) i 1036 m² z WZ za 93 240 zł (90 zł/m²); tych dwóch nie dopisałem bez
+  weryfikacji poza Otodom.
 * **Nowe 21.12.2026 (2 oferty):** w **Stronnie** (gmina Dobrcz, ta sama co Strzelce Górne) Nieruchomości
   Apartament wystawia działkę 993 m² z wydanymi WZ za 95 tys. zł (96 zł/m², mieści się w budżecie; prąd
   przy działce, woda w drodze, dojazd utwardzony). Gmina nie ma planu ogólnego, więc poproś o kopię
@@ -731,7 +773,9 @@ i 335 zł/m².
   ma MPZP ani WZ. Do tego spór o fermę drobiu w okolicy.
 * **„Kupujący nie płaci PCC”** w ogłoszeniach Biura Nieruchomości Magdalena Grochowska zwykle znaczy,
   że sprzedaje firma z VAT (wliczonym w cenę), a nie że jest taniej.
-* **Oferty szybko się zmieniają:** 21.12. żadne z 10 sprawdzonych na bieżąco ogłoszeń nie zniknęło
+* **Oferty szybko się zmieniają:** 27.12. potwierdziłem 52 z 57 ogłoszeń, 2 były nieaktywne (Ojrzanowo
+  i Władysławowo, wyżej), 3 z Adresowo nie udało się potwierdzić, a 2 ceny się zmieniły (Czarże 1000 m²
+  w dół do 85 tys. zł, Dziemionna 1054 m² w górę do 110 670 zł). 21.12. żadne z 10 sprawdzonych na bieżąco ogłoszeń nie zniknęło
   i nie zmieniło ceny; poza listą usunięto na Adresowo działki we Władysławowie (998 m² za 104 790 zł,
   WZ), w Nowym Dąbiu (1000 m², 85 zł/m²), w Rynarzewie (1017 m² za 145 tys. zł i 939 m²) i w Gorzeniu
   (1064 m², ogłoszenie właściciela), a na Domiporcie działkę 1059 m² z MPZP w Czarżach (95 310 zł).
