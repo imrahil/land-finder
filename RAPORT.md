@@ -52,7 +52,7 @@ przed zakupem.*
    Nowe Smolno) oraz studni w zasięgu skażenia po Zachemie (Łęgnowo, Otorowo, Plątnowo).
    Osielsko i Niemcz są świetne pod każdym względem poza ceną: ok. 280–320 zł/m², czyli ok. 3 razy
    więcej niż budżet.
-7. **Aktualne oferty (27.12.2026):** w budżecie są m.in. działka 958 m² z MPZP, kanalizacją
+7. **Aktualne oferty (28.12.2026):** w budżecie są m.in. działka 958 m² z MPZP, kanalizacją
    i wodociągiem w Dziemionnie za 91 tys. zł od właściciela (95 zł/m²), działki 830–1322 m²
    w Januszkowie za 70–105 tys. zł (70–84 zł/m²), działka 1000 m² z WZ w Prądocinie (7. w rankingu)
    za 98 tys. zł. Od 13.12. doszły m.in. trzy działki z WZ we Władysławowie (74–80 zł/m²), a działka
@@ -75,7 +75,8 @@ przed zakupem.*
    Dobrcz, ta sama co Strzelce Górne) 931 m² z bezterminowymi WZ za 84 tys. zł (90 zł/m²), 1075 m² z WZ
    za 99 tys. zł (92 zł/m²), 1400 m² z WZ za 119 tys. zł (85 zł/m², bez wodociągu) oraz 1273 m² za
    87 837 zł (69 zł/m²), ale ta ma tylko projekt decyzji WZ, nie wydaną decyzję; w Czarżach 894 m² z WZ
-   od właściciela za 88 506 zł (99 zł/m²). Na Otodom działka w miejscowości Strzelce Górne (1373 m², Novator)
+   od właściciela za 88 506 zł (99 zł/m²). 28.12. udało się sprawdzić na bieżąco tylko 8 ogłoszeń: bez zmian
+   cen, żadne nie zniknęło; działkę 931 m² w Stronnie wystawia biuro LUX-HAUS Nieruchomości. Na Otodom działka w miejscowości Strzelce Górne (1373 m², Novator)
    nadal kosztuje 179 tys. zł (130 zł/m²). Otodom ma API tylko dla ogłoszeniodawców i blokuje
    automatyczne sprawdzanie ofert, więc listę prowadzę ręcznie w `dane/oferty.csv` i na stronie www,
    a nowe oferty najlepiej łapać powiadomieniami z portali (punkt 6).
@@ -515,8 +516,11 @@ za 90 zł/m² albo mniej, zwłaszcza że szambo trzeba potem regularnie opróżn
 
 ## 6. Ogłoszenia: co jest teraz w ofercie i gdzie szukać
 
-*Stan na 27 grudnia 2026 r. Ogłoszenia z listy sprawdzam na stronie ogłoszenia (Adresowo, Domiporta,
-strona biura TARA). 27.12. potwierdziłem 52 z 57 ogłoszeń, w tym obie działki biura TARA w Smerzynie
+*Stan na 28 grudnia 2026 r. Ogłoszenia z listy sprawdzam na stronie ogłoszenia (Adresowo, Domiporta,
+strona biura TARA). 28.12. udało się otworzyć na bieżąco tylko 8 z 60 ogłoszeń (w tym działkę TARA
+409/34 w Smerzynie, 100 tys. zł, bez zmian): żadne nie zniknęło ani nie zmieniło ceny, a działkę 931 m²
+w Stronnie wystawia, jak się okazało, biuro LUX-HAUS Nieruchomości. Pozostałe ogłoszenia mają datę
+wcześniejszego sprawdzenia. 27.12. potwierdziłem 52 z 57 ogłoszeń, w tym obie działki biura TARA w Smerzynie
 (409/34 za 100 tys. zł i 409/35 za 98 tys. zł, bez zmian). Usunąłem 2 potwierdzone nieaktywne:
 Ojrzanowo 1200 m² za 85 tys. zł („Ogłoszenie usunięte” na Adresowo) i Władysławowo 1000 m² za 80 tys. zł
 biura Ojczenasz (archiwum Domiporty). Trzech ogłoszeń z Adresowo nie udało się potwierdzić (strona bez
@@ -615,7 +619,7 @@ Inne gminy:
 | Stronno, Dobrcz (103.), **nowa** | 995 m² | 92 535 zł | 93 zł | WZ (4 działki 995–1048 m²); woda w drodze, prąd, szambo | VENDI | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-stronno-995m2/156607813) |
 | Stronno, Dobrcz (103.), **nowa 21.12.** | 993 m² | 95 000 zł | 96 zł | WZ; prąd przy działce, woda w drodze, dojazd utwardzony | Nieruchomości Apartament | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-stronno-993m2/155088410) |
 | Małe Rudy, Szubin (74.), **nowa** | 908 m² | 104 420 zł | 115 zł, na granicy | WZ; prąd, wodociąg, dojazd utwardzony | Atlantis Nieruchomości | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-male-rudy-sloneczna-908m2/156877466) |
-| Stronno, Dobrcz (103.), **nowa 27.12.** | 931 m² | 84 000 zł | 90 zł | WZ bezterminowe; media bez informacji, dojazd utwardzony | nie ustalono | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-stronno-931m2/157019755) |
+| Stronno, Dobrcz (103.), **nowa 27.12.** | 931 m² | 84 000 zł | 90 zł | WZ bezterminowe; media bez informacji, dojazd utwardzony | LUX-HAUS Nieruchomości | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-stronno-931m2/157019755) |
 | Stronno, Dobrcz (103.), **nowa 27.12.** | 1075 m² | 99 000 zł | 92 zł | WZ; woda i prąd w drodze, ul. Swobodna | Nieruchomości Apartament | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-stronno-swobodna-1075m2/155796692) |
 | Stronno, Dobrcz (103.), **nowa 27.12.** | 1400 m² | 119 000 zł | 85 zł | WZ; prąd w drodze, brak wodociągu (studnia) | Ojczenasz Nieruchomości | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-stronno-1400m2/154907988) |
 | Stronno, Dobrcz (103.), **nowa 27.12.** | 1273 m² | 87 837 zł | 69 zł | **tylko projekt decyzji WZ**; media do przyłączenia | biuro (nazwa nieustalona) | [domiporta](https://www.domiporta.pl/nieruchomosci/sprzedam-dzialke-stronno-1273m2/157052249) |
@@ -773,7 +777,9 @@ i 335 zł/m².
   ma MPZP ani WZ. Do tego spór o fermę drobiu w okolicy.
 * **„Kupujący nie płaci PCC”** w ogłoszeniach Biura Nieruchomości Magdalena Grochowska zwykle znaczy,
   że sprzedaje firma z VAT (wliczonym w cenę), a nie że jest taniej.
-* **Oferty szybko się zmieniają:** 27.12. potwierdziłem 52 z 57 ogłoszeń, 2 były nieaktywne (Ojrzanowo
+* **Oferty szybko się zmieniają:** 28.12. żadne z 8 sprawdzonych na bieżąco ogłoszeń nie zniknęło
+  i nie zmieniło ceny; poza listą na Adresowo usunięto ogłoszenie właściciela działki 1000 m² z WZ
+  w Dobromierzu (107 tys. zł, 107 zł/m², działki 9/25 i 9/26). 27.12. potwierdziłem 52 z 57 ogłoszeń, 2 były nieaktywne (Ojrzanowo
   i Władysławowo, wyżej), 3 z Adresowo nie udało się potwierdzić, a 2 ceny się zmieniły (Czarże 1000 m²
   w dół do 85 tys. zł, Dziemionna 1054 m² w górę do 110 670 zł). 21.12. żadne z 10 sprawdzonych na bieżąco ogłoszeń nie zniknęło
   i nie zmieniło ceny; poza listą usunięto na Adresowo działki we Władysławowie (998 m² za 104 790 zł,
@@ -804,8 +810,8 @@ i 335 zł/m².
 
 Własne strony www z ofertami mają biura TARA, Ojczenasz i Sfera; pozostałe sprzedają przez portale. Dane poniżej
 pochodzą z profili biur na Otodom i Sonarhome (sprawdzanych przez wyszukiwarkę) oraz z ogłoszeń
-(Mazaro: stan na 16.12.2026; Simple, VENDI i Nesto: 17.12.2026, profile Otodom tylko z wyników
-wyszukiwarki, bez szczegółów).
+(Mazaro: stan na 16.12.2026; Simple, VENDI i Nesto: 17.12.2026, LUX-HAUS: 28.12.2026, profile Otodom tylko
+z wyników wyszukiwarki, bez szczegółów).
 
 | Biuro | Siedziba | Na Otodom od | Ofert w profilu | Co ustaliłem |
 |---|---|---|---:|---|
@@ -821,6 +827,7 @@ wyszukiwarki, bez szczegółów).
 | Nesto Nieruchomości Sp. z o.o. ([Otodom](https://www.otodom.pl/pl/firmy/biura-nieruchomosci/nesto-nieruchomosci-ID11512268)) | Bydgoszcz, ul. Gołębia 85/2 | b.d. | 50 na [Domiporcie](https://www.domiporta.pl/katalog-firm/biura-nieruchomosci/nesto-nieruchomosci-sp-z-o-o-53916) | spółka bez własnej strony; głównie mieszkania w Bydgoszczy, także działki w Rynarzewie, Białych Błotach, Szubinie, Sicienku i Dobrczu; nowe osiedle działek w Rynarzewie (z WZ i pozwoleniami) |
 | Jagła Nieruchomości | b.d. | b.d. | b.d. | ogłoszenie na nspot.pl (2.12.2026); pośrednik odpowiedzialny Beata Jagła, licencja nr 16358; prowizja od kupującego i sprzedającego, ustalana indywidualnie; według ogłoszenia biuro ma ubezpieczenie OC; działka we Władysławowie z WZ tylko na dom z płaskim dachem |
 | Biuro Nieruchomości Magdalena Grochowska | Bydgoszcz, ul. Sandomierska 38/2 | 2021 | 21 | w [katalogu biur Otodom](https://www.otodom.pl/bydgoszcz/firmy/biura-nieruchomosci/) oznaczone jako deweloper (oferty za 69–899 tys. zł); działki z WZ w Dobromierzu, Jakubowie i Kobylarni; w części ogłoszeń „kupujący nie płaci PCC” (sprzedaż z VAT) |
+| „LUX-HAUS” Nieruchomości ([Otodom](https://www.otodom.pl/pl/firmy/biura-nieruchomosci/lux-haus-nieruchomosci-ID1440293)) | Bydgoszcz, Al. Adama Mickiewicza 3/5 | b.d. | 8 na [Sonarhome](https://sonarhome.pl/agencja-nieruchomosci/lux-haus-nieruchomosci-nyztkm9p) | na Sonarhome 0 transakcji i brak opinii, w opisie „wieloletnie doświadczenie”, bez własnej strony; głównie mieszkania w Bydgoszczy; działka 931 m² w Stronnie na wyłączność (oferta nr 3424, ustalone 28.12.2026) |
 
 Zanim podpiszesz cokolwiek z biurem:
 

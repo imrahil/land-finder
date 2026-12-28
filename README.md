@@ -25,7 +25,7 @@ działa po jednorazowym włączeniu GitHub Pages, zob. [Strona www](#strona-www)
   z projektem domu. Wodociąg i prąd dochodzą do ich granicy, ale ok. 50 m dalej jest mokradło ze stawem:
   przed zakupem zbadaj wodę gruntową. **Strzelce Górne** (ok. 175 zł/m²) przekraczają
   budżet o ok. 75 %. Mają lepszy dojazd (28 min) i usługi na miejscu.
-* **Aktualne oferty** (27.12.2026), np. działka 958 m² z MPZP, kanalizacją i wodociągiem w Dziemionnie
+* **Aktualne oferty** (28.12.2026), np. działka 958 m² z MPZP, kanalizacją i wodociągiem w Dziemionnie
   za 91 tys. zł od właściciela (95 zł/m²), działki z WZ we Władysławowie (74–80 zł/m²), tańsza
   działka z WZ w Oporówku (65 tys. zł, 63 zł/m²), działka 1064 m² z MPZP w Gorzeniu (115 tys. zł,
   108 zł/m²), a od 18.12. dwie działki z MPZP w Czarżach (72 i 95 zł/m²) i działka 995 m² z WZ
@@ -37,7 +37,7 @@ działa po jednorazowym włączeniu GitHub Pages, zob. [Strona www](#strona-www)
   1000 m² biura Ojczenasz), działka 1000 m² w Czarżach potaniała do 85 tys. zł (85 zł/m²), a 1054 m²
   w Dziemionnie podrożała do 110 670 zł (105 zł/m²). Doszło 5 ofert: cztery w Stronnie (gmina Dobrcz,
   69–92 zł/m²; najtańsza 1273 m² ma tylko projekt decyzji WZ, pozostałe wydane WZ) i 894 m² z WZ
-  w Czarżach (99 zł/m², od właściciela). Na Otodom najtańsza działka w miejscowości Strzelce Górne (800–1500 m²) nadal kosztuje
+  w Czarżach (99 zł/m², od właściciela). 28.12. udało się sprawdzić na bieżąco tylko 8 ogłoszeń: bez zmian cen, żadne nie zniknęło. Na Otodom najtańsza działka w miejscowości Strzelce Górne (800–1500 m²) nadal kosztuje
   130 zł/m², ale bez weryfikacji poza Otodom jej nie dopisuję. 60 sprawdzonych ogłoszeń (tylko działki ok. 800–1500 m²) jest w [`dane/oferty.csv`](dane/oferty.csv),
   na stronie (sekcja „Oferty”)
   i w punkcie 6 raportu, razem z oceną biur i listą innych źródeł (portale, przetargi gmin i KOWR,
